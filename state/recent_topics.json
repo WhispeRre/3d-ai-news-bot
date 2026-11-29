@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-11-28T09:10:50+08:00",
+  "updated_at": "2026-11-29T09:10:24+08:00",
   "days": {
-    "20261121": [
-      "Apple 发布 Depth Pro 2：单目深度估计同时兼顾边缘锐利与视频时序稳定",
-      "SceneAnything：用 Agent 从单段视频重建可编辑的大规模网格场景",
-      "Meshy 在 GSTAR 展示 Meshy 7：4K 图生 3D 与图像对齐新 SOTA",
-      "sprite-stacking：四视图像素画一键变可旋转伪 3D，适配主流编程 Agent",
-      "Awesome-3D-Coding：汇总用代码创建与编辑 3D 的基准、数据与 Agent",
-      "Luma 宣布 Luma MCP 已接入 ChatGPT 与 Claude",
-      "animated-sog：定义带动画与音效的紧凑 4D 高斯泼溅片段格式",
-      "Direct3D-V3：在原生体素域做无潜空间扩散，直接生成 3D",
-      "PRIO：为可交互 4D 世界预训练「物体怎么动、怎么形变」的表征",
-      "Hugging Face 推出 harness adapters：按 Agent 脚手架定制模型以提效降本",
-      "量子位报道 Agnes：开源 Agent Harness，称效率最高约 14 倍、成本约降至 1/27",
-      "OpenAI 公开对抗蒸馏防护：多层手段防止模型能力被抽走",
-      "据报 NVIDIA 拟至少 5 亿美元收购 Inception，强化开源 Nemotron 扩散模型线",
-      "贝佐斯出任 Prometheus 联席 CEO，公司估值约 410 亿美元",
-      "Signal 屏蔽系统截屏，阻止 Gemini、Siri AI 等 Agent 读屏看聊天"
-    ],
     "20261122": [
       "量子位实测：GPT-6.2 Astra 16 项具身任务成功率较 GPT-6 Astra 翻倍",
       "字节跳动发布 Axion 1.0：仅三阶段训练即对标顶尖商业 Agent",
@@ -126,6 +109,20 @@
       "AI 编程 Agent 加速《GTA 6》泄露版 PC 逆向，冲击游戏大厂错峰发售模式",
       "Meshy 启动全球创作者合作计划，零粉丝门槛加码 3D 内容生态",
       "微软 CEO 纳德拉承认放缓应届生招聘，优先推进「软件工厂」AI 转型"
+    ],
+    "20261129": [
+      "Google DeepMind 发布「人类初试」评测：前沿模型连续执行仍频频翻车，视觉感知占 73% 失误",
+      "世界模型机器人创企 Embo 获 1.1 亿美元种子轮融资，用互联网视频与仿真训练通用机器人大脑",
+      "Deemos（Hyper3D）自动绑骨功能升级，全面支持 Unreal、Unity、Mixamo 与 ActorCore",
+      "LevelCoCreate：通过本地 MCP 在 Unreal Engine 5.7 中实现运行时关卡共创",
+      "ui-perspective-shots：让 Agent 用 3D 景深相机逐帧渲染产品斜视角宣传片",
+      "Simon Willison：前沿大模型「写代码画图与建模」已比专用生图模型更实用",
+      "Bilawal Sidhu 分享实测：前沿 Agent 搭配视觉工具自检，少量图片即可生成高质量 3D 重建",
+      "国产 8192 张昇腾芯片训出 285B 开源大模型，同步公开 32 页训练手册",
+      "英国 AI 安全研究所实测：针对性攻击下 AI 监控系统漏报率飙升至近 23%",
+      "Hugging Face 惊现暗藏恶意代码的 GGUF 模型，已波及 2400 名受害者",
+      "Anthropic 否认 Claude「被训练成故意破坏工作」，回应社区质疑",
+      "英国议会施压 Anthropic，要求 12 月 4 日前交出未删节版 METR 安全报告"
     ]
   }
 }
