@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T00:41:17+08:00",
+  "updated_at": "2026-11-29T12:19:59+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -155,6 +155,11 @@
     "https://github.com/ag-ui-protocol/ag-ui": "20261128",
     "https://github.com/gary23w/f-ck_data_brokers": "20261128",
     "https://github.com/Reukix/Reloc": "20261128",
-    "https://github.com/axelered/papyrus": "20261128"
+    "https://github.com/axelered/papyrus": "20261128",
+    "https://github.com/batanus/lip-dictation": "20261129",
+    "https://github.com/beautifulrem/tdl-next": "20261129",
+    "https://github.com/google-labs-code/stitch-skills": "20261129",
+    "https://github.com/DeadInternetStudios/100x-engineer-skill": "20261129",
+    "https://github.com/os6/nospeaker": "20261129"
   }
 }

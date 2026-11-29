@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-11-28T00:41:17+08:00",
+  "updated_at": "2026-11-29T12:19:59+08:00",
   "days": {
-    "20261121": [
-      "rxolve/zpup：JSON 场景出任意角度 SVG",
-      "phone-harness/phone-harness：让编程 Agent 操控真机",
-      "diggerhq/opencomputer：开源可自托管的 Devin 替代",
-      "iamajmeena/neonclipping：本地两分钟出竖版字幕切片",
-      "tholtman1-del/deadboard：浏览器里练板级电路维修"
-    ],
     "20261122": [
       "wquguru/fable52-fps-repro：一句话生成可玩的 3D FPS",
       "sous-labs/songe：空闲时用交互教本地模型",
@@ -56,6 +49,13 @@
       "qianyiai/KuroCat：支持 MCP 捏脸的 3D/2D 桌面打字猫伴侣",
       "Reukix/Reloc：免越狱的 iOS 本机虚拟外设级 GPS 定位模拟",
       "gary23w/f-ck_data_brokers：自动向数据经纪商发删除请求的隐私脚本"
+    ],
+    "20261129": [
+      "DeadInternetStudios/100x-engineer-skill：用形式化验证把 Agent 代码打磨到可上线",
+      "google-labs-code/stitch-skills：遵循开放标准的 Google Stitch 设计技能库",
+      "batanus/lip-dictation：在 Mac 本地用唇语无声操控 Claude Code",
+      "os6/nospeaker：让静音的 MacBook 触控板用震动马达开口说话",
+      "beautifulrem/tdl-next：Rust 重写的高速可断点续传 Telegram 传输工具"
     ]
   }
 }
