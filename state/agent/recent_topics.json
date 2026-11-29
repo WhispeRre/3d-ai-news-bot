@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-11-28T08:29:36+08:00",
+  "updated_at": "2026-11-29T08:29:46+08:00",
   "days": {
-    "20261121": [
-      "GrepMem：追加全文日志加正则检索，打赢结构化记忆",
-      "Pro² Agent：把主状态从代码库改成「问题状态」",
-      "Meta 提出 Benchmark Factory：用 Agent 从自家已合并改动自动造 Coding 评测",
-      "Agnes Harness 开源：Sys1 快决策 + TTT×RSI，把现场经验写成可复用 Playbook",
-      "Hospital-bench：模拟医院 13 应用 131 工具，安全失手比「会不会做」更扎眼",
-      "agent-crop：给 Coding Agent 一根「马鞭」，用本地耗时证据驱动复盘写回",
-      "火山引擎 Agent-Native：用目录树把知识、规则、记忆编成 Agent 可读上下文",
-      "Google 为 Gemini Mac 上线 Computer Use：隔离后台窗操作桌面，关键步骤可预批",
-      "ChatPRD 遭 Token 欺诈：免费试用被刷成地下算力，产品被迫收紧试用"
-    ],
     "20261122": [
       "Entire 用 Trail 评分重构面向 Coding Agent 的 Git 协作",
       "字节 Axion 1.0：三阶段训练就够，数据比再堆阶段更关键",
@@ -93,6 +82,17 @@
       "OpenAI 拆解对话式电商 Agent：语音、决策 API 与 WebMCP 协同",
       "20 个 AI Agent 组队 4 天跑 350 次实验，刷新 ClickBench 公开纪录",
       "OpenAI 被曝开发 Athena 数据平台，用语义层减少数据 Agent 乱猜口径"
+    ],
+    "20261129": [
+      "英国 AI 安全研究所质疑 Agent 监控评测：换种测试漏检率飙升至近 23%",
+      "新研究探索用编程 Agent 读懂仿真源码写策略，在多场景替代强化学习",
+      "Elvis Saravia：超越单 Agent 后，多 Agent 系统仍缺关键底层原语",
+      "NVIDIA 开源本体构建库，通过 MCP、CLI 与 API 接入任意 Agent",
+      "Captae：基于 Rust 的跨平台本地媒体库，内置面向 AI 助手的 MCP 服务器",
+      "caldrin-search-oss：可自托管于 Cloudflare 的 SEO 与 AI 可见性 MCP 平台",
+      "社区实测任务表述方式是否会改变 Claude Code 的行为模式",
+      "v2：面向编程 Agent 视频项目的 Go 语言版本控制工具",
+      "SessionGraph：用一张交互式图谱可视化所有编程 Agent 会话"
     ]
   }
 }
