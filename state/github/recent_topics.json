@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:20:04+08:00",
+  "updated_at": "2026-12-01T03:12:14+08:00",
   "days": {
-    "20261123": [
-      "danielwh2/sprite-stacking：四视图像素画变可旋转假三维",
-      "sybil-solutions/skill-distill：把好会话蒸馏成开源模型 Skill",
-      "EL4CTEO/fast-anything：只把最慢 5% 用 Agent 改成 Rust",
-      "gulivan/worker755：AI 经理当你是它的子代理",
-      "pierridotite/mobile-agent-testers：二十台模拟器并行跑 AI 测手"
-    ],
     "20261124": [
       "qualixar/brief2mp4：文字 brief 一键产出验收成片",
       "simplexai-labs/linger：在自己电脑上跑的个人 Agent",
@@ -56,6 +49,13 @@
       "erkamyaman/rust-anything：带行为校验的跨语言迁移 Rust 工具",
       "sol1560/Captae：带 MCP 与本地转录的跨平台媒体库",
       "oxydizer/rediwm：单进程 Zig 写的轻量 Wayland 桌面环境"
+    ],
+    "20261201": [
+      "software-mansion/typegpu-kit：面向 Web 与 React Native 的 TypeGPU 模块包",
+      "pierre-borckmans/clove：自带已装依赖的写时复制 Git 工作树工具",
+      "clipy-recorder/clipy：让编程 Agent 直接看屏幕和视频的开源录屏",
+      "Marvisak/VIctory：用 Rust 在 Windows 上原生跑 Xbox 版 GTA VI",
+      "antfu/gpu-icons-search：跑在浏览器 WebGPU 上的超轻量图标语义搜索"
     ]
   }
 }
