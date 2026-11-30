@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-11-29T08:29:46+08:00",
+  "updated_at": "2026-11-30T08:29:31+08:00",
   "days": {
-    "20261122": [
-      "Entire 用 Trail 评分重构面向 Coding Agent 的 Git 协作",
-      "字节 Axion 1.0：三阶段训练就够，数据比再堆阶段更关键",
-      "实践者总结：先看 Agent 失败三次，再写真正管用的 Skills",
-      "Jerry Liu：企业 Agent 的 ROI，先卡在「什么叫好」的评测定义",
-      "AlphaProof Nexus 用 Lean 编译反馈证出量子光学「不可能」定理",
-      "Gemini API 上线 Dynamic Tool Retrieval：上百工具按需装载",
-      "PiBot：本机多 Agent 小组聊，风险步骤统一等人批",
-      "OpenComputer：Slack 里的开源 Devin，会话先落盘再进 git",
-      "DeepSeek V1 作者开源 Linger：本地 Personal Agent，反馈里学偏好",
-      "ClawDOS：把 Coding Agent Harness 塞进真实 IBM PC XT"
-    ],
     "20261123": [
       "SWE-CoWork：Coding Agent 在模拟职场完整过关不足一成",
       "腾讯元宝×KCL 发布 GroupAssistBench：群聊记忆「会召回」不等于「会服务」",
@@ -93,6 +81,15 @@
       "社区实测任务表述方式是否会改变 Claude Code 的行为模式",
       "v2：面向编程 Agent 视频项目的 Go 语言版本控制工具",
       "SessionGraph：用一张交互式图谱可视化所有编程 Agent 会话"
+    ],
+    "20261130": [
+      "open-math-agents：面向多 Agent 数学研究的 Lean 问题协作注册表",
+      "Simon Willison 做客 Lenny's Podcast：当写代码被解决后，软件工程走向何方",
+      "skillland-io/skills：用于校验、修复与构建 SKILL.md 的 Agent Skills 工具",
+      "open-robotics-plugin：覆盖仿真与规划的机器人 Agent Skills 插件集",
+      "社区曝光 Google Antigravity 通过 ACP 接入自定义 Agent 消耗 4 倍配额",
+      "Stripe 黑五数据：AI 购物 Agent 交易量涨 36%，有用户单日授权消费超 1 万美元",
+      "业余天文学家用 OpenAI Codex 挖掘旧 NASA 数据，发现疑似新系外行星"
     ]
   }
 }
