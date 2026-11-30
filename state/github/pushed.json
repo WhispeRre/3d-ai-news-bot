@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:19:59+08:00",
+  "updated_at": "2026-11-30T12:20:04+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -160,6 +160,11 @@
     "https://github.com/beautifulrem/tdl-next": "20261129",
     "https://github.com/google-labs-code/stitch-skills": "20261129",
     "https://github.com/DeadInternetStudios/100x-engineer-skill": "20261129",
-    "https://github.com/os6/nospeaker": "20261129"
+    "https://github.com/os6/nospeaker": "20261129",
+    "https://github.com/oxydizer/rediwm": "20261130",
+    "https://github.com/sol1560/Captae": "20261130",
+    "https://github.com/shizaishiwo323/scroll-remote": "20261130",
+    "https://github.com/erkamyaman/rust-anything": "20261130",
+    "https://github.com/StarKnightt/golden-line": "20261130"
   }
 }

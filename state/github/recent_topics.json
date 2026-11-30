@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-11-29T12:19:59+08:00",
+  "updated_at": "2026-11-30T12:20:04+08:00",
   "days": {
-    "20261122": [
-      "wquguru/fable52-fps-repro：一句话生成可玩的 3D FPS",
-      "sous-labs/songe：空闲时用交互教本地模型",
-      "w01fb0ss/PiBot：桌面多智能体协作与审批",
-      "replit/datacat：可自托管的一体化可观测平台",
-      "ItsNotRexed/Leonida：GTA6 Xbox 版静态重编译到 PC"
-    ],
     "20261123": [
       "danielwh2/sprite-stacking：四视图像素画变可旋转假三维",
       "sybil-solutions/skill-distill：把好会话蒸馏成开源模型 Skill",
@@ -56,6 +49,13 @@
       "batanus/lip-dictation：在 Mac 本地用唇语无声操控 Claude Code",
       "os6/nospeaker：让静音的 MacBook 触控板用震动马达开口说话",
       "beautifulrem/tdl-next：Rust 重写的高速可断点续传 Telegram 传输工具"
+    ],
+    "20261130": [
+      "StarKnightt/golden-line：纯代码 WebGPU 蒸汽火车 3D 场景",
+      "shizaishiwo323/scroll-remote：手机遥控且可旋转 3D 模型的网页演示",
+      "erkamyaman/rust-anything：带行为校验的跨语言迁移 Rust 工具",
+      "sol1560/Captae：带 MCP 与本地转录的跨平台媒体库",
+      "oxydizer/rediwm：单进程 Zig 写的轻量 Wayland 桌面环境"
     ]
   }
 }
