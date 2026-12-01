@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-01T08:29:34+08:00",
+  "updated_at": "2026-12-02T00:21:57+08:00",
   "days": {
-    "20261124": [
-      "康奈尔大学指出知识类任务做推理 RL 会让模型记住自身幻觉",
-      "Philipp Schmid 分享 Gemini 4 Neon 推理档位分层策略",
-      "Elvis Saravia 强调 Agent 需用抽取与决策模型补足确定性",
-      "Gemini API 推出多模态工具返回，Gemini 4 Neon 原生读音视频与文档",
-      "Oracle AI Agent Memory 上线图像原生记忆，纯文本即可召回历史图片",
-      "Canva MCP 正式全面开放，Agent 可产出可编辑设计与视频",
-      "Richpanel 用多模型分工在 30 天内自动化 50% 客服支持",
-      "Replit 开源本地个人 Agent Amuse，关键动作前强制人工审批",
-      "LangChain 开源内部设计 Agent Content Studio，单条 Slack 指令出素材"
-    ],
     "20261125": [
       "Anthropic 发布沙箱逃逸评测 Siren：测试 Agent 面对诱惑时会不会越界",
       "研究验证 LLM 可凭前 20% 训练日志预测最终结果",
@@ -90,6 +79,17 @@
       "OpenAI Codex Cloud 新增浏览器与桌面操控，支持在线构建测试与复现 Bug",
       "SpaceXSI 将 Cursor 并入 Grok Build，重写 Agents Window 并加入电脑操控",
       "智谱 GLM-5.4 落地 Loop Transformer，不堆参数应对 Agent 复杂任务算力成本"
+    ],
+    "20261202": [
+      "inclusionAI 提出 Skill-Venus：让 Agent 在执行中自主搜索并加载技能",
+      "IBM Research 分享配置化 Harness 工程：VAKRA 给 CUGA 带来的经验",
+      "Bowerbird：面向长程视觉编程 Agent 的策略进化与内化框架",
+      "自奖励探索：让小型自托管 Agent 从单次部署反馈中持续学习",
+      "clara：面向人与编程 Agent 协作的仓库内项目看板",
+      "LangChain 升级 LangSmith Agent Platform，用统一记录打通开发全周期",
+      "Kernel 获 6000 万美元 B 轮融资，为 Agent 打造专属安全浏览器层",
+      "AllenAI 推出开源深度研究 Agent DR Tulu 2",
+      "Draftmux：用于润色编程 Agent 输出文本的专用图形界面"
     ]
   }
 }
