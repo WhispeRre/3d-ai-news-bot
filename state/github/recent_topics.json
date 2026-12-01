@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-01T03:12:14+08:00",
+  "updated_at": "2026-12-02T06:40:21+08:00",
   "days": {
-    "20261124": [
-      "qualixar/brief2mp4：文字 brief 一键产出验收成片",
-      "simplexai-labs/linger：在自己电脑上跑的个人 Agent",
-      "recon007jf/Blenda4D：给 Blender 装上动效工作台",
-      "morajabi/poo：清掉开发和 Agent 吃掉的磁盘",
-      "AFK-surf/xnulinux：把 macOS 内核塞进 Linux 跑"
-    ],
     "20261125": [
       "xikhar/papercraft：让 Agent 做出立体折纸风三维场景的 Skill",
       "erkamyaman/safe-anything：一条命令扫出代码漏洞与 Agent 配置风险",
@@ -56,6 +49,13 @@
       "clipy-recorder/clipy：让编程 Agent 直接看屏幕和视频的开源录屏",
       "Marvisak/VIctory：用 Rust 在 Windows 上原生跑 Xbox 版 GTA VI",
       "antfu/gpu-icons-search：跑在浏览器 WebGPU 上的超轻量图标语义搜索"
+    ],
+    "20261202": [
+      "sherwinvishesh/clara：给人与编程 Agent 共用的仓库内看板",
+      "QuixiAI/nvdriver：Rust 写的开源 NVIDIA 内核驱动",
+      "gokayfem/glsl-studies：454 份程序化 GLSL 图形研究",
+      "antfu/img-auto-parallax：给任意图片加端侧景深视差",
+      "Nwflower/Reims-Go：Windows 上一键跑 GPU 加速 macOS 虚拟机"
     ]
   }
 }

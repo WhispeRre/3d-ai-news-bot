@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:12:14+08:00",
+  "updated_at": "2026-12-02T06:40:21+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -170,6 +170,11 @@
     "https://github.com/Marvisak/VIctory": "20261201",
     "https://github.com/pierre-borckmans/clove": "20261201",
     "https://github.com/antfu/gpu-icons-search": "20261201",
-    "https://github.com/clipy-recorder/clipy": "20261201"
+    "https://github.com/clipy-recorder/clipy": "20261201",
+    "https://github.com/gokayfem/glsl-studies": "20261202",
+    "https://github.com/QuixiAI/nvdriver": "20261202",
+    "https://github.com/sherwinvishesh/clara": "20261202",
+    "https://github.com/Nwflower/Reims-Go": "20261202",
+    "https://github.com/antfu/img-auto-parallax": "20261202"
   }
 }
