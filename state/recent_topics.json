@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-01T09:10:36+08:00",
+  "updated_at": "2026-12-02T01:22:12+08:00",
   "days": {
-    "20261124": [
-      "Z.ai 发布 GLM-5.4：首用 Loop Transformer，发力 3D 着色器与 CAD 建模",
-      "Anthropic 推出 Claude Ship：让 AI Agent 自动审阅、修复并批准代码变更",
-      "黄仁勋正式重返英伟达任 CEO，公司市值大涨逾三成（跟进）",
-      "OpenAI 展示 GPT-6.2 直接在 Blender 中复原 1915 年旧金山世博会 3D 场景",
-      "Google DeepMind 用 Gemini 4 Neon 凭历史照片重建可交互 3D 图灵书房",
-      "Unity 官方详解：实时 3D 项目何时用 Unity CLI「氛围编程」，何时买托管基建",
-      "dashsplat：把行车记录仪视频变成可再次「开进去」的 3D 世界",
-      "NoPeWorld：专门解决世界模型物体「穿模」问题的防穿透方案",
-      "S2D-Splat：先静态后动态的自动驾驶场景高斯泼溅前馈重建",
-      "Gemini API 升级：工具与子 Agent 可原生返回视频、音频和文档片段",
-      "OpenAI 与思科开源 Shirudo：让 AI Agent 在不停机下动态防御 Linux 系统",
-      "Google DeepMind 用多 Agent 结合形式化验证，将量子模拟成本降至十分之一",
-      "据报 SpaceXSI 转向算力出租：Anthropic 月付约 31 亿美元，Grok 图像团队被解散",
-      "企业客服 AI 独角兽 Sierra 融资 17.5 亿美元，半年估值翻倍至 300 亿美元",
-      "育碧成立新工作室 Motherbrain，专注开发 AI 驱动的游戏体验"
-    ],
     "20261125": [
       "Anthropic 宣布 MCP SDK 月下载量破 7 亿，协议新增后台任务与文件上传",
       "亚马逊据报 75 亿美元收购 Decart，押注软件优化追赶英伟达",
@@ -127,6 +110,23 @@
       "Deemos（Hyper3D）宣布 Rodin Gen-1/1.5 退役，Gen-2.5 低模档将免费开放",
       "Luma 上线 Brand Kit 与 Character Library，强化多镜头一致性",
       "亚马逊 AWS 推出 AI 原生办公套件 Quick Docs / Sheets / Slides"
+    ],
+    "20261202": [
+      "阶跃星辰正式发布旗舰 Agent 模型 Step 5",
+      "NVIDIA 发布 Nemotron 4 开源多模态模型家族，专为长任务 Agent 设计",
+      "OpenAI 200 亿美元融资遇阻，估值下调至 1.25 万亿美元",
+      "Mundo：用可编辑场景程序打造可定制世界模型",
+      "AAAWorld：评测大模型单提示词生成 3A 级游戏的基准",
+      "PixelForge AI：支持 MCP 协作的本地像素美术工作室",
+      "LongWM-Bench：长周期交互世界模型评测基准",
+      "4K4World：支持 4K 分辨率的前馈式 3D 高斯泼溅重建",
+      "CleanJepa：零框架冗余的纯 PyTorch JEPA 世界模型库",
+      "Ai2 开源 4B 深度研究 Agent「DR Tulu 2」",
+      "百度开源 Unlimited-SVG：轻量化图像转可编辑矢量图模型",
+      "Mistral 详解 Voxtral Transcribe 3 实时语音转写技术",
+      "OpenAI 与 AWS 在 re:Invent 扩大合作，推进企业 AI 落地",
+      "Anthropic 未发布模型曝出后量子密码理论弱点，OpenAI 紧急警告",
+      "Agent 专用安全浏览器层 Kernel 完成 6000 万美元 B 轮融资"
     ]
   }
 }
