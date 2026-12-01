@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-11-30T09:10:15+08:00",
+  "updated_at": "2026-12-01T09:10:36+08:00",
   "days": {
-    "20261123": [
-      "OpenAI 发文：用困惑度衡量前沿 AI 进展，倡议行业共同尺子",
-      "film-director-skill-plugin：Agent 当导演，从剧本做到剪辑、Blender 代理与配音",
-      "腾讯 Q3：资本开支猛增，AI 算力采购拖累利润与现金流",
-      "Tesla 推出 Reality View：多摄像头融合成实时 360° 跟车「类 GTA」视图",
-      "WSMs：World Snapshot Models 官方代码开源",
-      "评测：编程 Agent 孤立测试很强，模拟职场完成率不足一成",
-      "腾讯元宝×KCL 发布首个基于群聊构建的 Agent 记忆基准",
-      "姚顺雨 Reddit AMA：回应混元 4 的算力、刷榜与 RSI",
-      "达瓦科技走「重控制、轻渲染」路线，扎进片场做工业级 AI 视频",
-      "Meshy 亮相 Epic AI MegaJam：展示用其资产做出的多款游戏"
-    ],
     "20261124": [
       "Z.ai 发布 GLM-5.4：首用 Loop Transformer，发力 3D 着色器与 CAD 建模",
       "Anthropic 推出 Claude Ship：让 AI Agent 自动审阅、修复并批准代码变更",
@@ -122,6 +110,23 @@
       "Mistral 展示托管 Agent 与 SDK 方案，演示 Mistral Large 4 修复生产级安全漏洞",
       "开发者曝光 Google Antigravity 自定义 Agent 消耗 4 倍 Token 额度",
       "对标 Lovable 与 Replit 的印度 AI 编程创企 Rocket 因融资取消宣布关停"
+    ],
+    "20261201": [
+      "Meshy 正式推出桌面端 3D 打印 Agent「Meshy Agent Desktop App」",
+      "SpaceXSI 将 600 亿美元收购的 Cursor 并入 Grok Build，重写 Agents Window",
+      "Anthropic 推迟下一代模型预训练六周并呼吁立法给前沿 AI「限速」",
+      "cad-to-3d：CAD 平面图直出可交互 3D 建筑白模的 Agent Skill",
+      "mesh-repair-mcp：面向 3D 网格修复的本地 MCP 服务",
+      "MeshAxiom：面向可编程 3D 世界的 Agent 原生基础架构",
+      "服装绑定工具 METATAILOR 3.0 发布，新增 Blender 插件与 MCP 支持",
+      "mono-4dgs：单张租用显卡即可将单人视频转为 4D 高斯泼溅",
+      "Kiln：支持局部编辑与复杂度控制的「美术级」网格生成方案",
+      "OpenAI Codex Cloud 新增浏览器与桌面操控能力",
+      "阿里通义发布全双工实时语音模型 Qwen-Audio-3.1-Live",
+      "Mistral 开源 1.2B 多模态向量模型 Clipstral",
+      "Deemos（Hyper3D）宣布 Rodin Gen-1/1.5 退役，Gen-2.5 低模档将免费开放",
+      "Luma 上线 Brand Kit 与 Character Library，强化多镜头一致性",
+      "亚马逊 AWS 推出 AI 原生办公套件 Quick Docs / Sheets / Slides"
     ]
   }
 }
