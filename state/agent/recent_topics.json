@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:29:31+08:00",
+  "updated_at": "2026-12-01T08:29:34+08:00",
   "days": {
-    "20261123": [
-      "SWE-CoWork：Coding Agent 在模拟职场完整过关不足一成",
-      "腾讯元宝×KCL 发布 GroupAssistBench：群聊记忆「会召回」不等于「会服务」",
-      "Harrison Chase：Agent 平台不能只谈 runtime，还缺可观测与治理",
-      "Google 等提出 BuggyMLE：往可跑通的 ML 仓库里注入 bug，按难度扩评测",
-      "Akshay Pachaar：用 CAG 缓存静态知识，避免每次查询都打向量库",
-      "Perplexity 上线 Monitor API：定时搜网，有实质变化才 webhook 叫醒 Agent",
-      "Pandex：经 MCP 向 Agent 提供欧洲多国官方法律文本",
-      "Karpo：System 1 决策小模型 + System 2 规划，浏览器 Agent 又快又省",
-      "mobile-agent-testers：免费 CI 上 20 路 Claude Code 并行测真机流",
-      "fast-anything：跟进 rust-anything，只让 Agent 改掉最慢的那 5%"
-    ],
     "20261124": [
       "康奈尔大学指出知识类任务做推理 RL 会让模型记住自身幻觉",
       "Philipp Schmid 分享 Gemini 4 Neon 推理档位分层策略",
@@ -90,6 +78,18 @@
       "社区曝光 Google Antigravity 通过 ACP 接入自定义 Agent 消耗 4 倍配额",
       "Stripe 黑五数据：AI 购物 Agent 交易量涨 36%，有用户单日授权消费超 1 万美元",
       "业余天文学家用 OpenAI Codex 挖掘旧 NASA 数据，发现疑似新系外行星"
+    ],
+    "20261201": [
+      "Philipp Schmid 拆解 Agent Swarms：用共享留言板与独立验证器做并行协作",
+      "Meta 等提出 MemRSI：让 Agent 自主进化记忆管理机制",
+      "PocketRL：单张 RTX 5090 花 4.71 美元完成 7B 模型 RLVR 后训练",
+      "LangChain 通过 ISO/IEC 42001 认证，分享用链路追踪与评测作审计证据",
+      "ratchet：把 CLAUDE.md 与 SKILL.md 护栏编译为确定性规则",
+      "unprompted：面向编程 Agent 的反 AI 味前端设计 Skill 与 UI Linter",
+      "LangSmith 上线用户级追踪，支持按用户分组统计 Agent 调用与成本",
+      "OpenAI Codex Cloud 新增浏览器与桌面操控，支持在线构建测试与复现 Bug",
+      "SpaceXSI 将 Cursor 并入 Grok Build，重写 Agents Window 并加入电脑操控",
+      "智谱 GLM-5.4 落地 Loop Transformer，不堆参数应对 Agent 复杂任务算力成本"
     ]
   }
 }

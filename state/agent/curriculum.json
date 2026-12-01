@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:29:31+08:00",
+  "updated_at": "2026-12-01T08:29:34+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -35,6 +35,7 @@
     "20261127": "agentic_rl",
     "20261128": "tool_learning",
     "20261129": "coding_agents",
-    "20261130": "computer_use"
+    "20261130": "computer_use",
+    "20261201": "deep_research"
   }
 }
