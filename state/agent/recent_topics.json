@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:21:57+08:00",
+  "updated_at": "2026-12-03T05:50:09+08:00",
   "days": {
-    "20261125": [
-      "Anthropic 发布沙箱逃逸评测 Siren：测试 Agent 面对诱惑时会不会越界",
-      "研究验证 LLM 可凭前 20% 训练日志预测最终结果",
-      "VoiceArena 开放语音与语音 Agent 独立评测框架",
-      "Google Workspace 官方 MCP 服务器与 gwscli 全面开放，内置人工审批",
-      "Anthropic 扩展 MCP 协议：新增后台任务、用户追问与文件上传",
-      "Pydantic AI 发布 v2.74.0：核心层新增 Computer Use 工具契约",
-      "Cognition 发布编程模型 SWE-2.1：基于 Kimi K3 纯强化学习训练",
-      "Anthropic 推出 Claude Ship 测试版：Agent 自动审查、修复并批准 PR",
-      "Datasette 发布 datasette-charts 0.2a0：对话 Agent 复用底层图表工具"
-    ],
     "20261126": [
       "Anthropic 复盘：用多组 Claude Agent 将 Messages API 从 Python 迁至 Rust",
       "Philipp Schmid：针对 Gemini 4 Neon 重构上下文工程，清理拖慢新模型的旧护栏",
@@ -90,6 +79,19 @@
       "Kernel 获 6000 万美元 B 轮融资，为 Agent 打造专属安全浏览器层",
       "AllenAI 推出开源深度研究 Agent DR Tulu 2",
       "Draftmux：用于润色编程 Agent 输出文本的专用图形界面"
+    ],
+    "20261203": [
+      "微软拆解 Durable Agent 正式版：会话历史与执行完成证明必须分开",
+      "阿里云 Quick BI：数据分析 Agent 靠语义层双核与五阶段幻觉控制进生产",
+      "微软提出 Freehand：前沿模型上，最小 Harness 反而更强",
+      "上海 AI Lab 发布 AgentDoG2：高效刻画与缓解长程 Agent 涌现风险",
+      "VideoRSI：用统一 4D 状态验证 3D 场景程序，驱动代码生视频自改进",
+      "forma：1.2MB 纯 Rust 无头 3D 引擎，自带 CLI 与 MCP，专为 Agent 改写",
+      "Pydantic AI 发布 v2.78.0：新增 WorkLog 与 ResetCompaction 管上下文",
+      "OpenAI 开源 mcpfs：以 MCP 暴露文件系统工具",
+      "AllenAI 发布 MolmoWeb 2：开源视觉网页 Agent，用 RL 在真实站点上练长程浏览",
+      "OpenAI 为 Codex 上线 SVG & 3D Design 插件：不会 Blender 也能出可编辑图与 3D",
+      "Google DeepMind：多 Agent 团队改量子算法，用 Lean 形式化验证保正确"
     ]
   }
 }

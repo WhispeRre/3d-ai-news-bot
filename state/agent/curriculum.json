@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:21:57+08:00",
+  "updated_at": "2026-12-03T05:50:09+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -37,6 +37,7 @@
     "20261129": "coding_agents",
     "20261130": "computer_use",
     "20261201": "deep_research",
-    "20261202": "agent_harness"
+    "20261202": "agent_harness",
+    "20261203": "domain_agents"
   }
 }
