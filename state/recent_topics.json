@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-02T01:22:12+08:00",
+  "updated_at": "2026-12-03T06:43:09+08:00",
   "days": {
-    "20261125": [
-      "Anthropic 宣布 MCP SDK 月下载量破 7 亿，协议新增后台任务与文件上传",
-      "亚马逊据报 75 亿美元收购 Decart，押注软件优化追赶英伟达",
-      "3DCodeFactory：为 3D 编程 Agent 扩充高质量训练数据",
-      "hello-3dneko：AI Agent 驱动的风格化 3D 角色编排与自动重拓扑",
-      "cloud-blender-skills：面向编程 Agent 的 29 项 Blender 技能包",
-      "3AGameFactory-Motion：用 Agent 为各类 3D 资产自动绑骨并生成动作",
-      "NVIDIA 发布教程：用 Diffusers 在本地设备运行世界模型 Cosmos 3 Nano",
-      "LichtFeld 发布官方 Blender 插件：支持在 Blender 内直接交换数据并训练",
-      "ArgsWorld：用自回归扩散模型统一高斯泼溅的重建、生成与外推",
-      "百度开源文心 5.5 Flash Preview，采用 Apache 2.0 协议",
-      "Google Workspace 官方 MCP 服务与命令行工具正式全面开放",
-      "Anthropic 支持将 Claude Artifacts 一键安装为独立桌面应用",
-      "Anthropic 股价跌破 83 美元 IPO 发行价，引发 AI 创企估值担忧",
-      "Deemos（Hyper3D）图/文/网格转低模能力全面上线 fal.ai",
-      "Meshy 携手 XR 厂商 VITURE，助力 Liquid 开启公测并达成赛事合作"
-    ],
     "20261126": [
       "PartAgent：融合 2D 与 3D 专家的闭环 3D 部件分割 Agent",
       "Anthropic 分享：如何用多 Claude Agent 团队将核心 API 从 Python 迁至 Rust",
@@ -127,6 +110,22 @@
       "OpenAI 与 AWS 在 re:Invent 扩大合作，推进企业 AI 落地",
       "Anthropic 未发布模型曝出后量子密码理论弱点，OpenAI 紧急警告",
       "Agent 专用安全浏览器层 Kernel 完成 6000 万美元 B 轮融资"
+    ],
+    "20261203": [
+      "Amazon 发布首个开源权重大模型 Ergo",
+      "forma：1.2MB 纯 Rust 无头 3D 建模引擎，专为 AI Agent 打造",
+      "智谱发布 GLM-5.4：首用 Loop Transformer，Day 0 登陆 Mistral Cloud",
+      "OpenAI Codex 上线 SVG & 3D Design 插件，零基础也能出可编辑 3D",
+      "Lumine 2：号称首个能打通完整 3A 游戏的通用 Agent",
+      "VideoRSI：用可验证的 3D 场景程序，让代码生视频自我改进",
+      "Video Models as Generative Renderers：把视频模型当作生成式渲染器",
+      "Motubrain 2.0：面向 Agent 的世界-动作模型",
+      "OpenAI 主动式助手 Dots 向全球 ChatGPT Plus 用户开放",
+      "Ai2 开源 MolmoWeb 2：会长时间浏览网页的视觉 Web Agent",
+      "Freehand：少预设的通用 Agent 套件，随模型变强反超官方框架",
+      "Ora 获 7500 万美元融资：要让整个网页对 AI Agent「可读可操作」",
+      "AWS 首次把 Anthropic Claude 送进客户自己的数据中心",
+      "OmAI 联汇再获融资，加码端侧物理 AI 基础模型"
     ]
   }
 }
