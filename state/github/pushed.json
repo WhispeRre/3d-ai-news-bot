@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:40:21+08:00",
+  "updated_at": "2026-12-03T11:51:35+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -175,6 +175,11 @@
     "https://github.com/QuixiAI/nvdriver": "20261202",
     "https://github.com/sherwinvishesh/clara": "20261202",
     "https://github.com/Nwflower/Reims-Go": "20261202",
-    "https://github.com/antfu/img-auto-parallax": "20261202"
+    "https://github.com/antfu/img-auto-parallax": "20261202",
+    "https://github.com/Root0ne/gguf-radar": "20261203",
+    "https://github.com/finiteloop/truss": "20261203",
+    "https://github.com/wrong-nebula/forma": "20261203",
+    "https://github.com/IgorAherne/Spellcast3d": "20261203",
+    "https://github.com/Robbyant/lingbot-map-v2": "20261203"
   }
 }
