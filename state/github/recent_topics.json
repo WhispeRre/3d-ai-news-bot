@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-03T11:51:35+08:00",
+  "updated_at": "2026-12-04T12:20:03+08:00",
   "days": {
-    "20261126": [
-      "n8n-io/nod：自带独立电脑和审批流的开源个人 Agent",
-      "opensetlabs/openset-llm：纯 CPU 8GB 内存跑 27B 大模型的推理引擎",
-      "kajisho5/ffmpeg-skill：给编程 Agent 用的本地 FFmpeg 剪辑工具集",
-      "erkamyaman/rea-games：逆向游戏并跨引擎重建且逐帧验证玩法一致",
-      "Spilveru/mergeon：用 Rust 与 GPUI 写的 GPU 加速桌面 Git 客户端"
-    ],
     "20261127": [
       "Moh4696/inkworks-skill：让 Agent 生成工程图纸风交互式 3D 原理页",
       "alesha-pro/llm.asm：纯 x86-64 汇编手写的 14KB 大模型推理与裸机 OS",
@@ -56,6 +49,13 @@
       "Robbyant/lingbot-map-v2：流式三维重建几何基座模型",
       "finiteloop/truss：专为 Agent 写软件设计的编程语言",
       "Root0ne/gguf-radar：扫描 GGUF 恶意负载与毒化模板"
+    ],
+    "20261204": [
+      "firecrawl/yoji：任务日历与 Agent 同屏的工作区",
+      "NebuSec/ArtexPot：让渗透 Agent 自投罗网的反杀蜜罐",
+      "DEEIX-AI/cpui：纯 CPU 渲染的轻量 Rust 桌面 UI",
+      "luka0x12/Lyra：单卡从零训出的完整小模型管线",
+      "Danil0v3s/ui-catalogue：五千多份可检索的 UI 设计镜像"
     ]
   }
 }

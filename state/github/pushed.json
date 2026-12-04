@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:51:35+08:00",
+  "updated_at": "2026-12-04T12:20:03+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -180,6 +180,11 @@
     "https://github.com/finiteloop/truss": "20261203",
     "https://github.com/wrong-nebula/forma": "20261203",
     "https://github.com/IgorAherne/Spellcast3d": "20261203",
-    "https://github.com/Robbyant/lingbot-map-v2": "20261203"
+    "https://github.com/Robbyant/lingbot-map-v2": "20261203",
+    "https://github.com/luka0x12/Lyra": "20261204",
+    "https://github.com/NebuSec/ArtexPot": "20261204",
+    "https://github.com/firecrawl/yoji": "20261204",
+    "https://github.com/DEEIX-AI/cpui": "20261204",
+    "https://github.com/Danil0v3s/ui-catalogue": "20261204"
   }
 }
