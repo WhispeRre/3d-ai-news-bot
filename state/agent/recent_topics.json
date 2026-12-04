@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-03T05:50:09+08:00",
+  "updated_at": "2026-12-04T08:29:23+08:00",
   "days": {
-    "20261126": [
-      "Anthropic 复盘：用多组 Claude Agent 将 Messages API 从 Python 迁至 Rust",
-      "Philipp Schmid：针对 Gemini 4 Neon 重构上下文工程，清理拖慢新模型的旧护栏",
-      "滑铁卢大学提出 Delegent：前沿模型主导规划，本地小模型接管常规子任务降本",
-      "港科大与 NVIDIA 提出 MLEvolver：面向多轮实验研究 Agent 的 Harness 设计",
-      "Pydantic AI 发布 v2.75.0：隔离低权限工作区文件，防止污染系统指令",
-      "Mastra 发布 @mastra/core@1.86.0：数据集评测支持防崩溃持久化执行",
-      "sap-data-mcp：面向 SAP S/4HANA 的只读审计型 MCP 服务器",
-      "Google DeepMind 让 AI Agent 自主掌管部分算力，为下一代 Gemini 跑实验",
-      "Cognition 在 Devin Bots 推出 Org Charts：单画布统筹多 Agent 进度与人工介入",
-      "亚马逊与 Meta 谈判解禁购物 Agent Muse，焦点落在广告分成与搜索控制权"
-    ],
     "20261127": [
       "Philipp Schmid 复盘 MCP 演进：为什么 2027 年它仍是 Agent Harness 的集成层",
       "NVIDIA 提出上下文管理协同设计：训练模型自主管上下文，推理引擎协同加速",
@@ -92,6 +80,17 @@
       "AllenAI 发布 MolmoWeb 2：开源视觉网页 Agent，用 RL 在真实站点上练长程浏览",
       "OpenAI 为 Codex 上线 SVG & 3D Design 插件：不会 Blender 也能出可编辑图与 3D",
       "Google DeepMind：多 Agent 团队改量子算法，用 Lean 形式化验证保正确"
+    ],
+    "20261204": [
+      "Anthropic 用 Honeytoken 与推理钩子遏制越界 Agent",
+      "UT Austin 提出 ext：给 Agent Harness 一套可验证的 eBPF 式扩展",
+      "OpenAI 拆解对齐测量三件套：静态评测、线上观测与对抗审计",
+      "AWS 在 MCP 服务器里用令牌编排强制工具调用顺序",
+      "Vercel AI SDK 发布 ai@7.1.0：Harness 适配、Steering 与 Code Mode",
+      "Google ADK Python 发布 v2.16.0：Grounding 校验与多目标 Agent 优化",
+      "browser-pilot：面向编程 Agent 的原生 CDP 浏览器 QA 与 MCP",
+      "openJiuwen 拆解企业级多 Agent：资源池化、多副本与邮储落地",
+      "极客公园复盘企业 AI Coding：工具提速了，交付却没涨多少"
     ]
   }
 }
