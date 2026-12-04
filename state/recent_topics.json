@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:43:09+08:00",
+  "updated_at": "2026-12-04T09:11:01+08:00",
   "days": {
-    "20261126": [
-      "PartAgent：融合 2D 与 3D 专家的闭环 3D 部件分割 Agent",
-      "Anthropic 分享：如何用多 Claude Agent 团队将核心 API 从 Python 迁至 Rust",
-      "亚马逊与 Meta 谈判解封 AI 购物 Agent「Muse」，争夺电商搜索与广告主导权",
-      "inkworks-skill：让 AI Agent 生成工程图纸风的交互式 3D 原理演示页",
-      "agy-colab-plugin：打通 Google Colab 的 MCP 插件，支持 Blender 批量渲染",
-      "GoldiBench：评测专业编辑 Agent 能否拿捏「工具用多少」的分寸感",
-      "A Mesh to Remember：用显式 3D 网格解决交互式视频世界的外观漂移",
-      "NVIDIA 发布 Nemotron-Labs-VisualCreation：探索「像素即代码」的 Agent 视觉创作",
-      "Meshy 展示 Unity 地形植被新工作流：串联多模型一键刷出游戏级资产",
-      "Meta 开源 AgentBox：面向 AI Agent 的分布式容器编排器",
-      "腾讯混元 Hy4 flash 支持 AngelSlim 量化本地运行（跟进）",
-      "Google DeepMind 透露：AI Agent 已接管部分算力自主跑 Gemini 实验",
-      "Meshy 预告 3D 打印新能力：展示 132 个零件、1.8 米轨道的可动机械结构",
-      "华人计算机视觉泰斗离开苹果二次创业，专注下一代空间与物理 AI",
-      "Anthropic 调研 58 家美企近 300 个 AI 项目：近五分之一尚未产生商业价值"
-    ],
     "20261127": [
       "Meshy 7.5 开始推送：3D 模型面数压缩约 50 倍且画质几乎无损",
       "OpenGame 发布：把 20 多款编程 Agent 变成全栈 AI 游戏工作室",
@@ -126,6 +109,23 @@
       "Ora 获 7500 万美元融资：要让整个网页对 AI Agent「可读可操作」",
       "AWS 首次把 Anthropic Claude 送进客户自己的数据中心",
       "OmAI 联汇再获融资，加码端侧物理 AI 基础模型"
+    ],
+    "20261204": [
+      "MiniMax 发布旗舰模型 M4：2.74 万亿参数、百万上下文，降低对高端显存依赖",
+      "Ai2 开源 Molmo 3：视觉语言模型补上 3D 感知与空间定位",
+      "Mistral 发布物理基础模型 Crashtral：秒级预测整车碰撞轨迹",
+      "rust-blender-mcp：用 Rust 重写 Blender MCP，工具调用号称快约 20 倍",
+      "roblox-devkit-ai：为 Claude Code 打造 Roblox 游戏 Agent 工具包",
+      "ARC3D：用 LLM Agent 把行车视频与激光雷达拼成可拆解完整三维场景",
+      "Splagent：用高斯泼溅引导 Agent，发现并重建可单独编辑的室内物体",
+      "Articulating Static Splats：让 Agent 给静态高斯泼溅加上可交互关节",
+      "Apple 发布 FastFrames：把自回归视频生成压到可交互延迟",
+      "Anthropic 提出用蜜罐令牌遏制越权 Agent：越界即检测并阻断",
+      "Google Gemini API 上线对话中途改指令与换工具预览",
+      "Sebastian Raschka 盘点：开源权重模型与闭源前沿究竟差多远",
+      "Google 推出实验性游戏共创工具 Pillowfort：支持发布 2D 与 3D 游戏",
+      "Steam 调研：超八成新游从未突破 10 人同时在线，AI 内容加剧曝光难题",
+      "OpenAI 与 SpaceX 达成新协议，恢复向 Build（原 Cursor）提供 Astra 等模型"
     ]
   }
 }
