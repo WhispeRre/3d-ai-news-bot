@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-04T09:11:01+08:00",
+  "updated_at": "2026-12-05T09:10:33+08:00",
   "days": {
-    "20261127": [
-      "Meshy 7.5 开始推送：3D 模型面数压缩约 50 倍且画质几乎无损",
-      "OpenGame 发布：把 20 多款编程 Agent 变成全栈 AI 游戏工作室",
-      "OpenAI 修复计费漏洞：GPT-6.2 Astra 额度消耗加快 40%、Sol 加快 25%",
-      "Karpathy 实测 Opus 5.5：7 小时写 4.5 万行代码生成真实数据游戏地图",
-      "PostMesh：用流式模型与自奖励后训练快速生成「美术级」四边面网格",
-      "ReMeDi：重参数化金属与非金属假设，提升单图 PBR 材质估计精度",
-      "LiteRT 社区移植 Idol：安卓手机离线将单张照片转为 3D 高斯泼溅",
-      "腾讯混元开源 DFly2：Hy4 flash 投机解码器为 Agent 任务提速 4.2 倍",
-      "Mistral 展示 Mistral Large 4 视觉定位能力：称在地图定位上超越闭源前沿模型",
-      "Nous Research 推出 Hermes Agent 官方 Obsidian 连接器，打通本地知识库",
-      "MAGI-2 开源权重并主打成本低九成，视频大模型进入性价比竞争阶段",
-      "蔚来发布世界模型 3.0：智驾训练提效 5 倍，座舱同步引入强化学习",
-      "智谱高管辟谣 GLM-5.5 延期传闻：称国产万卡训练进展顺利"
-    ],
     "20261128": [
       "腾讯混元发布 Hy3D 3.6：聚焦高模表面整洁度与结构细节",
       "OpenAI 秘密打造「Athena」数据平台，用语义层减少 AI Agent 猜错",
@@ -126,6 +111,21 @@
       "Google 推出实验性游戏共创工具 Pillowfort：支持发布 2D 与 3D 游戏",
       "Steam 调研：超八成新游从未突破 10 人同时在线，AI 内容加剧曝光难题",
       "OpenAI 与 SpaceX 达成新协议，恢复向 Build（原 Cursor）提供 Astra 等模型"
+    ],
+    "20261205": [
+      "通义开源 Qwen4-35B-A3B：原生多模态 MoE，激活约 3B、百万上下文",
+      "blender-ai-mcp-addon：给 Blender 装上 AI 助手与 MCP 多 Agent",
+      "Black Forest Labs 发布 FLUX 3.1 Image：约三秒百万像素编辑，1.5 美分起",
+      "DuetCrafter：建模 Agent 混用原生 3D 生成与几何工具冲高保真网格",
+      "splat-walkthrough：把高斯泼溅渲成「像手机拍的」漫游视频",
+      "TopoRefine：几何引导修拓扑，提升原生 3D 网格细节与完整度",
+      "Wayfarer：免训练扩展可四处逛的 3D 高斯泼溅世界",
+      "NAVER 发布 Seoul World Model 2：真实城市从地面到天空的 Agent 仿真",
+      "微软发布 Sico-GUI 系列：用 Agent 交互数据闭环进化 GUI 操控",
+      "谷歌发布 Agent Compute Engine：面向安全运行 AI 智能体的算力引擎",
+      "Gemini API 上线额度档位即时升级，并称缓存命中率多数场景提升超 10%",
+      "豆包上线「工作 AI 同事」：进通讯录、走审批，全组共用一个 Agent",
+      "媒体称 OpenAI 年化营收徘徊约 500 亿美元，当季增长近乎停滞"
     ]
   }
 }
