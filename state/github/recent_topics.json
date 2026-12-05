@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-04T12:20:03+08:00",
+  "updated_at": "2026-12-05T12:20:20+08:00",
   "days": {
-    "20261127": [
-      "Moh4696/inkworks-skill：让 Agent 生成工程图纸风交互式 3D 原理页",
-      "alesha-pro/llm.asm：纯 x86-64 汇编手写的 14KB 大模型推理与裸机 OS",
-      "nexu-io/opengame：把编程 Agent 变成全栈 3D AI 游戏工作室",
-      "koorchik/swarmy：终端里的多编程 Agent 实时监控与花费看板",
-      "click6067-ship-it/token-tv：把 5 美元桌面小电视变成 Agent 像素宠物"
-    ],
     "20261128": [
       "ag-ui-protocol/ag-ui：连接任意 Agent 与前端应用的开放交互协议",
       "axelered/papyrus：单容器自托管的 AI 文档解析与私有 OCR 服务",
@@ -56,6 +49,13 @@
       "DEEIX-AI/cpui：纯 CPU 渲染的轻量 Rust 桌面 UI",
       "luka0x12/Lyra：单卡从零训出的完整小模型管线",
       "Danil0v3s/ui-catalogue：五千多份可检索的 UI 设计镜像"
+    ],
+    "20261205": [
+      "okimesem1983/blender-ai-mcp-addon：Blender 对话与 MCP 场景助手",
+      "JamesDimachkie/make-the-film：57 行短片制作 Agent Skill",
+      "flyhero/antumi：多 Agent 桌面工作台",
+      "PyModel/verdict：本机 Decider 决策 API",
+      "alanfeiyuchang/out-of-body：单摄像头第三人称现实视图"
     ]
   }
 }
