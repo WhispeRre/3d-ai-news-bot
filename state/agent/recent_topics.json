@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-04T08:29:23+08:00",
+  "updated_at": "2026-12-05T08:29:46+08:00",
   "days": {
-    "20261127": [
-      "Philipp Schmid 复盘 MCP 演进：为什么 2027 年它仍是 Agent Harness 的集成层",
-      "NVIDIA 提出上下文管理协同设计：训练模型自主管上下文，推理引擎协同加速",
-      "微软实测 7660 条编程 Agent 轨迹：验证是否存在过度修改问题",
-      "Speculative Encoding 加速多 Agent 蜂群：跨 Agent 复用相同上下文计算",
-      "Pydantic AI 发布 v2.76.0：实时会话支持中途动态暴露工具",
-      "Harrison Chase 分享企业常驻 Agent 蓝图 persistent-agent",
-      "Harrison Chase 谈 Agent 轨迹复用：高效存储层与智能计算缺一不可",
-      "Google Antigravity 揭秘缓存感知路由：缓存命中率涨 4.5% 换来 28% 更多任务量",
-      "Karpathy 实测 Opus 5.5 长程编程：7 小时写 4.5 万行代码构建美国真实数据地图",
-      "Clay 拆解 GTM Agent 实践：为何客户反感模型选择器及低成本筛选思路"
-    ],
     "20261128": [
       "Philipp Schmid 拆解 Gemini 4 Neon 深度研究 Skill：如何把编程 Agent 变成研究员",
       "Anthropic 多 Agent 角色拆分实验：协调开销可能超过实际干活",
@@ -91,6 +79,17 @@
       "browser-pilot：面向编程 Agent 的原生 CDP 浏览器 QA 与 MCP",
       "openJiuwen 拆解企业级多 Agent：资源池化、多副本与邮储落地",
       "极客公园复盘企业 AI Coding：工具提速了，交付却没涨多少"
+    ],
+    "20261205": [
+      "Sierra 用 Codex 两天完成角色权限改造，跳过自建 Harness",
+      "EvoMap：用经验基因与失败轨迹让蜂群 Agent 可遗传",
+      "研究实测：自改 Harness 能提任务分，却不会让 Agent 更会自我改进",
+      "八模型跑 Claude Code / Codex / Pi：固定模型下换 Harness 成功率几乎不动",
+      "Gemini API 上线对话中途 system_input：可改指令与增删工具且保缓存",
+      "谷歌发布 Agent Compute Engine：微虚机沙箱外置凭证与检查点恢复",
+      "Pydantic AI 发布 v2.79.0：工具行为标注、循环检测默认开、动态输出",
+      "（跟进）Latent Space 深挖 Grok Bot 1.0：Skill 先复述任务，并用盲测给技能打分",
+      "Dmitry Frank 提出五档 vibe 光谱：生产代码默认停在「看懂再合」"
     ]
   }
 }
