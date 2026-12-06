@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-05T09:10:33+08:00",
+  "updated_at": "2026-12-06T09:11:15+08:00",
   "days": {
-    "20261128": [
-      "腾讯混元发布 Hy3D 3.6：聚焦高模表面整洁度与结构细节",
-      "OpenAI 秘密打造「Athena」数据平台，用语义层减少 AI Agent 猜错",
-      "OpenAI 反诉苹果窃密并施压供应商，AI 个人硬件争夺战升级",
-      "Datum：让 AI Agent 主导 CAD 零件设计与力学计算的工程编辑器",
-      "ww-auto-model-extractor-skill：面向 Blender 与 UE 的游戏角色资产交接 Skill",
-      "paper-vinyl：让 Agent 在 Blender 中自动生成纸艺微缩动画短片",
-      "蚂蚁灵波发布 LingBot-Map 2.0：能自我修正「空间记忆」的流式三维重建模型",
-      "Pi4：上海 AI Lab 开源 4D 场景几何与运动重建基础模型",
-      "Meta 与 AMI Labs 三项新研究力挺 JEPA 世界模型路线",
-      "OpenAI 展示语音＋WebMCP 交互式商城方案，让任意 Agent 直接调用网页工具",
-      "Google 工程师分享 Gemini 4 Neon 深度研究 Skill：并行子 Agent 变身科研助手",
-      "20 个 AI Agent 组队 4 天跑 350 次实验，刷新 ClickBench 性能纪录",
-      "AI 编程 Agent 加速《GTA 6》泄露版 PC 逆向，冲击游戏大厂错峰发售模式",
-      "Meshy 启动全球创作者合作计划，零粉丝门槛加码 3D 内容生态",
-      "微软 CEO 纳德拉承认放缓应届生招聘，优先推进「软件工厂」AI 转型"
-    ],
     "20261129": [
       "Google DeepMind 发布「人类初试」评测：前沿模型连续执行仍频频翻车，视觉感知占 73% 失误",
       "世界模型机器人创企 Embo 获 1.1 亿美元种子轮融资，用互联网视频与仿真训练通用机器人大脑",
@@ -126,6 +109,18 @@
       "Gemini API 上线额度档位即时升级，并称缓存命中率多数场景提升超 10%",
       "豆包上线「工作 AI 同事」：进通讯录、走审批，全组共用一个 Agent",
       "媒体称 OpenAI 年化营收徘徊约 500 亿美元，当季增长近乎停滞"
+    ],
+    "20261206": [
+      "OpenAI 与 Anthropic 联合声明：未发布模型发现现有互联网加密弱点",
+      "Bilawal Sidhu 用 Agent 集群从 YouTube 视频重建金庙「活」3D 数字孪生",
+      "World Labs Atlas：单图空间外扩，可导出高斯泼溅与碰撞网格",
+      "The Verge 访谈 Odyssey：用世界模型驱动现实机器人",
+      "Mistral 发布编程 Agent「Vibe」，主打大型代码库",
+      "Apple 提出 CoRe：理解与生成共用一套上下文表征",
+      "LangChain 创始人：工单系统正是 Agent 工程的关键基础设施",
+      "媒体称 Cognition（Devin）估值约 780 亿美元，Baseten 约 300 亿",
+      "Meshy 与 Monid 合作，把 3D 生成能力接到 Agent",
+      "The Decoder：国产团队在美企收紧后转向蒸馏 Gemini 4"
     ]
   }
 }
