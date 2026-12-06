@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:20:20+08:00",
+  "updated_at": "2026-12-06T12:21:40+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -190,6 +190,11 @@
     "https://github.com/JamesDimachkie/make-the-film": "20261205",
     "https://github.com/alanfeiyuchang/out-of-body": "20261205",
     "https://github.com/flyhero/antumi": "20261205",
-    "https://github.com/PyModel/verdict": "20261205"
+    "https://github.com/PyModel/verdict": "20261205",
+    "https://github.com/grafana/agento11y": "20261206",
+    "https://github.com/michaelrubloff/splat-walkthrough": "20261206",
+    "https://github.com/openai/mcpfs": "20261206",
+    "https://github.com/DimitriFourny/vibeOS": "20261206",
+    "https://github.com/Niko1221/Strata": "20261206"
   }
 }

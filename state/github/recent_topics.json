@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-05T12:20:20+08:00",
+  "updated_at": "2026-12-06T12:21:40+08:00",
   "days": {
-    "20261128": [
-      "ag-ui-protocol/ag-ui：连接任意 Agent 与前端应用的开放交互协议",
-      "axelered/papyrus：单容器自托管的 AI 文档解析与私有 OCR 服务",
-      "qianyiai/KuroCat：支持 MCP 捏脸的 3D/2D 桌面打字猫伴侣",
-      "Reukix/Reloc：免越狱的 iOS 本机虚拟外设级 GPS 定位模拟",
-      "gary23w/f-ck_data_brokers：自动向数据经纪商发删除请求的隐私脚本"
-    ],
     "20261129": [
       "DeadInternetStudios/100x-engineer-skill：用形式化验证把 Agent 代码打磨到可上线",
       "google-labs-code/stitch-skills：遵循开放标准的 Google Stitch 设计技能库",
@@ -56,6 +49,13 @@
       "flyhero/antumi：多 Agent 桌面工作台",
       "PyModel/verdict：本机 Decider 决策 API",
       "alanfeiyuchang/out-of-body：单摄像头第三人称现实视图"
+    ],
+    "20261206": [
+      "michaelrubloff/splat-walkthrough：高斯溅射一键渲成手机漫游视频",
+      "openai/mcpfs：把 MCP 服务器挂成只读文件系统",
+      "DimitriFourny/vibeOS：LLM 四天写完的 arm64 桌面系统",
+      "Niko1221/Strata：消费级硬件一键跑本地大模型",
+      "grafana/agento11y：编程 Agent 与自建 Agent 的可观测性"
     ]
   }
 }
