@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-05T08:29:46+08:00",
+  "updated_at": "2026-12-06T08:30:53+08:00",
   "days": {
-    "20261128": [
-      "Philipp Schmid 拆解 Gemini 4 Neon 深度研究 Skill：如何把编程 Agent 变成研究员",
-      "Anthropic 多 Agent 角色拆分实验：协调开销可能超过实际干活",
-      "递归群体智能研究指出多 Agent 组队生效的前提：信息互补与共享",
-      "Hamel Husain 谈 Agent 评测：别迷信公开榜单，直接看失败样本",
-      "Pydantic AI 发布 v2.77.0：对话存储新增三类主流数据库后端",
-      "AgntX-Hunter：面向 OpenCode 的范围受限红队与渗透测试框架",
-      "antigravity-codex-worker：高阶模型当架构师、本地 Codex CLI 当沙箱编码员",
-      "OpenAI 拆解对话式电商 Agent：语音、决策 API 与 WebMCP 协同",
-      "20 个 AI Agent 组队 4 天跑 350 次实验，刷新 ClickBench 公开纪录",
-      "OpenAI 被曝开发 Athena 数据平台，用语义层减少数据 Agent 乱猜口径"
-    ],
     "20261129": [
       "英国 AI 安全研究所质疑 Agent 监控评测：换种测试漏检率飙升至近 23%",
       "新研究探索用编程 Agent 读懂仿真源码写策略，在多场景替代强化学习",
@@ -90,6 +78,14 @@
       "Pydantic AI 发布 v2.79.0：工具行为标注、循环检测默认开、动态输出",
       "（跟进）Latent Space 深挖 Grok Bot 1.0：Skill 先复述任务，并用盲测给技能打分",
       "Dmitry Frank 提出五档 vibe 光谱：生产代码默认停在「看懂再合」"
+    ],
+    "20261206": [
+      "Harrison Chase：工单系统解决 Agent 工程三大难题",
+      "443 个开源 LangGraph 系统实证：多数并非真正多 Agent",
+      "DeepMind：主张用任务边界服务生态理解 AI，而非单一统一 Agent",
+      "Claude Code 上线实验性代码模式：用 JavaScript 编排工具调用",
+      "Claude Code「不再询问」被曝会把密钥写进本地配置并流入公开仓库",
+      "亚马逊云科技开始为 Agent 重构云：从开发协作到数据与隔离"
     ]
   }
 }
