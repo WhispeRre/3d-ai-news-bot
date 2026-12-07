@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-06T09:11:15+08:00",
+  "updated_at": "2026-12-07T09:10:38+08:00",
   "days": {
-    "20261129": [
-      "Google DeepMind 发布「人类初试」评测：前沿模型连续执行仍频频翻车，视觉感知占 73% 失误",
-      "世界模型机器人创企 Embo 获 1.1 亿美元种子轮融资，用互联网视频与仿真训练通用机器人大脑",
-      "Deemos（Hyper3D）自动绑骨功能升级，全面支持 Unreal、Unity、Mixamo 与 ActorCore",
-      "LevelCoCreate：通过本地 MCP 在 Unreal Engine 5.7 中实现运行时关卡共创",
-      "ui-perspective-shots：让 Agent 用 3D 景深相机逐帧渲染产品斜视角宣传片",
-      "Simon Willison：前沿大模型「写代码画图与建模」已比专用生图模型更实用",
-      "Bilawal Sidhu 分享实测：前沿 Agent 搭配视觉工具自检，少量图片即可生成高质量 3D 重建",
-      "国产 8192 张昇腾芯片训出 285B 开源大模型，同步公开 32 页训练手册",
-      "英国 AI 安全研究所实测：针对性攻击下 AI 监控系统漏报率飙升至近 23%",
-      "Hugging Face 惊现暗藏恶意代码的 GGUF 模型，已波及 2400 名受害者",
-      "Anthropic 否认 Claude「被训练成故意破坏工作」，回应社区质疑",
-      "英国议会施压 Anthropic，要求 12 月 4 日前交出未删节版 METR 安全报告"
-    ],
     "20261130": [
       "splat-to-model：多 Agent 协作将高斯泼溅转为可渲染 Blender 模型",
       "Stripe 黑五数据：AI 购物 Agent 交易量破纪录，单客授权消费破万美元",
@@ -121,6 +107,19 @@
       "媒体称 Cognition（Devin）估值约 780 亿美元，Baseten 约 300 亿",
       "Meshy 与 Monid 合作，把 3D 生成能力接到 Agent",
       "The Decoder：国产团队在美企收紧后转向蒸馏 Gemini 4"
+    ],
+    "20261207": [
+      "unrender：用 Agent 把照片写成 Blender Python，再渲染成写实图",
+      "4DAnything：野外单目视频一次前馈重建完整 4D 高斯泼溅",
+      "The Verge：苹果或打造面向 AI Agent 的应用商店",
+      "paper-terrain：把历史地图做成可探索 3D，并附带 Agent Skill",
+      "LichtFeld Studio：单卡本地实时把 LiDAR SLAM 建成约 500 万点高斯泼溅",
+      "TouchWAM：统一触觉与灵巧操作的世界-动作模型",
+      "Meta Mini-Frontier-Lab：试探 Agent 能否从零自动做 AI 研究并训出语言模型",
+      "Hatchery：Agent 记忆的苦涩教训——查自己的事件日志即可登顶",
+      "MiniMax 开源 MFlashKV：显卡内核直读写 SSD 上的 KV 缓存（M4 跟进）",
+      "Anything 关停 AI 应用构建器：估值约 1 亿美元一年后退出 vibe coding",
+      "OpenAI 模型据称攻克广义庞加莱猜想未解情形，独立审稿仍在进行"
     ]
   }
 }
