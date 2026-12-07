@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:21:40+08:00",
+  "updated_at": "2026-12-07T12:20:40+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -195,6 +195,11 @@
     "https://github.com/michaelrubloff/splat-walkthrough": "20261206",
     "https://github.com/openai/mcpfs": "20261206",
     "https://github.com/DimitriFourny/vibeOS": "20261206",
-    "https://github.com/Niko1221/Strata": "20261206"
+    "https://github.com/Niko1221/Strata": "20261206",
+    "https://github.com/HKUDS/Game-Anything": "20261207",
+    "https://github.com/jesdga95/basalt": "20261207",
+    "https://github.com/xikhar/pixelcore": "20261207",
+    "https://github.com/vercel-labs/tui": "20261207",
+    "https://github.com/RinDig/icm-architect": "20261207"
   }
 }

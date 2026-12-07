@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-06T12:21:40+08:00",
+  "updated_at": "2026-12-07T12:20:40+08:00",
   "days": {
-    "20261129": [
-      "DeadInternetStudios/100x-engineer-skill：用形式化验证把 Agent 代码打磨到可上线",
-      "google-labs-code/stitch-skills：遵循开放标准的 Google Stitch 设计技能库",
-      "batanus/lip-dictation：在 Mac 本地用唇语无声操控 Claude Code",
-      "os6/nospeaker：让静音的 MacBook 触控板用震动马达开口说话",
-      "beautifulrem/tdl-next：Rust 重写的高速可断点续传 Telegram 传输工具"
-    ],
     "20261130": [
       "StarKnightt/golden-line：纯代码 WebGPU 蒸汽火车 3D 场景",
       "shizaishiwo323/scroll-remote：手机遥控且可旋转 3D 模型的网页演示",
@@ -56,6 +49,13 @@
       "DimitriFourny/vibeOS：LLM 四天写完的 arm64 桌面系统",
       "Niko1221/Strata：消费级硬件一键跑本地大模型",
       "grafana/agento11y：编程 Agent 与自建 Agent 的可观测性"
+    ],
+    "20261207": [
+      "RinDig/icm-architect：用文件夹结构当 Agent 架构",
+      "xikhar/pixelcore：Agent 像素美术游戏与动画 Skill",
+      "vercel-labs/tui：TypeScript 终端应用编译成原生",
+      "jesdga95/basalt：面向 Blackwell 的本地推理引擎",
+      "HKUDS/Game-Anything：把任意知识变成可玩的 AI 游戏"
     ]
   }
 }
