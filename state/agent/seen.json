@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:30:53+08:00",
+  "updated_at": "2026-12-07T08:29:30+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1467,6 +1467,20 @@
     "https://mistral.ai/products/vibe": "20261206",
     "https://x.com/hwchase17/status/2129354992222151135": "20261206",
     "https://simonwillison.net/2026/Dec/5/datasette-llm": "20261206",
-    "https://simonwillison.net/2026/Dec/5/datasette-agent": "20261206"
+    "https://simonwillison.net/2026/Dec/5/datasette-agent": "20261206",
+    "https://github.com/sidharthrajaram/walle": "20261207",
+    "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026": "20261207",
+    "https://github.com/ethanplusai/designtaste": "20261207",
+    "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": "20261207",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "20261207",
+    "https://infoq.cn/article/XmvfSmNkTp214EKmZA4g": "20261207",
+    "https://geekpark.net/news/374949": "20261207",
+    "https://x.com/akshay_pachaar/status/2129640314420052121": "20261207",
+    "https://geekpark.net/news/374935": "20261207",
+    "https://x.com/omarsar0/status/2129637887700308179": "20261207",
+    "https://github.com/agnogad/ohmyrust": "20261207",
+    "https://qbitai.com/2026/12/515599.html": "20261207",
+    "https://ghollbeck.github.io/claude-coke-blog": "20261207",
+    "https://x.com/dair_ai/status/2129638749063770496": "20261207"
   }
 }

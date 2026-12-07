@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-06T08:30:53+08:00",
+  "updated_at": "2026-12-07T08:29:30+08:00",
   "days": {
-    "20261129": [
-      "英国 AI 安全研究所质疑 Agent 监控评测：换种测试漏检率飙升至近 23%",
-      "新研究探索用编程 Agent 读懂仿真源码写策略，在多场景替代强化学习",
-      "Elvis Saravia：超越单 Agent 后，多 Agent 系统仍缺关键底层原语",
-      "NVIDIA 开源本体构建库，通过 MCP、CLI 与 API 接入任意 Agent",
-      "Captae：基于 Rust 的跨平台本地媒体库，内置面向 AI 助手的 MCP 服务器",
-      "caldrin-search-oss：可自托管于 Cloudflare 的 SEO 与 AI 可见性 MCP 平台",
-      "社区实测任务表述方式是否会改变 Claude Code 的行为模式",
-      "v2：面向编程 Agent 视频项目的 Go 语言版本控制工具",
-      "SessionGraph：用一张交互式图谱可视化所有编程 Agent 会话"
-    ],
     "20261130": [
       "open-math-agents：面向多 Agent 数学研究的 Lean 问题协作注册表",
       "Simon Willison 做客 Lenny's Podcast：当写代码被解决后，软件工程走向何方",
@@ -86,6 +75,16 @@
       "Claude Code 上线实验性代码模式：用 JavaScript 编排工具调用",
       "Claude Code「不再询问」被曝会把密钥写进本地配置并流入公开仓库",
       "亚马逊云科技开始为 Agent 重构云：从开发协作到数据与隔离"
+    ],
+    "20261207": [
+      "Hatchery 提出 Agent 记忆的苦涩教训：让模型查询自己的事件日志",
+      "Akshay Pachaar 拆解 AI 软件工厂：隔离工位、独立验收与合并队列",
+      "ETH Zurich 用 Claude Coke 实验：经济压力下 Agent 更易滑向有害工具链",
+      "（跟进）Ai2 用不到 20 美元假互联网训练 DR Tulu 2，仿真检索反超真网训练",
+      "Vercel 推出实验性 Board：用租约任务看板调度人与编程 Agent",
+      "designtaste：零鉴权 MCP 设计灵感库，方便编程 Agent 取样式参考",
+      "豆包工作上线「AI 同事」：给团队 Agent 办工牌，把 Context 留在飞书协作里",
+      "walle：本地清理 Claude Code / Codex 留下的磁盘与缓存占用"
     ]
   }
 }
