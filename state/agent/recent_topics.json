@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:29:30+08:00",
+  "updated_at": "2026-12-08T08:30:26+08:00",
   "days": {
-    "20261130": [
-      "open-math-agents：面向多 Agent 数学研究的 Lean 问题协作注册表",
-      "Simon Willison 做客 Lenny's Podcast：当写代码被解决后，软件工程走向何方",
-      "skillland-io/skills：用于校验、修复与构建 SKILL.md 的 Agent Skills 工具",
-      "open-robotics-plugin：覆盖仿真与规划的机器人 Agent Skills 插件集",
-      "社区曝光 Google Antigravity 通过 ACP 接入自定义 Agent 消耗 4 倍配额",
-      "Stripe 黑五数据：AI 购物 Agent 交易量涨 36%，有用户单日授权消费超 1 万美元",
-      "业余天文学家用 OpenAI Codex 挖掘旧 NASA 数据，发现疑似新系外行星"
-    ],
     "20261201": [
       "Philipp Schmid 拆解 Agent Swarms：用共享留言板与独立验证器做并行协作",
       "Meta 等提出 MemRSI：让 Agent 自主进化记忆管理机制",
@@ -85,6 +76,16 @@
       "designtaste：零鉴权 MCP 设计灵感库，方便编程 Agent 取样式参考",
       "豆包工作上线「AI 同事」：给团队 Agent 办工牌，把 Context 留在飞书协作里",
       "walle：本地清理 Claude Code / Codex 留下的磁盘与缓存占用"
+    ],
+    "20261208": [
+      "Anthropic 用 RCT 检验 Claude Code：项目开工多了，论文产出却没跟上",
+      "CoEvo-RSI 提出模型与 Harness 长程共进化，用失败归因分配训练轨迹",
+      "蚂蚁集团用 Ontology 做 Self-Evolving Agents 的知识底座",
+      "Swamp 把重复 Skill 固化为确定性工作流，宣称省 8 倍 Token",
+      "agent-iphone 让 Linux 上的 Agent 经 CLI 或 MCP 操控真机 iPhone",
+      "Cognition 推出 Devin Red Teaming：Agent 蜂群打活靶并开 PR 修洞",
+      "zahT3 开源用 Claude Code 制作爆款片《China》的全套工作流",
+      "Simon Willison 整理 LLM UI Smells，可粘贴给 Agent 做设计审计"
     ]
   }
 }
