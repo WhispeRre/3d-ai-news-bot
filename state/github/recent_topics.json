@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-07T12:20:40+08:00",
+  "updated_at": "2026-12-08T12:20:21+08:00",
   "days": {
-    "20261130": [
-      "StarKnightt/golden-line：纯代码 WebGPU 蒸汽火车 3D 场景",
-      "shizaishiwo323/scroll-remote：手机遥控且可旋转 3D 模型的网页演示",
-      "erkamyaman/rust-anything：带行为校验的跨语言迁移 Rust 工具",
-      "sol1560/Captae：带 MCP 与本地转录的跨平台媒体库",
-      "oxydizer/rediwm：单进程 Zig 写的轻量 Wayland 桌面环境"
-    ],
     "20261201": [
       "software-mansion/typegpu-kit：面向 Web 与 React Native 的 TypeGPU 模块包",
       "pierre-borckmans/clove：自带已装依赖的写时复制 Git 工作树工具",
@@ -56,6 +49,13 @@
       "vercel-labs/tui：TypeScript 终端应用编译成原生",
       "jesdga95/basalt：面向 Blackwell 的本地推理引擎",
       "HKUDS/Game-Anything：把任意知识变成可玩的 AI 游戏"
+    ],
+    "20261208": [
+      "wrong-nebula/sculta：面向 Agent 的轻量无头 3D 引擎",
+      "sidharthrajaram/walle：帮编程 Agent 打扫磁盘残留",
+      "sai2fast/zword：给 Agent 用的二进制反编译引擎",
+      "fzakaria/tabc：把容器跑进浏览器标签页",
+      "storytold/photocraft：纯 Rust 重写的开源 Photoshop"
     ]
   }
 }
