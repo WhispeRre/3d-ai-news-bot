@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-07T09:10:38+08:00",
+  "updated_at": "2026-12-08T09:13:05+08:00",
   "days": {
-    "20261130": [
-      "splat-to-model：多 Agent 协作将高斯泼溅转为可渲染 Blender 模型",
-      "Stripe 黑五数据：AI 购物 Agent 交易量破纪录，单客授权消费破万美元",
-      "密码学界 21 人专家组筹备声明，AI 实验室疑在理论密码分析取得重大突破",
-      "world-forge：让编程 Agent 自动搭建并打磨浏览器端 3D 小世界",
-      "reponebula：每三天自动更新的 3D 开源仓库与 Agent 技能地图",
-      "SteerQuant：世界-动作模型的动作引导量化误差调控方案",
-      "Manifold AI 流形空间登顶 RoboDojo 主榜，主打「无需 Agent」物理 AI 路线",
-      "GigaChat4 系列开源模型登顶 Hugging Face 热门榜，含 708B 与 37B 双版本",
-      "Mistral 展示托管 Agent 与 SDK 方案，演示 Mistral Large 4 修复生产级安全漏洞",
-      "开发者曝光 Google Antigravity 自定义 Agent 消耗 4 倍 Token 额度",
-      "对标 Lovable 与 Replit 的印度 AI 编程创企 Rocket 因融资取消宣布关停"
-    ],
     "20261201": [
       "Meshy 正式推出桌面端 3D 打印 Agent「Meshy Agent Desktop App」",
       "SpaceXSI 将 600 亿美元收购的 Cursor 并入 Grok Build，重写 Agents Window",
@@ -120,6 +107,21 @@
       "MiniMax 开源 MFlashKV：显卡内核直读写 SSD 上的 KV 缓存（M4 跟进）",
       "Anything 关停 AI 应用构建器：估值约 1 亿美元一年后退出 vibe coding",
       "OpenAI 模型据称攻克广义庞加莱猜想未解情形，独立审稿仍在进行"
+    ],
+    "20261208": [
+      "Nvidia、Microsoft、OpenAI 与 Notion 推动 Interoperable Context，让 Agent 技能与知识可跨平台带走",
+      "Ani4D：单目视频重建可绑骨、可动画的 4D 网格，并用 Agent 流水线扩充动作数据",
+      "GeoMeshy：让 Agent 用代码写出游戏可用 3D 模型，无需图像/3D 生成器、Blender 或 GPU",
+      "meshmuse：Blender 内嵌 AI 助手，可对话建物体/材质/灯光，并对外提供 MCP",
+      "claykit：面向脚本与 Agent 的无头精确布尔建模，附带 MCP 与多格式导出",
+      "UniGaussianGPT：自回归边生成边理解可拆解的 3D 高斯场景",
+      "Meta LoopMap：用前馈 Transformer 循环做运动恢复结构（SfM）",
+      "Robust3R：在缺图、噪声深度与错误位姿下仍稳住的前馈三维重建",
+      "Anthropic 随机试验：给 400 名社科研究者 Claude Code，半年新开实证项目多 14%，论文产出未增",
+      "NVlabs/nanolize：把任意仓库压成「nano」版，约减半代码并保留选定行为",
+      "Hugging Face 开放 Harness Adapter：用小适配器专训开源模型如何更会用 Agent 工具链",
+      "Deemos（Hyper3D）拆解高模到低模：匹配、干净边环与秒级重拓扑如何为烘焙做准备",
+      "TechCrunch：称英伟达与北京监管方曾有秘密协议，助力中国 AI 实验室追赶"
     ]
   }
 }
