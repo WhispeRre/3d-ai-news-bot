@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:20:21+08:00",
+  "updated_at": "2026-12-09T02:27:16+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -205,6 +205,11 @@
     "https://github.com/storytold/photocraft": "20261208",
     "https://github.com/sai2fast/zword": "20261208",
     "https://github.com/wrong-nebula/sculta": "20261208",
-    "https://github.com/sidharthrajaram/walle": "20261208"
+    "https://github.com/sidharthrajaram/walle": "20261208",
+    "https://github.com/QwinkleTee/fastsh": "20261209",
+    "https://github.com/marselnenaj/tiny-voca-de": "20261209",
+    "https://github.com/righrasliastif1987/quadsmith": "20261209",
+    "https://github.com/shengshu-ai/Vidu-S3": "20261209",
+    "https://github.com/aks796/Vista": "20261209"
   }
 }

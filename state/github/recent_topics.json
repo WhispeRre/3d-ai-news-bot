@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-08T12:20:21+08:00",
+  "updated_at": "2026-12-09T02:27:16+08:00",
   "days": {
-    "20261201": [
-      "software-mansion/typegpu-kit：面向 Web 与 React Native 的 TypeGPU 模块包",
-      "pierre-borckmans/clove：自带已装依赖的写时复制 Git 工作树工具",
-      "clipy-recorder/clipy：让编程 Agent 直接看屏幕和视频的开源录屏",
-      "Marvisak/VIctory：用 Rust 在 Windows 上原生跑 Xbox 版 GTA VI",
-      "antfu/gpu-icons-search：跑在浏览器 WebGPU 上的超轻量图标语义搜索"
-    ],
     "20261202": [
       "sherwinvishesh/clara：给人与编程 Agent 共用的仓库内看板",
       "QuixiAI/nvdriver：Rust 写的开源 NVIDIA 内核驱动",
@@ -56,6 +49,13 @@
       "sai2fast/zword：给 Agent 用的二进制反编译引擎",
       "fzakaria/tabc：把容器跑进浏览器标签页",
       "storytold/photocraft：纯 Rust 重写的开源 Photoshop"
+    ],
+    "20261209": [
+      "QwinkleTee/fastsh：让 Windows 上编程 Agent 更快",
+      "righrasliastif1987/quadsmith：Blender 一键四边面重拓扑",
+      "shengshu-ai/Vidu-S3：实时数字人与视频编辑开源",
+      "aks796/Vista：Switch 上原生跑 PS Vita",
+      "marselnenaj/tiny-voca-de：20MB 德语对话式本地 TTS"
     ]
   }
 }
