@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-09T02:27:16+08:00",
+  "updated_at": "2026-12-10T01:57:06+08:00",
   "days": {
-    "20261202": [
-      "sherwinvishesh/clara：给人与编程 Agent 共用的仓库内看板",
-      "QuixiAI/nvdriver：Rust 写的开源 NVIDIA 内核驱动",
-      "gokayfem/glsl-studies：454 份程序化 GLSL 图形研究",
-      "antfu/img-auto-parallax：给任意图片加端侧景深视差",
-      "Nwflower/Reims-Go：Windows 上一键跑 GPU 加速 macOS 虚拟机"
-    ],
     "20261203": [
       "wrong-nebula/forma：面向 Agent 的轻量无头 3D 建模引擎",
       "IgorAherne/Spellcast3d：本机图生游戏级 3D 资产生成管线",
@@ -56,6 +49,13 @@
       "shengshu-ai/Vidu-S3：实时数字人与视频编辑开源",
       "aks796/Vista：Switch 上原生跑 PS Vita",
       "marselnenaj/tiny-voca-de：20MB 德语对话式本地 TTS"
+    ],
+    "20261210": [
+      "egeozin/open-scenes：一张图变成可交互的 WebGPU 世界",
+      "hindsightai/hindsight：会从经验中学习的 Agent 记忆",
+      "Aditya1404Sal/wasmdroid：在浏览器标签页里跑 Android 17",
+      "LewisOrton/tailremote：0.4MB 的 Tailscale 原生远程桌面",
+      "tiann/iDroid：在安卓上原生跑 iOS 用户态"
     ]
   }
 }

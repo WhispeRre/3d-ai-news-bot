@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:27:16+08:00",
+  "updated_at": "2026-12-10T01:57:06+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -210,6 +210,11 @@
     "https://github.com/marselnenaj/tiny-voca-de": "20261209",
     "https://github.com/righrasliastif1987/quadsmith": "20261209",
     "https://github.com/shengshu-ai/Vidu-S3": "20261209",
-    "https://github.com/aks796/Vista": "20261209"
+    "https://github.com/aks796/Vista": "20261209",
+    "https://github.com/LewisOrton/tailremote": "20261210",
+    "https://github.com/tiann/iDroid": "20261210",
+    "https://github.com/hindsightai/hindsight": "20261210",
+    "https://github.com/egeozin/open-scenes": "20261210",
+    "https://github.com/Aditya1404Sal/wasmdroid": "20261210"
   }
 }
