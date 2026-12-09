@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-08T09:13:05+08:00",
+  "updated_at": "2026-12-09T09:11:16+08:00",
   "days": {
-    "20261201": [
-      "Meshy 正式推出桌面端 3D 打印 Agent「Meshy Agent Desktop App」",
-      "SpaceXSI 将 600 亿美元收购的 Cursor 并入 Grok Build，重写 Agents Window",
-      "Anthropic 推迟下一代模型预训练六周并呼吁立法给前沿 AI「限速」",
-      "cad-to-3d：CAD 平面图直出可交互 3D 建筑白模的 Agent Skill",
-      "mesh-repair-mcp：面向 3D 网格修复的本地 MCP 服务",
-      "MeshAxiom：面向可编程 3D 世界的 Agent 原生基础架构",
-      "服装绑定工具 METATAILOR 3.0 发布，新增 Blender 插件与 MCP 支持",
-      "mono-4dgs：单张租用显卡即可将单人视频转为 4D 高斯泼溅",
-      "Kiln：支持局部编辑与复杂度控制的「美术级」网格生成方案",
-      "OpenAI Codex Cloud 新增浏览器与桌面操控能力",
-      "阿里通义发布全双工实时语音模型 Qwen-Audio-3.1-Live",
-      "Mistral 开源 1.2B 多模态向量模型 Clipstral",
-      "Deemos（Hyper3D）宣布 Rodin Gen-1/1.5 退役，Gen-2.5 低模档将免费开放",
-      "Luma 上线 Brand Kit 与 Character Library，强化多镜头一致性",
-      "亚马逊 AWS 推出 AI 原生办公套件 Quick Docs / Sheets / Slides"
-    ],
     "20261202": [
       "阶跃星辰正式发布旗舰 Agent 模型 Step 5",
       "NVIDIA 发布 Nemotron 4 开源多模态模型家族，专为长任务 Agent 设计",
@@ -122,6 +105,23 @@
       "Hugging Face 开放 Harness Adapter：用小适配器专训开源模型如何更会用 Agent 工具链",
       "Deemos（Hyper3D）拆解高模到低模：匹配、干净边环与秒级重拓扑如何为烘焙做准备",
       "TechCrunch：称英伟达与北京监管方曾有秘密协议，助力中国 AI 实验室追赶"
+    ],
+    "20261209": [
+      "谷歌发布 Nano Banana 3：支持图层拆分、透明底与多轮精修",
+      "World Labs 公开 Atlas 技术报告，预告 2027 年初开源权重",
+      "Roblox 将 AI 做游工具 Build 推向美国市场",
+      "just-add-z：对话驱动 3D 工作区，从照片到绑骨动画无需 Blender",
+      "cuba：26MB 轻量参数化 CAD，Agent 优先并自带 MCP",
+      "Mathes：多 Agent 灵活编排 3D 工具，攻单视图场景重建",
+      "BLIP-3D：全开源文生/图生 3D 配方与训练数据",
+      "H3-Image-to-Splat：单图一键本地生成高斯泼溅",
+      "Code Any Shape：单图一次前馈写出可编辑 3D 程序",
+      "Meta 发布 Muse Ember 1.1：Agent/编程/多模态更强，单任务成本约减半",
+      "Nous Research 推出 Hermes Agent 1.0：本地、远程与云端统一正式版",
+      "Anthropic 禁止用 Claude 研究主流加密算法弱点",
+      "Sketchfab 创始人推出 3D 资产管理平台 lepoly",
+      "OmAI 正式发布端侧物理 AI 决策模型 VLX-Decide",
+      "字节跳动组织调整：CEO 梁汝波兼任大模型负责人"
     ]
   }
 }
