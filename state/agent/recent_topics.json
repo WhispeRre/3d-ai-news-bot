@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-08T08:30:26+08:00",
+  "updated_at": "2026-12-09T08:30:28+08:00",
   "days": {
-    "20261201": [
-      "Philipp Schmid 拆解 Agent Swarms：用共享留言板与独立验证器做并行协作",
-      "Meta 等提出 MemRSI：让 Agent 自主进化记忆管理机制",
-      "PocketRL：单张 RTX 5090 花 4.71 美元完成 7B 模型 RLVR 后训练",
-      "LangChain 通过 ISO/IEC 42001 认证，分享用链路追踪与评测作审计证据",
-      "ratchet：把 CLAUDE.md 与 SKILL.md 护栏编译为确定性规则",
-      "unprompted：面向编程 Agent 的反 AI 味前端设计 Skill 与 UI Linter",
-      "LangSmith 上线用户级追踪，支持按用户分组统计 Agent 调用与成本",
-      "OpenAI Codex Cloud 新增浏览器与桌面操控，支持在线构建测试与复现 Bug",
-      "SpaceXSI 将 Cursor 并入 Grok Build，重写 Agents Window 并加入电脑操控",
-      "智谱 GLM-5.4 落地 Loop Transformer，不堆参数应对 Agent 复杂任务算力成本"
-    ],
     "20261202": [
       "inclusionAI 提出 Skill-Venus：让 Agent 在执行中自主搜索并加载技能",
       "IBM Research 分享配置化 Harness 工程：VAKRA 给 CUGA 带来的经验",
@@ -86,6 +74,19 @@
       "Cognition 推出 Devin Red Teaming：Agent 蜂群打活靶并开 PR 修洞",
       "zahT3 开源用 Claude Code 制作爆款片《China》的全套工作流",
       "Simon Willison 整理 LLM UI Smells，可粘贴给 Agent 做设计审计"
+    ],
+    "20261209": [
+      "OpenAI 用 Codex 规模化协调关键漏洞响应",
+      "Spawn 复盘：Agent 能撑起 700 万行引擎，架构取舍仍靠人类",
+      "汉阳大学实测：AGENTS.md 里的安全规则挡不住违规工具调用",
+      "LangChain 提出 Persistent Agents：目标导向、常驻、持续改进与多端协作",
+      "Anthropic 提醒企业：上线 Agent 前先确认简单代码是否够用",
+      "Microsoft Agent Framework 收紧声明式工作流的 HTTP 与 MCP 出站",
+      "Microsoft A2A Agent for .NET 进入 RC：远程 Agent 可当本地 AIAgent 调用",
+      "browser-use 发布 ui-harness：用 MCP 把手伸向本机 Chrome 与 Mac 应用",
+      "用 Web Time Travel 做预测后训练：把检索切在历史时刻，堵住偷看答案",
+      "AWS 为带 Skills 的 Agent 增加选择准确性与指令遵循评测",
+      "Apify 谈 Agentic Commerce：Agent 买 API 时，预算与未知成本怎么定"
     ]
   }
 }
