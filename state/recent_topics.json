@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-09T09:11:16+08:00",
+  "updated_at": "2026-12-10T00:28:34+08:00",
   "days": {
-    "20261202": [
-      "阶跃星辰正式发布旗舰 Agent 模型 Step 5",
-      "NVIDIA 发布 Nemotron 4 开源多模态模型家族，专为长任务 Agent 设计",
-      "OpenAI 200 亿美元融资遇阻，估值下调至 1.25 万亿美元",
-      "Mundo：用可编辑场景程序打造可定制世界模型",
-      "AAAWorld：评测大模型单提示词生成 3A 级游戏的基准",
-      "PixelForge AI：支持 MCP 协作的本地像素美术工作室",
-      "LongWM-Bench：长周期交互世界模型评测基准",
-      "4K4World：支持 4K 分辨率的前馈式 3D 高斯泼溅重建",
-      "CleanJepa：零框架冗余的纯 PyTorch JEPA 世界模型库",
-      "Ai2 开源 4B 深度研究 Agent「DR Tulu 2」",
-      "百度开源 Unlimited-SVG：轻量化图像转可编辑矢量图模型",
-      "Mistral 详解 Voxtral Transcribe 3 实时语音转写技术",
-      "OpenAI 与 AWS 在 re:Invent 扩大合作，推进企业 AI 落地",
-      "Anthropic 未发布模型曝出后量子密码理论弱点，OpenAI 紧急警告",
-      "Agent 专用安全浏览器层 Kernel 完成 6000 万美元 B 轮融资"
-    ],
     "20261203": [
       "Amazon 发布首个开源权重大模型 Ergo",
       "forma：1.2MB 纯 Rust 无头 3D 建模引擎，专为 AI Agent 打造",
@@ -122,6 +105,22 @@
       "Sketchfab 创始人推出 3D 资产管理平台 lepoly",
       "OmAI 正式发布端侧物理 AI 决策模型 VLX-Decide",
       "字节跳动组织调整：CEO 梁汝波兼任大模型负责人"
+    ],
+    "20261210": [
+      "腾讯混元上线 Hy3D PolyGen 3.0：图片或高模进，美术级低模出",
+      "腾讯 ARC 发布 WorldRender：给“Agent 搭粗模 + 视频模型渲染”做的大数据集",
+      "OpenAI 公开与马自达合作：Codex 里的 Astra 帮工程师设计并仿真汽车零件",
+      "blender-agent-skills：给 AI Agent 装上 8 个 Blender 技能包",
+      "3d-inflate：把任意 PNG “吹”成带贴图的封闭低模",
+      "卖鱼佬看图王：纯 Rust 的 DWG/DXF 引擎，附 MCP 供 Agent 读 CAD 图",
+      "生数/清华发布 Vidu S3：实时 1080p 视频模型，能交互、编辑、用代码驱动游戏",
+      "VAST 发布 EdenLive：参照粗模视频实时渲染出精美画面",
+      "Unity 6.7 LTS 发布：新增 Unity CLI，作为通往 Unity 7 的过渡版",
+      "谷歌全球推出办公 Agent Gemini agent，并可定制专用小 Agent「Minis」",
+      "MiniMax 称其 MiniMax Code 比 Claude Code 少用 57% token，得分只差 0.6 分",
+      "信通院公布全球大模型评测：代码能力前十中国产仅 MiniMax M4",
+      "秘塔把 AI 视频降到 1 分钱/秒：15 秒 2K 视频约 2 毛",
+      "阿里千问创作上线新一代视频模型 HappyWan，首次生成限时免费"
     ]
   }
 }
