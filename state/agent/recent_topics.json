@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-10T08:29:57+08:00",
+  "updated_at": "2026-12-11T01:07:27+08:00",
   "days": {
-    "20261203": [
-      "微软拆解 Durable Agent 正式版：会话历史与执行完成证明必须分开",
-      "阿里云 Quick BI：数据分析 Agent 靠语义层双核与五阶段幻觉控制进生产",
-      "微软提出 Freehand：前沿模型上，最小 Harness 反而更强",
-      "上海 AI Lab 发布 AgentDoG2：高效刻画与缓解长程 Agent 涌现风险",
-      "VideoRSI：用统一 4D 状态验证 3D 场景程序，驱动代码生视频自改进",
-      "forma：1.2MB 纯 Rust 无头 3D 引擎，自带 CLI 与 MCP，专为 Agent 改写",
-      "Pydantic AI 发布 v2.78.0：新增 WorkLog 与 ResetCompaction 管上下文",
-      "OpenAI 开源 mcpfs：以 MCP 暴露文件系统工具",
-      "AllenAI 发布 MolmoWeb 2：开源视觉网页 Agent，用 RL 在真实站点上练长程浏览",
-      "OpenAI 为 Codex 上线 SVG & 3D Design 插件：不会 Blender 也能出可编辑图与 3D",
-      "Google DeepMind：多 Agent 团队改量子算法，用 Lean 形式化验证保正确"
-    ],
     "20261204": [
       "Anthropic 用 Honeytoken 与推理钩子遏制越界 Agent",
       "UT Austin 提出 ext：给 Agent Harness 一套可验证的 eBPF 式扩展",
@@ -88,6 +75,16 @@
       "XON：用 Harness 优化加决策模型压低生产级编程 Agent 的成本",
       "Mazda 与 OpenAI 用 Astra 探索汽车设计 Agent",
       "Google 的 Gemini 企业 Agent 接入 Claude 与 OpenAI 模型，并推出\"Minis\"AI 同事"
+    ],
+    "20261211": [
+      "UNC 发布 RSI-Exam：用可执行研究任务考 Agent 的递归自我改进",
+      "Meta Superintelligence Labs 研究 autoresearch 的规律：效率随 Agent 数呈幂律",
+      "Simon Willison：Agent 要主动把自己在做什么摆给用户看",
+      "Mastra 发布 @mastra/core@1.89.0：Gateway 额度感知",
+      "Exa 估值 70 亿美元：专做给 Agent 用的搜索接口",
+      "PPIO 沙龙聚焦 Agentic RL：别让沙箱不稳定变成后训练噪声",
+      "OpenDCAI 提出 Coding2Anything：编程 Agent 走出软件开发",
+      "Simon Willison 用本地 Qwen 驱动 Datasette Agent 做数据分析"
     ]
   }
 }
