@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-10T01:57:06+08:00",
+  "updated_at": "2026-12-11T03:44:11+08:00",
   "days": {
-    "20261203": [
-      "wrong-nebula/forma：面向 Agent 的轻量无头 3D 建模引擎",
-      "IgorAherne/Spellcast3d：本机图生游戏级 3D 资产生成管线",
-      "Robbyant/lingbot-map-v2：流式三维重建几何基座模型",
-      "finiteloop/truss：专为 Agent 写软件设计的编程语言",
-      "Root0ne/gguf-radar：扫描 GGUF 恶意负载与毒化模板"
-    ],
     "20261204": [
       "firecrawl/yoji：任务日历与 Agent 同屏的工作区",
       "NebuSec/ArtexPot：让渗透 Agent 自投罗网的反杀蜜罐",
@@ -56,6 +49,13 @@
       "Aditya1404Sal/wasmdroid：在浏览器标签页里跑 Android 17",
       "LewisOrton/tailremote：0.4MB 的 Tailscale 原生远程桌面",
       "tiann/iDroid：在安卓上原生跑 iOS 用户态"
+    ],
+    "20261211": [
+      "lurkar/just-add-z：Claude 在聊天里驱动的本地 3D 工作室",
+      "NVlabs/nanolize：让编程 Agent 把代码库重写成一半体积",
+      "Misakago/langcore-live2d-studio：单张角色图拆成 47 层的 Live2D 工作室",
+      "ThinkOffApp/tensorfold-iphone：8GB iPhone 离线跑 35B MoE 模型",
+      "goccy/go-linux：塞进 Go 进程里的真 Linux 内核"
     ]
   }
 }

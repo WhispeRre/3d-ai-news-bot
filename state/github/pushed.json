@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:57:06+08:00",
+  "updated_at": "2026-12-11T03:44:11+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -215,6 +215,11 @@
     "https://github.com/tiann/iDroid": "20261210",
     "https://github.com/hindsightai/hindsight": "20261210",
     "https://github.com/egeozin/open-scenes": "20261210",
-    "https://github.com/Aditya1404Sal/wasmdroid": "20261210"
+    "https://github.com/Aditya1404Sal/wasmdroid": "20261210",
+    "https://github.com/lurkar/just-add-z": "20261211",
+    "https://github.com/ThinkOffApp/tensorfold-iphone": "20261211",
+    "https://github.com/goccy/go-linux": "20261211",
+    "https://github.com/NVlabs/nanolize": "20261211",
+    "https://github.com/Misakago/langcore-live2d-studio": "20261211"
   }
 }
