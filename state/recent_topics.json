@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-10T00:28:34+08:00",
+  "updated_at": "2026-12-11T02:01:48+08:00",
   "days": {
-    "20261203": [
-      "Amazon 发布首个开源权重大模型 Ergo",
-      "forma：1.2MB 纯 Rust 无头 3D 建模引擎，专为 AI Agent 打造",
-      "智谱发布 GLM-5.4：首用 Loop Transformer，Day 0 登陆 Mistral Cloud",
-      "OpenAI Codex 上线 SVG & 3D Design 插件，零基础也能出可编辑 3D",
-      "Lumine 2：号称首个能打通完整 3A 游戏的通用 Agent",
-      "VideoRSI：用可验证的 3D 场景程序，让代码生视频自我改进",
-      "Video Models as Generative Renderers：把视频模型当作生成式渲染器",
-      "Motubrain 2.0：面向 Agent 的世界-动作模型",
-      "OpenAI 主动式助手 Dots 向全球 ChatGPT Plus 用户开放",
-      "Ai2 开源 MolmoWeb 2：会长时间浏览网页的视觉 Web Agent",
-      "Freehand：少预设的通用 Agent 套件，随模型变强反超官方框架",
-      "Ora 获 7500 万美元融资：要让整个网页对 AI Agent「可读可操作」",
-      "AWS 首次把 Anthropic Claude 送进客户自己的数据中心",
-      "OmAI 联汇再获融资，加码端侧物理 AI 基础模型"
-    ],
     "20261204": [
       "MiniMax 发布旗舰模型 M4：2.74 万亿参数、百万上下文，降低对高端显存依赖",
       "Ai2 开源 Molmo 3：视觉语言模型补上 3D 感知与空间定位",
@@ -121,6 +105,22 @@
       "信通院公布全球大模型评测：代码能力前十中国产仅 MiniMax M4",
       "秘塔把 AI 视频降到 1 分钱/秒：15 秒 2K 视频约 2 毛",
       "阿里千问创作上线新一代视频模型 HappyWan，首次生成限时免费"
+    ],
+    "20261211": [
+      "Meshy 上线 T3 Preview：直接生成原生四边面拓扑的低模",
+      "阿里通义开源 Qwen-SVG：把图像、文字和音频生成统一写成代码",
+      "AHa-3D：让 Agent 写 Blender 场景时，用 3D 层面的反馈来迭代",
+      "Coding2Anything：编程 Agent 从写软件扩展到做媒体、搭世界、控硬件",
+      "vitrine：Three.js WebGPU 实时 3D 展厅，附带开源 3D Agent 技能包",
+      "Meta 开源 Grog3D：几张照片就能生成完整的 3D 场景",
+      "PartKey：不用部件标注，让现有 3D 生成器直接产出可拆分部件",
+      "Quadloom Retopo：Blender 一站式重拓扑插件",
+      "谷歌允许用 Google AI Ultra 订阅在 7 款第三方编程 Agent 里用 Gemini 4",
+      "英国 AI 安全研究所：Kimi K3.1 Pro 在新网络攻防靶场上与 Claude Mythos 5 相当",
+      "Anthropic 研究多 Agent 治理：每个 Agent 都合理，群体照样会翻车",
+      "FLUX 开发商 Black Forest Labs 收购 mimic robotics，进军机器人",
+      "给 Agent 做搜索引擎的 Exa 估值达 70 亿美元，一年半涨 10 倍",
+      "Anthropic 推出 Claude Explore：可浏览同事和公开的 Artifacts 作品"
     ]
   }
 }
