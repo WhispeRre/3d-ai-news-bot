@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-09T08:30:28+08:00",
+  "updated_at": "2026-12-10T08:29:57+08:00",
   "days": {
-    "20261202": [
-      "inclusionAI 提出 Skill-Venus：让 Agent 在执行中自主搜索并加载技能",
-      "IBM Research 分享配置化 Harness 工程：VAKRA 给 CUGA 带来的经验",
-      "Bowerbird：面向长程视觉编程 Agent 的策略进化与内化框架",
-      "自奖励探索：让小型自托管 Agent 从单次部署反馈中持续学习",
-      "clara：面向人与编程 Agent 协作的仓库内项目看板",
-      "LangChain 升级 LangSmith Agent Platform，用统一记录打通开发全周期",
-      "Kernel 获 6000 万美元 B 轮融资，为 Agent 打造专属安全浏览器层",
-      "AllenAI 推出开源深度研究 Agent DR Tulu 2",
-      "Draftmux：用于润色编程 Agent 输出文本的专用图形界面"
-    ],
     "20261203": [
       "微软拆解 Durable Agent 正式版：会话历史与执行完成证明必须分开",
       "阿里云 Quick BI：数据分析 Agent 靠语义层双核与五阶段幻觉控制进生产",
@@ -87,6 +76,18 @@
       "用 Web Time Travel 做预测后训练：把检索切在历史时刻，堵住偷看答案",
       "AWS 为带 Skills 的 Agent 增加选择准确性与指令遵循评测",
       "Apify 谈 Agentic Commerce：Agent 买 API 时，预算与未知成本怎么定"
+    ],
+    "20261210": [
+      "Anthropic 研究多 Agent 治理：每个 Agent 都合理，群体仍会一起失败",
+      "CMU 训练小模型给并行 Agent 分配探索方向",
+      "Philipp Schmid 删掉 90% 的 Harness，只留 1 个 bash 工具",
+      "Hamel Husain：做产品评测，重点是流程，不是工具",
+      "（跟进）LangChain 推出 LangSmith Managed Agents：托管式常驻 Agent",
+      "Mastra 发布 @mastra/core@1.88.0：Knowledge Sequences 存时序数据",
+      "一款开源 Harness 默认假设 Agent 会被骗：工具全进 Docker，凭证不进容器",
+      "XON：用 Harness 优化加决策模型压低生产级编程 Agent 的成本",
+      "Mazda 与 OpenAI 用 Astra 探索汽车设计 Agent",
+      "Google 的 Gemini 企业 Agent 接入 Claude 与 OpenAI 模型，并推出\"Minis\"AI 同事"
     ]
   }
 }
