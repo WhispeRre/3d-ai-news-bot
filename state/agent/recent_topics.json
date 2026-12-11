@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-11T01:07:27+08:00",
+  "updated_at": "2026-12-12T02:32:02+08:00",
   "days": {
-    "20261204": [
-      "Anthropic 用 Honeytoken 与推理钩子遏制越界 Agent",
-      "UT Austin 提出 ext：给 Agent Harness 一套可验证的 eBPF 式扩展",
-      "OpenAI 拆解对齐测量三件套：静态评测、线上观测与对抗审计",
-      "AWS 在 MCP 服务器里用令牌编排强制工具调用顺序",
-      "Vercel AI SDK 发布 ai@7.1.0：Harness 适配、Steering 与 Code Mode",
-      "Google ADK Python 发布 v2.16.0：Grounding 校验与多目标 Agent 优化",
-      "browser-pilot：面向编程 Agent 的原生 CDP 浏览器 QA 与 MCP",
-      "openJiuwen 拆解企业级多 Agent：资源池化、多副本与邮储落地",
-      "极客公园复盘企业 AI Coding：工具提速了，交付却没涨多少"
-    ],
     "20261205": [
       "Sierra 用 Codex 两天完成角色权限改造，跳过自建 Harness",
       "EvoMap：用经验基因与失败轨迹让蜂群 Agent 可遗传",
@@ -85,6 +74,16 @@
       "PPIO 沙龙聚焦 Agentic RL：别让沙箱不稳定变成后训练噪声",
       "OpenDCAI 提出 Coding2Anything：编程 Agent 走出软件开发",
       "Simon Willison 用本地 Qwen 驱动 Datasette Agent 做数据分析"
+    ],
+    "20261212": [
+      "微软研究员做 Freehand：让模型自己管理上下文",
+      "Meta FAIR 推出 Mini-Frontier-Lab：让 Agent 在真实训练栈上做长程 AI 研究",
+      "首尔大学提出 B-MEM：用 belief state（信念状态）约束 Agent 用技能",
+      "Philipp Schmid：别对 Agent 说\"改好点\"，让它做个并排投票小工具",
+      "LangChain 发布 langchain 1.6.0：原生工具搜索模式",
+      "LangChain 发布 2027 年 Agent 工程现状报告：安全首次超过质量成为头号障碍",
+      "Latent Space 对话 Lovable CTO：拆解 130 亿美元的 vibe coding 引擎",
+      "Anthropic 全量上线 Claude Duet：主动型工作 Agent 取消候补名单"
     ]
   }
 }

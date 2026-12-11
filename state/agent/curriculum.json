@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:07:27+08:00",
+  "updated_at": "2026-12-12T02:32:02+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -46,6 +46,7 @@
     "20261208": "reflection",
     "20261209": "tool_calling",
     "20261210": "tool_design",
-    "20261211": "context_engineering"
+    "20261211": "context_engineering",
+    "20261212": "long_context_failures"
   }
 }
