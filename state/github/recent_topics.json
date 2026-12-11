@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:44:11+08:00",
+  "updated_at": "2026-12-12T04:55:14+08:00",
   "days": {
-    "20261204": [
-      "firecrawl/yoji：任务日历与 Agent 同屏的工作区",
-      "NebuSec/ArtexPot：让渗透 Agent 自投罗网的反杀蜜罐",
-      "DEEIX-AI/cpui：纯 CPU 渲染的轻量 Rust 桌面 UI",
-      "luka0x12/Lyra：单卡从零训出的完整小模型管线",
-      "Danil0v3s/ui-catalogue：五千多份可检索的 UI 设计镜像"
-    ],
     "20261205": [
       "okimesem1983/blender-ai-mcp-addon：Blender 对话与 MCP 场景助手",
       "JamesDimachkie/make-the-film：57 行短片制作 Agent Skill",
@@ -56,6 +49,13 @@
       "Misakago/langcore-live2d-studio：单张角色图拆成 47 层的 Live2D 工作室",
       "ThinkOffApp/tensorfold-iphone：8GB iPhone 离线跑 35B MoE 模型",
       "goccy/go-linux：塞进 Go 进程里的真 Linux 内核"
+    ],
+    "20261212": [
+      "anomalyco/tear：用确定性模拟抓并发和状态 bug",
+      "erkamyaman/sleepytoken：睡觉时用剩余 AI 额度把想法做成项目",
+      "maobao-ai/banana3-25d-parallax：一张平面图变 60fps 2.5D 视差短片",
+      "itsthecsguy/ratchet：给 CLAUDE.md 和 Skill 做类型检查",
+      "boraiks/circuitplan.com：拍一张电路图，按 3D 步骤插面包板"
     ]
   }
 }

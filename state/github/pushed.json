@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:44:11+08:00",
+  "updated_at": "2026-12-12T04:55:14+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -220,6 +220,11 @@
     "https://github.com/ThinkOffApp/tensorfold-iphone": "20261211",
     "https://github.com/goccy/go-linux": "20261211",
     "https://github.com/NVlabs/nanolize": "20261211",
-    "https://github.com/Misakago/langcore-live2d-studio": "20261211"
+    "https://github.com/Misakago/langcore-live2d-studio": "20261211",
+    "https://github.com/anomalyco/tear": "20261212",
+    "https://github.com/itsthecsguy/ratchet": "20261212",
+    "https://github.com/erkamyaman/sleepytoken": "20261212",
+    "https://github.com/maobao-ai/banana3-25d-parallax": "20261212",
+    "https://github.com/boraiks/circuitplan.com": "20261212"
   }
 }
