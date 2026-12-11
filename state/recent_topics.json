@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-11T02:01:48+08:00",
+  "updated_at": "2026-12-12T00:23:01+08:00",
   "days": {
-    "20261204": [
-      "MiniMax 发布旗舰模型 M4：2.74 万亿参数、百万上下文，降低对高端显存依赖",
-      "Ai2 开源 Molmo 3：视觉语言模型补上 3D 感知与空间定位",
-      "Mistral 发布物理基础模型 Crashtral：秒级预测整车碰撞轨迹",
-      "rust-blender-mcp：用 Rust 重写 Blender MCP，工具调用号称快约 20 倍",
-      "roblox-devkit-ai：为 Claude Code 打造 Roblox 游戏 Agent 工具包",
-      "ARC3D：用 LLM Agent 把行车视频与激光雷达拼成可拆解完整三维场景",
-      "Splagent：用高斯泼溅引导 Agent，发现并重建可单独编辑的室内物体",
-      "Articulating Static Splats：让 Agent 给静态高斯泼溅加上可交互关节",
-      "Apple 发布 FastFrames：把自回归视频生成压到可交互延迟",
-      "Anthropic 提出用蜜罐令牌遏制越权 Agent：越界即检测并阻断",
-      "Google Gemini API 上线对话中途改指令与换工具预览",
-      "Sebastian Raschka 盘点：开源权重模型与闭源前沿究竟差多远",
-      "Google 推出实验性游戏共创工具 Pillowfort：支持发布 2D 与 3D 游戏",
-      "Steam 调研：超八成新游从未突破 10 人同时在线，AI 内容加剧曝光难题",
-      "OpenAI 与 SpaceX 达成新协议，恢复向 Build（原 Cursor）提供 Astra 等模型"
-    ],
     "20261205": [
       "通义开源 Qwen4-35B-A3B：原生多模态 MoE，激活约 3B、百万上下文",
       "blender-ai-mcp-addon：给 Blender 装上 AI 助手与 MCP 多 Agent",
@@ -121,6 +104,22 @@
       "FLUX 开发商 Black Forest Labs 收购 mimic robotics，进军机器人",
       "给 Agent 做搜索引擎的 Exa 估值达 70 亿美元，一年半涨 10 倍",
       "Anthropic 推出 Claude Explore：可浏览同事和公开的 Artifacts 作品"
+    ],
+    "20261212": [
+      "Anthropic 称内部 Model 7 已越过“AI 自动做研究”的预警线",
+      "3D Coding 综述：把“写代码生成 3D”整理成一门完整学科",
+      "路透：DeepSeek 考虑以 2500 亿美元估值 IPO，最早 2 月初递交申请",
+      "Blender-Design-Anchor：在 Blender 里直接“指点”位置交给 AI Agent",
+      "NVIDIA Omniverse 展示：开发者用 OpenAI Codex 搭出物理连锁反应虚拟厨房",
+      "Object Anchor：让“粗模渲染变真实视频”里的每个物体保持一致",
+      "nostos：带持久 3D 场景记忆的可交互世界模型，单卡可玩",
+      "Blender EEVEE 新增 Material Lighting Nodes：在材质里直接掌控光照",
+      "Anthropic 工作 Agent Claude Duet 取消候补，在 150 多国正式上线",
+      "Black Forest Labs 发布首个语言模型 Flung 8B：像画图一样“生成”文字",
+      "Zyphra 发布 ZAYA1.5-8B-Diffusion：8B 扩散模型 SWE-bench 达 61.1%",
+      "李飞飞出任 AMD 首席科学家",
+      "美国众议院两项法案瞄准开源权重模型：要求 KYC 并限制发布权重",
+      "Meshy 推圣诞活动：上传一张照片，生成以朋友为主角的 3D 小游戏"
     ]
   }
 }
