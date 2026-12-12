@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-12T04:55:14+08:00",
+  "updated_at": "2026-12-13T03:42:41+08:00",
   "days": {
-    "20261205": [
-      "okimesem1983/blender-ai-mcp-addon：Blender 对话与 MCP 场景助手",
-      "JamesDimachkie/make-the-film：57 行短片制作 Agent Skill",
-      "flyhero/antumi：多 Agent 桌面工作台",
-      "PyModel/verdict：本机 Decider 决策 API",
-      "alanfeiyuchang/out-of-body：单摄像头第三人称现实视图"
-    ],
     "20261206": [
       "michaelrubloff/splat-walkthrough：高斯溅射一键渲成手机漫游视频",
       "openai/mcpfs：把 MCP 服务器挂成只读文件系统",
@@ -56,6 +49,13 @@
       "maobao-ai/banana3-25d-parallax：一张平面图变 60fps 2.5D 视差短片",
       "itsthecsguy/ratchet：给 CLAUDE.md 和 Skill 做类型检查",
       "boraiks/circuitplan.com：拍一张电路图，按 3D 步骤插面包板"
+    ],
+    "20261213": [
+      "dyfcalid/code-any-shape：一张图写出可编辑的三维程序",
+      "EL4CTEO/rust-blender-mcp：用 Rust 重写的更快 Blender MCP",
+      "ACE-Music/ACE-Music-V1-Flash：本地把文字生成整首歌并边写边播",
+      "warpdotdev/open-factory-spec：把软件工厂写成可版本管理的规范",
+      "Ray-lea/Argus：用 Rust 做的现代 Windows 任务管理器"
     ]
   }
 }
