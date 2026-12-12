@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-12T00:23:01+08:00",
+  "updated_at": "2026-12-13T02:04:27+08:00",
   "days": {
-    "20261205": [
-      "通义开源 Qwen4-35B-A3B：原生多模态 MoE，激活约 3B、百万上下文",
-      "blender-ai-mcp-addon：给 Blender 装上 AI 助手与 MCP 多 Agent",
-      "Black Forest Labs 发布 FLUX 3.1 Image：约三秒百万像素编辑，1.5 美分起",
-      "DuetCrafter：建模 Agent 混用原生 3D 生成与几何工具冲高保真网格",
-      "splat-walkthrough：把高斯泼溅渲成「像手机拍的」漫游视频",
-      "TopoRefine：几何引导修拓扑，提升原生 3D 网格细节与完整度",
-      "Wayfarer：免训练扩展可四处逛的 3D 高斯泼溅世界",
-      "NAVER 发布 Seoul World Model 2：真实城市从地面到天空的 Agent 仿真",
-      "微软发布 Sico-GUI 系列：用 Agent 交互数据闭环进化 GUI 操控",
-      "谷歌发布 Agent Compute Engine：面向安全运行 AI 智能体的算力引擎",
-      "Gemini API 上线额度档位即时升级，并称缓存命中率多数场景提升超 10%",
-      "豆包上线「工作 AI 同事」：进通讯录、走审批，全组共用一个 Agent",
-      "媒体称 OpenAI 年化营收徘徊约 500 亿美元，当季增长近乎停滞"
-    ],
     "20261206": [
       "OpenAI 与 Anthropic 联合声明：未发布模型发现现有互联网加密弱点",
       "Bilawal Sidhu 用 Agent 集群从 YouTube 视频重建金庙「活」3D 数字孪生",
@@ -120,6 +105,20 @@
       "李飞飞出任 AMD 首席科学家",
       "美国众议院两项法案瞄准开源权重模型：要求 KYC 并限制发布权重",
       "Meshy 推圣诞活动：上传一张照片，生成以朋友为主角的 3D 小游戏"
+    ],
+    "20261213": [
+      "OpenAI 发布 GPT-6.3 Astra，原生就能看懂音频和视频",
+      "World Labs 为 Atlas 网页版上线 Darkroom 和 Splat Lens",
+      "报道称 OpenAI 11 月几乎没完成营收目标，仍计划 2027 上半年上市",
+      "Unity 给出四条用 AI Agent 自动准备 3D 数据的流程",
+      "UnrealSensei 开源工作流：一张参考图让 Agent 在 Blender 里搭写实场景",
+      "Meta 开源 Surround：用少量视角生成能控制镜头的 360° 视频",
+      "阿里团队提出 Causal Self Forcing，让少步视频世界模型更能生成长视频",
+      "VITRO 用高斯光线追踪，把玻璃瓶里的物体重建出来",
+      "Ai2 发布 Molmo 3：开源小模型也能做三维空间理解",
+      "MiniMax 向科研机构分级开放内部模型 MIM",
+      "Meta 推出 PSIVal，衡量 Agent 能否在长时间里把事做成",
+      "研究称 OpenAI、谷歌和 Anthropic 依赖同一小撮训练数据供应商"
     ]
   }
 }
