@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:32:02+08:00",
+  "updated_at": "2026-12-13T01:13:06+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1660,6 +1660,29 @@
     "https://infoq.cn/article/zDUe7WeAdyrHDvUH3O98": "20261212",
     "https://x.com/LangChain/status/2131086329073066019": "20261212",
     "https://x.com/dair_ai/status/2131396147482919363": "20261212",
-    "https://qbitai.com/2026/12/516501.html": "20261212"
+    "https://qbitai.com/2026/12/516501.html": "20261212",
+    "https://x.com/hwchase17/status/2131460172417843521": "20261213",
+    "https://geekpark.net/news/375291": "20261213",
+    "https://x.com/cognition/status/2131492670165950751": "20261213",
+    "https://infoq.cn/article/EL2XLV18hFXzxo9WIqo2": "20261213",
+    "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": "20261213",
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": "20261213",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0": "20261213",
+    "https://github.com/51bodila/awesome-chatgpt-trading": "20261213",
+    "https://x.com/OpenAIDevs/status/2131467777986945381": "20261213",
+    "https://github.com/AFangTeam/TriBody-Agents": "20261213",
+    "https://x.com/jerryjliu0/status/2131465522164457941": "20261213",
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql": "20261213",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra": "20261213",
+    "https://x.com/akshay_pachaar/status/2131735777638043956": "20261213",
+    "https://x.com/jerryjliu0/status/2131618737291776108": "20261213",
+    "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to": "20261213",
+    "https://infoq.cn/article/5175ki1D34fEiKI2DBkY": "20261213",
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": "20261213",
+    "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn": "20261213",
+    "arxiv:2612.17119": "20261213",
+    "https://x.com/OpenAIDevs/status/2131497013447729453": "20261213",
+    "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732": "20261213",
+    "https://infoq.cn/article/PdR8vDsy5Y5CFo6zMa53": "20261213"
   }
 }
