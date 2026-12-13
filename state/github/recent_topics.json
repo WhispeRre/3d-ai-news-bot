@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-13T03:42:41+08:00",
+  "updated_at": "2026-12-14T03:09:21+08:00",
   "days": {
-    "20261206": [
-      "michaelrubloff/splat-walkthrough：高斯溅射一键渲成手机漫游视频",
-      "openai/mcpfs：把 MCP 服务器挂成只读文件系统",
-      "DimitriFourny/vibeOS：LLM 四天写完的 arm64 桌面系统",
-      "Niko1221/Strata：消费级硬件一键跑本地大模型",
-      "grafana/agento11y：编程 Agent 与自建 Agent 的可观测性"
-    ],
     "20261207": [
       "RinDig/icm-architect：用文件夹结构当 Agent 架构",
       "xikhar/pixelcore：Agent 像素美术游戏与动画 Skill",
@@ -56,6 +49,13 @@
       "ACE-Music/ACE-Music-V1-Flash：本地把文字生成整首歌并边写边播",
       "warpdotdev/open-factory-spec：把软件工厂写成可版本管理的规范",
       "Ray-lea/Argus：用 Rust 做的现代 Windows 任务管理器"
+    ],
+    "20261214": [
+      "petergpt/cpp-3d-styles：630种动画风格，Agent用C++拍三维片",
+      "heygen-com/hyperframes：用 HTML 渲成可逐帧修改的成片",
+      "papapitufo/atlas：把代码库画成可层层打开的盒子",
+      "hejingzhouai/geminidock：把本机 Gemini 收成后台编程子代理",
+      "DominikScholz/walzer：几行 JavaScript 写成能进应用的歌"
     ]
   }
 }

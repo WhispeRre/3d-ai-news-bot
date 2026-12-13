@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:42:41+08:00",
+  "updated_at": "2026-12-14T03:09:21+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -230,6 +230,11 @@
     "https://github.com/dyfcalid/code-any-shape": "20261213",
     "https://github.com/EL4CTEO/rust-blender-mcp": "20261213",
     "https://github.com/Ray-lea/Argus": "20261213",
-    "https://github.com/ACE-Music/ACE-Music-V1-Flash": "20261213"
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash": "20261213",
+    "https://github.com/petergpt/cpp-3d-styles": "20261214",
+    "https://github.com/DominikScholz/walzer": "20261214",
+    "https://github.com/hejingzhouai/geminidock": "20261214",
+    "https://github.com/heygen-com/hyperframes": "20261214",
+    "https://github.com/papapitufo/atlas": "20261214"
   }
 }
