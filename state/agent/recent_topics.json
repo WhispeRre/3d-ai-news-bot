@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-13T01:13:06+08:00",
+  "updated_at": "2026-12-14T00:26:23+08:00",
   "days": {
-    "20261206": [
-      "Harrison Chase：工单系统解决 Agent 工程三大难题",
-      "443 个开源 LangGraph 系统实证：多数并非真正多 Agent",
-      "DeepMind：主张用任务边界服务生态理解 AI，而非单一统一 Agent",
-      "Claude Code 上线实验性代码模式：用 JavaScript 编排工具调用",
-      "Claude Code「不再询问」被曝会把密钥写进本地配置并流入公开仓库",
-      "亚马逊云科技开始为 Agent 重构云：从开发协作到数据与隔离"
-    ],
     "20261207": [
       "Hatchery 提出 Agent 记忆的苦涩教训：让模型查询自己的事件日志",
       "Akshay Pachaar 拆解 AI 软件工厂：隔离工位、独立验收与合并队列",
@@ -82,6 +74,14 @@
       "OpenAI 发布 GPT-6.3 Astra：Codex 可进入最长一天的 persistent mode",
       "Andon Labs 让三家模型各拿 1000 美元开真店，15 家全部亏损",
       "Jerry Liu 称 Codex 的远程主机能力抬高了换应用的成本"
+    ],
+    "20261214": [
+      "NVIDIA 用 Nanolize 让 Agent 从零重写膨胀代码库",
+      "斯坦福研究者把管理学用到 Agent 团队设计",
+      "O2eg 发布提示词与 Agent 工程实践指南",
+      "mirabase 让人和 Agent 共用文件、知识与记忆",
+      "OpenHands 发布 v1.54.0，补上对话预算和模型发现",
+      "历史学者让 GPT-6.3 Astra 用 Computer Use 操作缩微胶片扫描仪"
     ]
   }
 }

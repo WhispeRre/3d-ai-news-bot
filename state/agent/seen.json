@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:13:06+08:00",
+  "updated_at": "2026-12-14T00:26:23+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1683,6 +1683,19 @@
     "arxiv:2612.17119": "20261213",
     "https://x.com/OpenAIDevs/status/2131497013447729453": "20261213",
     "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732": "20261213",
-    "https://infoq.cn/article/PdR8vDsy5Y5CFo6zMa53": "20261213"
+    "https://infoq.cn/article/PdR8vDsy5Y5CFo6zMa53": "20261213",
+    "https://github.com/O2eg/prompt-and-agent-engineering": "20261214",
+    "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams": "20261214",
+    "https://github.com/Exploit-Garbage/Plumb": "20261214",
+    "https://x.com/hwchase17/status/2131822305332605182": "20261214",
+    "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": "20261214",
+    "https://qbitai.com/2026/12/516677.html": "20261214",
+    "https://github.com/mirabase/mirabase": "20261214",
+    "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0": "20261214",
+    "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes": "20261214",
+    "https://geekpark.net/news/375295": "20261214",
+    "https://x.com/hwchase17/status/2131860752529272905": "20261214",
+    "https://x.com/HamelHusain/status/2132146544363126856": "20261214",
+    "https://infoq.cn/article/ZES8LizghMsKKrd3RfF0": "20261214"
   }
 }
