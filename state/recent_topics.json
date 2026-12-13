@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-13T02:04:27+08:00",
+  "updated_at": "2026-12-14T01:30:37+08:00",
   "days": {
-    "20261206": [
-      "OpenAI 与 Anthropic 联合声明：未发布模型发现现有互联网加密弱点",
-      "Bilawal Sidhu 用 Agent 集群从 YouTube 视频重建金庙「活」3D 数字孪生",
-      "World Labs Atlas：单图空间外扩，可导出高斯泼溅与碰撞网格",
-      "The Verge 访谈 Odyssey：用世界模型驱动现实机器人",
-      "Mistral 发布编程 Agent「Vibe」，主打大型代码库",
-      "Apple 提出 CoRe：理解与生成共用一套上下文表征",
-      "LangChain 创始人：工单系统正是 Agent 工程的关键基础设施",
-      "媒体称 Cognition（Devin）估值约 780 亿美元，Baseten 约 300 亿",
-      "Meshy 与 Monid 合作，把 3D 生成能力接到 Agent",
-      "The Decoder：国产团队在美企收紧后转向蒸馏 Gemini 4"
-    ],
     "20261207": [
       "unrender：用 Agent 把照片写成 Blender Python，再渲染成写实图",
       "4DAnything：野外单目视频一次前馈重建完整 4D 高斯泼溅",
@@ -119,6 +107,15 @@
       "MiniMax 向科研机构分级开放内部模型 MIM",
       "Meta 推出 PSIVal，衡量 Agent 能否在长时间里把事做成",
       "研究称 OpenAI、谷歌和 Anthropic 依赖同一小撮训练数据供应商"
+    ],
+    "20261214": [
+      "anomalyco 开源 baku：给 Agent 用的无界面 Blender",
+      "Direct3D-V3-1.1 登上 Hugging Face：在体素里直接做图生 3D",
+      "Meshy 用 Agent 桌面应用排出磁悬浮零件布局，并打印底座",
+      "OpenAI 说明 Codex Persistent Mode：少提示也能持续打磨 3D 场景",
+      "Cloudflare 的 clef-2 登上 Hugging Face 热门：能同时看图和读文字",
+      "斯坦福把管理学研究用到 Agent 团队：难题正确率 78%，各自为战 35%",
+      "华为称 2026 年营收有望破万亿，昇腾芯片发货超过百万"
     ]
   }
 }
