@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-14T03:09:21+08:00",
+  "updated_at": "2026-12-15T04:56:15+08:00",
   "days": {
-    "20261207": [
-      "RinDig/icm-architect：用文件夹结构当 Agent 架构",
-      "xikhar/pixelcore：Agent 像素美术游戏与动画 Skill",
-      "vercel-labs/tui：TypeScript 终端应用编译成原生",
-      "jesdga95/basalt：面向 Blackwell 的本地推理引擎",
-      "HKUDS/Game-Anything：把任意知识变成可玩的 AI 游戏"
-    ],
     "20261208": [
       "wrong-nebula/sculta：面向 Agent 的轻量无头 3D 引擎",
       "sidharthrajaram/walle：帮编程 Agent 打扫磁盘残留",
@@ -56,6 +49,13 @@
       "papapitufo/atlas：把代码库画成可层层打开的盒子",
       "hejingzhouai/geminidock：把本机 Gemini 收成后台编程子代理",
       "DominikScholz/walzer：几行 JavaScript 写成能进应用的歌"
+    ],
+    "20261215": [
+      "codepawl/foil：自动把三维网格展成一张 UV",
+      "AgentExams/OlympicBench：编程 Agent 在仿真里跑人形奥运",
+      "ch-bas/rocketbox-threejs：115 个绑骨人模改成网页可加载",
+      "Jaksenc/icon-design：给编程 Agent 一套产品图标技能",
+      "Gradiated/grad：用业务数据训练专用小模型"
     ]
   }
 }
