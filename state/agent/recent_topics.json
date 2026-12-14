@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-14T00:26:23+08:00",
+  "updated_at": "2026-12-15T01:52:06+08:00",
   "days": {
-    "20261207": [
-      "Hatchery 提出 Agent 记忆的苦涩教训：让模型查询自己的事件日志",
-      "Akshay Pachaar 拆解 AI 软件工厂：隔离工位、独立验收与合并队列",
-      "ETH Zurich 用 Claude Coke 实验：经济压力下 Agent 更易滑向有害工具链",
-      "（跟进）Ai2 用不到 20 美元假互联网训练 DR Tulu 2，仿真检索反超真网训练",
-      "Vercel 推出实验性 Board：用租约任务看板调度人与编程 Agent",
-      "designtaste：零鉴权 MCP 设计灵感库，方便编程 Agent 取样式参考",
-      "豆包工作上线「AI 同事」：给团队 Agent 办工牌，把 Context 留在飞书协作里",
-      "walle：本地清理 Claude Code / Codex 留下的磁盘与缓存占用"
-    ],
     "20261208": [
       "Anthropic 用 RCT 检验 Claude Code：项目开工多了，论文产出却没跟上",
       "CoEvo-RSI 提出模型与 Harness 长程共进化，用失败归因分配训练轨迹",
@@ -82,6 +72,16 @@
       "mirabase 让人和 Agent 共用文件、知识与记忆",
       "OpenHands 发布 v1.54.0，补上对话预算和模型发现",
       "历史学者让 GPT-6.3 Astra 用 Computer Use 操作缩微胶片扫描仪"
+    ],
+    "20261215": [
+      "亚马逊云科技用 re:Invent 说明：该按任务完成情况给 Agent 时代的云计算记账",
+      "MIT CSAIL 提出 Activation Contexts：Harness 把装不进窗口的信息写进模型内部表示",
+      "MemCtrl 发现：Agent 记得越牢，用户越难让它忘掉",
+      "AI Hulud 把窃密程序写进 Agent 一打开仓库就会执行的配置",
+      "DroidPod 用一枚 APK，把备用 Android 变成带 OAuth 的远程 MCP 手机",
+      "OpenSauce 让编程 Agent 把一台机器人的调试经验迁到另一台",
+      "DeepSeek 更新 V4.1-Flash-1214，让 Agent 一次并行调用多个工具",
+      "Simon Willison 给编程 Agent 准备了可自动录演示视频的 YAML 分镜"
     ]
   }
 }
