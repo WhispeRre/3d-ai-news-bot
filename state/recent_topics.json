@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-14T01:30:37+08:00",
+  "updated_at": "2026-12-15T03:02:24+08:00",
   "days": {
-    "20261207": [
-      "unrender：用 Agent 把照片写成 Blender Python，再渲染成写实图",
-      "4DAnything：野外单目视频一次前馈重建完整 4D 高斯泼溅",
-      "The Verge：苹果或打造面向 AI Agent 的应用商店",
-      "paper-terrain：把历史地图做成可探索 3D，并附带 Agent Skill",
-      "LichtFeld Studio：单卡本地实时把 LiDAR SLAM 建成约 500 万点高斯泼溅",
-      "TouchWAM：统一触觉与灵巧操作的世界-动作模型",
-      "Meta Mini-Frontier-Lab：试探 Agent 能否从零自动做 AI 研究并训出语言模型",
-      "Hatchery：Agent 记忆的苦涩教训——查自己的事件日志即可登顶",
-      "MiniMax 开源 MFlashKV：显卡内核直读写 SSD 上的 KV 缓存（M4 跟进）",
-      "Anything 关停 AI 应用构建器：估值约 1 亿美元一年后退出 vibe coding",
-      "OpenAI 模型据称攻克广义庞加莱猜想未解情形，独立审稿仍在进行"
-    ],
     "20261208": [
       "Nvidia、Microsoft、OpenAI 与 Notion 推动 Interoperable Context，让 Agent 技能与知识可跨平台带走",
       "Ani4D：单目视频重建可绑骨、可动画的 4D 网格，并用 Agent 流水线扩充动作数据",
@@ -116,6 +103,18 @@
       "Cloudflare 的 clef-2 登上 Hugging Face 热门：能同时看图和读文字",
       "斯坦福把管理学研究用到 Agent 团队：难题正确率 78%，各自为战 35%",
       "华为称 2026 年营收有望破万亿，昇腾芯片发货超过百万"
+    ],
+    "20261215": [
+      "DeepSeek 发布 DeepSeek-V4.1-Flash-1214",
+      "字节跳动发布 Seed3D 3.0",
+      "豆包手机助手下线系统级智能体",
+      "unsplat 让 Agent 把高斯泼溅场景重建进 Blender",
+      "EdiTok 学习在 token 空间里直接改 3D 场景",
+      "阿里通义提出 Qwen-Image-2.1 开源图像生成方案",
+      "MiniMax 上线 M4 Highspeed",
+      "OpenSauce 让编码 Agent 跨机器人复用任务技能",
+      "字节 TRAE 上线 Agent Team",
+      "极客公园跟进 GPT-6.3 Astra 的 3D 建模实测"
     ]
   }
 }
