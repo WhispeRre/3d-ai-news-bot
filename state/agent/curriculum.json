@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:52:06+08:00",
+  "updated_at": "2026-12-16T03:45:08+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -50,6 +50,7 @@
     "20261212": "long_context_failures",
     "20261213": "prompt_caching",
     "20261214": "memory",
-    "20261215": "agentic_rag"
+    "20261215": "agentic_rag",
+    "20261216": "mcp_basics"
   }
 }

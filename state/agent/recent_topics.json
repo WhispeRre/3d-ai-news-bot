@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-15T01:52:06+08:00",
+  "updated_at": "2026-12-16T03:45:08+08:00",
   "days": {
-    "20261208": [
-      "Anthropic 用 RCT 检验 Claude Code：项目开工多了，论文产出却没跟上",
-      "CoEvo-RSI 提出模型与 Harness 长程共进化，用失败归因分配训练轨迹",
-      "蚂蚁集团用 Ontology 做 Self-Evolving Agents 的知识底座",
-      "Swamp 把重复 Skill 固化为确定性工作流，宣称省 8 倍 Token",
-      "agent-iphone 让 Linux 上的 Agent 经 CLI 或 MCP 操控真机 iPhone",
-      "Cognition 推出 Devin Red Teaming：Agent 蜂群打活靶并开 PR 修洞",
-      "zahT3 开源用 Claude Code 制作爆款片《China》的全套工作流",
-      "Simon Willison 整理 LLM UI Smells，可粘贴给 Agent 做设计审计"
-    ],
     "20261209": [
       "OpenAI 用 Codex 规模化协调关键漏洞响应",
       "Spawn 复盘：Agent 能撑起 700 万行引擎，架构取舍仍靠人类",
@@ -82,6 +72,18 @@
       "OpenSauce 让编程 Agent 把一台机器人的调试经验迁到另一台",
       "DeepSeek 更新 V4.1-Flash-1214，让 Agent 一次并行调用多个工具",
       "Simon Willison 给编程 Agent 准备了可自动录演示视频的 YAML 分镜"
+    ],
+    "20261216": [
+      "淘天复盘 SRE Agent 长程后训练：优质长轨迹也会教坏模型",
+      "（跟进）LangChain 复盘：如何把 LangSmith Chat 改造成 persistent agent",
+      "Facebook Research 提出 ArtRL：策略变强后在线改写任务，给 Agentic RL 补学习信号",
+      "OpenAI 明确：不以全自动递归自我改进为目标，把人类可理解性做成显式目标",
+      "LlamaIndex 创始人发布 BackOfficeBench：长程文书 Agent 全流程通过率仅约 0–10%",
+      "Microsoft Agent Framework 发布 python-1.28.0：Foundry 可独立用，可选 A2A 托管",
+      "巴西数字银行 Nubank 向 AI Agent 开放 MCP Server",
+      "OpenAI 推出 Skydive：Mac 上实时 Computer Use，可比原有能力快逾 10 倍",
+      "Anthropic Institute 公布 Agent 团队扩规模证据：大团队能加速，收益看可并行度",
+      "Meesho 用 Codex SDK 落地 mReview：先广召回再核证据，低风险 PR 可自动通过"
     ]
   }
 }
