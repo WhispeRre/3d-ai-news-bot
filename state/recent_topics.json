@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:02:24+08:00",
+  "updated_at": "2026-12-16T04:19:39+08:00",
   "days": {
-    "20261208": [
-      "Nvidia、Microsoft、OpenAI 与 Notion 推动 Interoperable Context，让 Agent 技能与知识可跨平台带走",
-      "Ani4D：单目视频重建可绑骨、可动画的 4D 网格，并用 Agent 流水线扩充动作数据",
-      "GeoMeshy：让 Agent 用代码写出游戏可用 3D 模型，无需图像/3D 生成器、Blender 或 GPU",
-      "meshmuse：Blender 内嵌 AI 助手，可对话建物体/材质/灯光，并对外提供 MCP",
-      "claykit：面向脚本与 Agent 的无头精确布尔建模，附带 MCP 与多格式导出",
-      "UniGaussianGPT：自回归边生成边理解可拆解的 3D 高斯场景",
-      "Meta LoopMap：用前馈 Transformer 循环做运动恢复结构（SfM）",
-      "Robust3R：在缺图、噪声深度与错误位姿下仍稳住的前馈三维重建",
-      "Anthropic 随机试验：给 400 名社科研究者 Claude Code，半年新开实证项目多 14%，论文产出未增",
-      "NVlabs/nanolize：把任意仓库压成「nano」版，约减半代码并保留选定行为",
-      "Hugging Face 开放 Harness Adapter：用小适配器专训开源模型如何更会用 Agent 工具链",
-      "Deemos（Hyper3D）拆解高模到低模：匹配、干净边环与秒级重拓扑如何为烘焙做准备",
-      "TechCrunch：称英伟达与北京监管方曾有秘密协议，助力中国 AI 实验室追赶"
-    ],
     "20261209": [
       "谷歌发布 Nano Banana 3：支持图层拆分、透明底与多轮精修",
       "World Labs 公开 Atlas 技术报告，预告 2027 年初开源权重",
@@ -115,6 +100,22 @@
       "OpenSauce 让编码 Agent 跨机器人复用任务技能",
       "字节 TRAE 上线 Agent Team",
       "极客公园跟进 GPT-6.3 Astra 的 3D 建模实测"
+    ],
+    "20261216": [
+      "OpenAI 上线 Skydive：ChatGPT 可实时语音或文字操控 Mac",
+      "腾讯混元发布 Hy3D 3.6 flash：几何约 20 秒，图生几何成本降约 60%",
+      "多校联合发布 Param3DBench：首个面向编程 Agent 的参数化三维资产评测",
+      "BlenderArena：按专业管线标准评测 3D Agent，不只看渲染像不像",
+      "Anyone3D：一张肖像生成可编辑 Blender 三维头，并做成 Agent 技能",
+      "LiDAR-to-CAD：把室内激光点云对齐平面图，输出可编辑 Rhino/Blender 模型",
+      "Dust：用结构化数据让小开源模型也能用代码写出 3D 资产",
+      "阿里发布世界模型 HappyOyster 1.5：支持实时文本控画面，约 1 秒响应",
+      "charbaby：本地无头图生写实 3D 角色，对接 Three.js、Blender 与 Unreal",
+      "谷歌向免费 Gemini Mac 用户开放后台 Computer Use",
+      "OpenAI：2026 企业 AI 用量翻倍以上，头部公司与普通公司的 Agent 差距仍在拉大",
+      "Meshy 对比同款资产：GPT-6.3 Astra+Blender 约 20 分钟/$15，Meshy 7.5 约 2 分钟/$0.60",
+      "群核用机器狗加 3D 高斯泼溅批量生产机器人训练数据",
+      "Perplexity 新一轮融资估值约 350 亿美元，英伟达参投"
     ]
   }
 }
