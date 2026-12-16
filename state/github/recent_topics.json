@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-16T08:25:57+08:00",
+  "updated_at": "2026-12-17T01:15:12+08:00",
   "days": {
-    "20261209": [
-      "QwinkleTee/fastsh：让 Windows 上编程 Agent 更快",
-      "righrasliastif1987/quadsmith：Blender 一键四边面重拓扑",
-      "shengshu-ai/Vidu-S3：实时数字人与视频编辑开源",
-      "aks796/Vista：Switch 上原生跑 PS Vita",
-      "marselnenaj/tiny-voca-de：20MB 德语对话式本地 TTS"
-    ],
     "20261210": [
       "egeozin/open-scenes：一张图变成可交互的 WebGPU 世界",
       "hindsightai/hindsight：会从经验中学习的 Agent 记忆",
@@ -56,6 +49,13 @@
       "SamG-Coder/ProcThreeTree：浏览器里的程序化树木工作室",
       "lymvista/DeskDive：16MB 的桌面操控 Agent",
       "cleett/amda：让 AMD 显卡直接跑 CUDA 程序"
+    ],
+    "20261217": [
+      "bhqanhuit/unsplat：AI 把 3DGS 重建成可仿真场景",
+      "michaelheina/threejs-cinematic-skill-for-agents：图片生成电影感 Three.js 场景",
+      "stefanpenner/git-mq：给编程 Agent 的本地合并队列",
+      "yazinsai/localgpt：手机连家里 LLM 聊天",
+      "gnawbit/tabretake：可重放的 README 演示录制"
     ]
   }
 }
