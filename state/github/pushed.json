@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T04:56:15+08:00",
+  "updated_at": "2026-12-16T08:25:57+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -240,6 +240,11 @@
     "https://github.com/AgentExams/OlympicBench": "20261215",
     "https://github.com/ch-bas/rocketbox-threejs": "20261215",
     "https://github.com/Jaksenc/icon-design": "20261215",
-    "https://github.com/codepawl/foil": "20261215"
+    "https://github.com/codepawl/foil": "20261215",
+    "https://github.com/SamG-Coder/ProcThreeTree": "20261216",
+    "https://github.com/lymvista/DeskDive": "20261216",
+    "https://github.com/cleett/amda": "20261216",
+    "https://github.com/lovisdotio/cloud-lab": "20261216",
+    "https://github.com/SakanaAI/SakanaCode": "20261216"
   }
 }

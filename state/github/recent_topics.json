@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-15T04:56:15+08:00",
+  "updated_at": "2026-12-16T08:25:57+08:00",
   "days": {
-    "20261208": [
-      "wrong-nebula/sculta：面向 Agent 的轻量无头 3D 引擎",
-      "sidharthrajaram/walle：帮编程 Agent 打扫磁盘残留",
-      "sai2fast/zword：给 Agent 用的二进制反编译引擎",
-      "fzakaria/tabc：把容器跑进浏览器标签页",
-      "storytold/photocraft：纯 Rust 重写的开源 Photoshop"
-    ],
     "20261209": [
       "QwinkleTee/fastsh：让 Windows 上编程 Agent 更快",
       "righrasliastif1987/quadsmith：Blender 一键四边面重拓扑",
@@ -56,6 +49,13 @@
       "ch-bas/rocketbox-threejs：115 个绑骨人模改成网页可加载",
       "Jaksenc/icon-design：给编程 Agent 一套产品图标技能",
       "Gradiated/grad：用业务数据训练专用小模型"
+    ],
+    "20261216": [
+      "lovisdotio/cloud-lab：WebGL2 实时体积云渲染器",
+      "SakanaAI/SakanaCode：可扩展的开源编程 Agent",
+      "SamG-Coder/ProcThreeTree：浏览器里的程序化树木工作室",
+      "lymvista/DeskDive：16MB 的桌面操控 Agent",
+      "cleett/amda：让 AMD 显卡直接跑 CUDA 程序"
     ]
   }
 }
