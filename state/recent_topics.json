@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:19:39+08:00",
+  "updated_at": "2026-12-17T09:10:49+08:00",
   "days": {
-    "20261209": [
-      "谷歌发布 Nano Banana 3：支持图层拆分、透明底与多轮精修",
-      "World Labs 公开 Atlas 技术报告，预告 2027 年初开源权重",
-      "Roblox 将 AI 做游工具 Build 推向美国市场",
-      "just-add-z：对话驱动 3D 工作区，从照片到绑骨动画无需 Blender",
-      "cuba：26MB 轻量参数化 CAD，Agent 优先并自带 MCP",
-      "Mathes：多 Agent 灵活编排 3D 工具，攻单视图场景重建",
-      "BLIP-3D：全开源文生/图生 3D 配方与训练数据",
-      "H3-Image-to-Splat：单图一键本地生成高斯泼溅",
-      "Code Any Shape：单图一次前馈写出可编辑 3D 程序",
-      "Meta 发布 Muse Ember 1.1：Agent/编程/多模态更强，单任务成本约减半",
-      "Nous Research 推出 Hermes Agent 1.0：本地、远程与云端统一正式版",
-      "Anthropic 禁止用 Claude 研究主流加密算法弱点",
-      "Sketchfab 创始人推出 3D 资产管理平台 lepoly",
-      "OmAI 正式发布端侧物理 AI 决策模型 VLX-Decide",
-      "字节跳动组织调整：CEO 梁汝波兼任大模型负责人"
-    ],
     "20261210": [
       "腾讯混元上线 Hy3D PolyGen 3.0：图片或高模进，美术级低模出",
       "腾讯 ARC 发布 WorldRender：给“Agent 搭粗模 + 视频模型渲染”做的大数据集",
@@ -116,6 +99,22 @@
       "Meshy 对比同款资产：GPT-6.3 Astra+Blender 约 20 分钟/$15，Meshy 7.5 约 2 分钟/$0.60",
       "群核用机器狗加 3D 高斯泼溅批量生产机器人训练数据",
       "Perplexity 新一轮融资估值约 350 亿美元，英伟达参投"
+    ],
+    "20261217": [
+      "苹果开源 FLiTo：一张图 0.2 秒出 3D，MacBook 上也只要 3 秒多",
+      "Rodin 推出 Gen-2.5「Max」：精度提升 4 倍，价格不变",
+      "blender-anything：手机拍一圈，Agent 按真实尺寸把场景还原进 Blender",
+      "OpenVibeModel：教编程 Agent 在 Blender 里做四边面角色模型",
+      "physika：给 AI Agent 用的 Blender 物理引擎",
+      "MATE-CAD：检查 AI 生成的 CAD 装配体“装得对不对”",
+      "Meta 发布 Muse Video 2 和 Muse Image 2",
+      "腾讯 ARC 开源 JiT-World：走到哪里就“长”到哪里的世界模型",
+      "CamTrace：从图生 3D 模型内部直接读出相机角度",
+      "谷歌发布 Gemini Decision 2：输入 0.1 美元/百万 token，输出免费",
+      "亚马逊推出 Ergo：1.1 万亿参数的开放权重 Agent 模型",
+      "谷歌发布 Gemini Live Duplex 1：能同时看、听、说的实时语音模型",
+      "Agent 安全公司 Cyera 融资 10 亿美元，估值 200 亿美元",
+      "美国四个州起诉 OpenAI、Anthropic、谷歌等，要求叫停更强 AI 研发"
     ]
   }
 }
