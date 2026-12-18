@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-17T08:31:16+08:00",
+  "updated_at": "2026-12-18T08:30:13+08:00",
   "days": {
-    "20261210": [
-      "Anthropic 研究多 Agent 治理：每个 Agent 都合理，群体仍会一起失败",
-      "CMU 训练小模型给并行 Agent 分配探索方向",
-      "Philipp Schmid 删掉 90% 的 Harness，只留 1 个 bash 工具",
-      "Hamel Husain：做产品评测，重点是流程，不是工具",
-      "（跟进）LangChain 推出 LangSmith Managed Agents：托管式常驻 Agent",
-      "Mastra 发布 @mastra/core@1.88.0：Knowledge Sequences 存时序数据",
-      "一款开源 Harness 默认假设 Agent 会被骗：工具全进 Docker，凭证不进容器",
-      "XON：用 Harness 优化加决策模型压低生产级编程 Agent 的成本",
-      "Mazda 与 OpenAI 用 Astra 探索汽车设计 Agent",
-      "Google 的 Gemini 企业 Agent 接入 Claude 与 OpenAI 模型，并推出\"Minis\"AI 同事"
-    ],
     "20261211": [
       "UNC 发布 RSI-Exam：用可执行研究任务考 Agent 的递归自我改进",
       "Meta Superintelligence Labs 研究 autoresearch 的规律：效率随 Agent 数呈幂律",
@@ -83,6 +71,17 @@
       "Anthropic 与 Arm 推进 Model Hardware Standard：让 Agent 安全操控物理设备与设备群",
       "OpenAI 将 Codex 桌面端默认审批改为「Approve for me」",
       "Akshay 复盘 Claude Code 工厂：代码有 worktree 后，工单账本也要能分支"
+    ],
+    "20261218": [
+      "Hamel Husain 拆解 AI 榜单：怎样快速审计一个 Benchmark，而不是拿它替代产品评测",
+      "Microsoft Research 发布 Agensh 1.5：同样 96 个 Agent 小时，16 个 Agent 组队胜过单个 Agent",
+      "NavRSI 让自我改进的 Harness 同时优化成功率、安全、Token 与工具调用成本",
+      "NVIDIA 在 Hugging Face 介绍微调 Nemotron 3.5 Decision：让 Agent 学会何时把任务交给其他模型",
+      "Mastra 发布 @mastra/core@1.90.0：Vault 成为核心能力，支持会话过期与按范围撤销授权",
+      "Google 推出 Gemini Decisions API：一次判定 1000 个问题，不产生输出 Token",
+      "Cognition 在 Devin 的 Harness 中引入 Gemini 4 Neon，接手原本交给 Opus 5.5 的大量任务",
+      "InfoQ 讲述阿福 Agent 小队：从 Harness 走向 Loop，处理持续涌入的线上 Badcase",
+      "Anthropic 公开数百条 AI Agent 生成的生物学假设，出资 12 万美元请研究者验证"
     ]
   }
 }
