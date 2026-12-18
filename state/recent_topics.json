@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-17T09:10:49+08:00",
+  "updated_at": "2026-12-18T09:11:12+08:00",
   "days": {
-    "20261210": [
-      "腾讯混元上线 Hy3D PolyGen 3.0：图片或高模进，美术级低模出",
-      "腾讯 ARC 发布 WorldRender：给“Agent 搭粗模 + 视频模型渲染”做的大数据集",
-      "OpenAI 公开与马自达合作：Codex 里的 Astra 帮工程师设计并仿真汽车零件",
-      "blender-agent-skills：给 AI Agent 装上 8 个 Blender 技能包",
-      "3d-inflate：把任意 PNG “吹”成带贴图的封闭低模",
-      "卖鱼佬看图王：纯 Rust 的 DWG/DXF 引擎，附 MCP 供 Agent 读 CAD 图",
-      "生数/清华发布 Vidu S3：实时 1080p 视频模型，能交互、编辑、用代码驱动游戏",
-      "VAST 发布 EdenLive：参照粗模视频实时渲染出精美画面",
-      "Unity 6.7 LTS 发布：新增 Unity CLI，作为通往 Unity 7 的过渡版",
-      "谷歌全球推出办公 Agent Gemini agent，并可定制专用小 Agent「Minis」",
-      "MiniMax 称其 MiniMax Code 比 Claude Code 少用 57% token，得分只差 0.6 分",
-      "信通院公布全球大模型评测：代码能力前十中国产仅 MiniMax M4",
-      "秘塔把 AI 视频降到 1 分钱/秒：15 秒 2K 视频约 2 毛",
-      "阿里千问创作上线新一代视频模型 HappyWan，首次生成限时免费"
-    ],
     "20261211": [
       "Meshy 上线 T3 Preview：直接生成原生四边面拓扑的低模",
       "阿里通义开源 Qwen-SVG：把图像、文字和音频生成统一写成代码",
@@ -115,6 +99,23 @@
       "谷歌发布 Gemini Live Duplex 1：能同时看、听、说的实时语音模型",
       "Agent 安全公司 Cyera 融资 10 亿美元，估值 200 亿美元",
       "美国四个州起诉 OpenAI、Anthropic、谷歌等，要求叫停更强 AI 研发"
+    ],
+    "20261218": [
+      "Mistral 发布 Mistral 5 Nano 与 Flash 开源权重模型",
+      "Unity 推出 Unity Pipeline：打通 CLI 与 AI 资产生成器，让编程 Agent 直接做游戏",
+      "谷歌开源 GNM v4.0 全套 3D 人头参数化模型",
+      "3DSceneBench：评测编程 Agent 能否搭出真正“能用”的 3D 世界",
+      "makermate/own_everything：本地 AI Agent 一条龙完成 CAD 建模与装配指南",
+      "awesome-roblox-skills：面向 Roblox 开发的 AI Agent 技能合集",
+      "腾讯混元发布 Hy Image 3.5：原生支持透明通道 PNG 与系列图生成",
+      "Blender 开发者博客介绍 Story Tools：探索 2D/3D 混合分镜工作流",
+      "Perceptually Uniform Sliders：免训练给文本编辑 3D 资产加上“均匀滑块”",
+      "Arm 与 Anthropic 扩展 MHS 标准，让 AI Agent 统一控制机器人与工业硬件",
+      "Meta 开放 Muse Realtime Voice API：语音对话与 Agent 推理后端分工协作",
+      "NVIDIA 发布 Nemotron 3.5 Decision 微调指南：优化多模型 Agent 协作切换",
+      "Physical Intelligence 发布新一代机器人模型 π1，连续任务时长跃升至近 7 分钟",
+      "AI 硬件公司 Pocket 销量达 60 万台、年化营收 2 亿美元，将推办公自动化 Agent",
+      "Anthropic 推出 Claude Conjectures：公开数百条 AI Agent 生成的生物学假说"
     ]
   }
 }
