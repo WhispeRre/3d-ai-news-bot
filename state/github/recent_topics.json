@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-17T01:15:12+08:00",
+  "updated_at": "2026-12-18T12:20:18+08:00",
   "days": {
-    "20261210": [
-      "egeozin/open-scenes：一张图变成可交互的 WebGPU 世界",
-      "hindsightai/hindsight：会从经验中学习的 Agent 记忆",
-      "Aditya1404Sal/wasmdroid：在浏览器标签页里跑 Android 17",
-      "LewisOrton/tailremote：0.4MB 的 Tailscale 原生远程桌面",
-      "tiann/iDroid：在安卓上原生跑 iOS 用户态"
-    ],
     "20261211": [
       "lurkar/just-add-z：Claude 在聊天里驱动的本地 3D 工作室",
       "NVlabs/nanolize：让编程 Agent 把代码库重写成一半体积",
@@ -56,6 +49,13 @@
       "stefanpenner/git-mq：给编程 Agent 的本地合并队列",
       "yazinsai/localgpt：手机连家里 LLM 聊天",
       "gnawbit/tabretake：可重放的 README 演示录制"
+    ],
+    "20261218": [
+      "azakhary/humanoit：浏览器里的开源 3D 角色捏脸与服装编辑器",
+      "TiElixir/blender-anything：手机拍一段视频，Agent 还原真实尺寸 Blender 场景",
+      "xzx34/PaperDraw：多模型并行画论文图表的 Agent 编排框架",
+      "naklecha/caramel-2：在 MacBook 本地离线运行的拟人语音模型",
+      "ds-kimi/keytremor：靠 MacBook 运动传感器振动猜出你打的字"
     ]
   }
 }

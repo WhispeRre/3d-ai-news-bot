@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:15:12+08:00",
+  "updated_at": "2026-12-18T12:20:18+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -250,6 +250,11 @@
     "https://github.com/yazinsai/localgpt": "20261217",
     "https://github.com/bhqanhuit/unsplat": "20261217",
     "https://github.com/michaelheina/threejs-cinematic-skill-for-agents": "20261217",
-    "https://github.com/stefanpenner/git-mq": "20261217"
+    "https://github.com/stefanpenner/git-mq": "20261217",
+    "https://github.com/xzx34/PaperDraw": "20261218",
+    "https://github.com/ds-kimi/keytremor": "20261218",
+    "https://github.com/naklecha/caramel-2": "20261218",
+    "https://github.com/TiElixir/blender-anything": "20261218",
+    "https://github.com/azakhary/humanoit": "20261218"
   }
 }
