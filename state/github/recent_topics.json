@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-18T12:20:18+08:00",
+  "updated_at": "2026-12-19T12:20:23+08:00",
   "days": {
-    "20261211": [
-      "lurkar/just-add-z：Claude 在聊天里驱动的本地 3D 工作室",
-      "NVlabs/nanolize：让编程 Agent 把代码库重写成一半体积",
-      "Misakago/langcore-live2d-studio：单张角色图拆成 47 层的 Live2D 工作室",
-      "ThinkOffApp/tensorfold-iphone：8GB iPhone 离线跑 35B MoE 模型",
-      "goccy/go-linux：塞进 Go 进程里的真 Linux 内核"
-    ],
     "20261212": [
       "anomalyco/tear：用确定性模拟抓并发和状态 bug",
       "erkamyaman/sleepytoken：睡觉时用剩余 AI 额度把想法做成项目",
@@ -56,6 +49,13 @@
       "xzx34/PaperDraw：多模型并行画论文图表的 Agent 编排框架",
       "naklecha/caramel-2：在 MacBook 本地离线运行的拟人语音模型",
       "ds-kimi/keytremor：靠 MacBook 运动传感器振动猜出你打的字"
+    ],
+    "20261219": [
+      "anthropics/rattle：Anthropic 的可形式化验证类 Rust 语言",
+      "V3sr/chonk.cpp：一张 3090 跑 95B MoE 模型到 108 tok/s",
+      "davidondrej/cloudroom：让任意编程 Agent 在云端沙箱里跑",
+      "jonathanmuller/NoModem：5 美元 ESP32-S3 变 4G LTE 手机",
+      "web-casa/divemakeup：开源跨平台的实时语音桌面导师"
     ]
   }
 }

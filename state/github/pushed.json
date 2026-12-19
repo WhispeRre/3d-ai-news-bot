@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:20:18+08:00",
+  "updated_at": "2026-12-19T12:20:23+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -255,6 +255,11 @@
     "https://github.com/ds-kimi/keytremor": "20261218",
     "https://github.com/naklecha/caramel-2": "20261218",
     "https://github.com/TiElixir/blender-anything": "20261218",
-    "https://github.com/azakhary/humanoit": "20261218"
+    "https://github.com/azakhary/humanoit": "20261218",
+    "https://github.com/V3sr/chonk.cpp": "20261219",
+    "https://github.com/jonathanmuller/NoModem": "20261219",
+    "https://github.com/web-casa/divemakeup": "20261219",
+    "https://github.com/anthropics/rattle": "20261219",
+    "https://github.com/davidondrej/cloudroom": "20261219"
   }
 }
