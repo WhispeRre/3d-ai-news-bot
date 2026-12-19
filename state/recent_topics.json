@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-18T09:11:12+08:00",
+  "updated_at": "2026-12-19T09:11:21+08:00",
   "days": {
-    "20261211": [
-      "Meshy 上线 T3 Preview：直接生成原生四边面拓扑的低模",
-      "阿里通义开源 Qwen-SVG：把图像、文字和音频生成统一写成代码",
-      "AHa-3D：让 Agent 写 Blender 场景时，用 3D 层面的反馈来迭代",
-      "Coding2Anything：编程 Agent 从写软件扩展到做媒体、搭世界、控硬件",
-      "vitrine：Three.js WebGPU 实时 3D 展厅，附带开源 3D Agent 技能包",
-      "Meta 开源 Grog3D：几张照片就能生成完整的 3D 场景",
-      "PartKey：不用部件标注，让现有 3D 生成器直接产出可拆分部件",
-      "Quadloom Retopo：Blender 一站式重拓扑插件",
-      "谷歌允许用 Google AI Ultra 订阅在 7 款第三方编程 Agent 里用 Gemini 4",
-      "英国 AI 安全研究所：Kimi K3.1 Pro 在新网络攻防靶场上与 Claude Mythos 5 相当",
-      "Anthropic 研究多 Agent 治理：每个 Agent 都合理，群体照样会翻车",
-      "FLUX 开发商 Black Forest Labs 收购 mimic robotics，进军机器人",
-      "给 Agent 做搜索引擎的 Exa 估值达 70 亿美元，一年半涨 10 倍",
-      "Anthropic 推出 Claude Explore：可浏览同事和公开的 Artifacts 作品"
-    ],
     "20261212": [
       "Anthropic 称内部 Model 7 已越过“AI 自动做研究”的预警线",
       "3D Coding 综述：把“写代码生成 3D”整理成一门完整学科",
@@ -116,6 +100,22 @@
       "Physical Intelligence 发布新一代机器人模型 π1，连续任务时长跃升至近 7 分钟",
       "AI 硬件公司 Pocket 销量达 60 万台、年化营收 2 亿美元，将推办公自动化 Agent",
       "Anthropic 推出 Claude Conjectures：公开数百条 AI Agent 生成的生物学假说"
+    ],
+    "20261219": [
+      "谷歌发布 Gemini Helium：价格不变，智能大幅提升，主打 Agent 并行干活",
+      "OpenAI 发布 GPT-Live-1.2：语音模型能边看实时视频边听边说",
+      "Meta 开源 Muse Glimmer 1.5：30B 参数，单张消费级显卡就能跑",
+      "DriveMirror：评测编程 Agent 能否看视频、读描述，用代码搭出动态驾驶场景",
+      "viczx-sculpt：给 AI Agent 用的文生 3D 引擎，脚本直接变成带贴图和骨骼的 glTF",
+      "tsubunova：浏览器里离线运行的 3D 特效编辑器，可让 AI 辅助制作",
+      "MoWorld-1.5：以三维重建为底座的世界模型，生成可以自由走动的 3D 世界",
+      "SceneRoll：Nießner 团队用高斯泼溅生成“无限延伸”的室内 3D 场景",
+      "MCP 官方 Python SDK 发布 v2.4.0：服务端可附带发布 Agent Skills，内置 OAuth 登录",
+      "Scale Labs 推出 PSI Bench：最强的 GPT-6.3 Astra 也只完成约 52% 的长期个人助理任务",
+      "MiniMax M4 在 Fireworks 专项智能榜上居开源模型第一，单任务成本仅为中位数的 0.47 倍",
+      "Luma 上线 Seedance 2.6 视频模型：运动更清晰，运镜更听指挥",
+      "Unity 案例：Elm Park Labs 用 AI 做编辑器工具，让行业专家直接修改 VR 培训内容",
+      "美国 FTC 和司法部：大厂“反向收购式招聘”也要接受反垄断审查"
     ]
   }
 }
