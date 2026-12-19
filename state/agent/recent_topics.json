@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:30:13+08:00",
+  "updated_at": "2026-12-19T08:30:01+08:00",
   "days": {
-    "20261211": [
-      "UNC 发布 RSI-Exam：用可执行研究任务考 Agent 的递归自我改进",
-      "Meta Superintelligence Labs 研究 autoresearch 的规律：效率随 Agent 数呈幂律",
-      "Simon Willison：Agent 要主动把自己在做什么摆给用户看",
-      "Mastra 发布 @mastra/core@1.89.0：Gateway 额度感知",
-      "Exa 估值 70 亿美元：专做给 Agent 用的搜索接口",
-      "PPIO 沙龙聚焦 Agentic RL：别让沙箱不稳定变成后训练噪声",
-      "OpenDCAI 提出 Coding2Anything：编程 Agent 走出软件开发",
-      "Simon Willison 用本地 Qwen 驱动 Datasette Agent 做数据分析"
-    ],
     "20261212": [
       "微软研究员做 Freehand：让模型自己管理上下文",
       "Meta FAIR 推出 Mini-Frontier-Lab：让 Agent 在真实训练栈上做长程 AI 研究",
@@ -82,6 +72,18 @@
       "Cognition 在 Devin 的 Harness 中引入 Gemini 4 Neon，接手原本交给 Opus 5.5 的大量任务",
       "InfoQ 讲述阿福 Agent 小队：从 Harness 走向 Loop，处理持续涌入的线上 Badcase",
       "Anthropic 公开数百条 AI Agent 生成的生物学假设，出资 12 万美元请研究者验证"
+    ],
+    "20261219": [
+      "OpenAI 复盘 ChatGPT Intelligent UI：让模型的回答不再局限于文本",
+      "新研究发现上下文压缩会让编程 Agent 陷入「自致活锁」",
+      "Cambridge 与 Google 在同等算力下比较单 Agent 与多 Agent",
+      "capy 报告：简单堆 Agent 集群反而会拖累强模型",
+      "MCP Python SDK 发布 v2.4.0：内置 OAuth 客户端，Server 可附带发布 Skills",
+      "Microsoft Agent Framework 发布 python-1.29.0：自主循环可设 Token、成本和时间预算",
+      "Mastra 发布 @mastra/core@1.91.0：用无障碍树操作 Linux 桌面",
+      "OpenAI 测量 AI 研究中的人类监督：研究者能否看清 Codex 替他们做的决定",
+      "Scale Labs 发布 PSI Bench：个人助理 Agent 最好成绩也只有约 52%",
+      "Databricks 开源 Unity Ontology：争夺企业 Agent 的「上下文层」"
     ]
   }
 }
