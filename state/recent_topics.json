@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-19T09:11:21+08:00",
+  "updated_at": "2026-12-20T09:11:02+08:00",
   "days": {
-    "20261212": [
-      "Anthropic 称内部 Model 7 已越过“AI 自动做研究”的预警线",
-      "3D Coding 综述：把“写代码生成 3D”整理成一门完整学科",
-      "路透：DeepSeek 考虑以 2500 亿美元估值 IPO，最早 2 月初递交申请",
-      "Blender-Design-Anchor：在 Blender 里直接“指点”位置交给 AI Agent",
-      "NVIDIA Omniverse 展示：开发者用 OpenAI Codex 搭出物理连锁反应虚拟厨房",
-      "Object Anchor：让“粗模渲染变真实视频”里的每个物体保持一致",
-      "nostos：带持久 3D 场景记忆的可交互世界模型，单卡可玩",
-      "Blender EEVEE 新增 Material Lighting Nodes：在材质里直接掌控光照",
-      "Anthropic 工作 Agent Claude Duet 取消候补，在 150 多国正式上线",
-      "Black Forest Labs 发布首个语言模型 Flung 8B：像画图一样“生成”文字",
-      "Zyphra 发布 ZAYA1.5-8B-Diffusion：8B 扩散模型 SWE-bench 达 61.1%",
-      "李飞飞出任 AMD 首席科学家",
-      "美国众议院两项法案瞄准开源权重模型：要求 KYC 并限制发布权重",
-      "Meshy 推圣诞活动：上传一张照片，生成以朋友为主角的 3D 小游戏"
-    ],
     "20261213": [
       "OpenAI 发布 GPT-6.3 Astra，原生就能看懂音频和视频",
       "World Labs 为 Atlas 网页版上线 Darkroom 和 Splat Lens",
@@ -116,6 +100,20 @@
       "Luma 上线 Seedance 2.6 视频模型：运动更清晰，运镜更听指挥",
       "Unity 案例：Elm Park Labs 用 AI 做编辑器工具，让行业专家直接修改 VR 培训内容",
       "美国 FTC 和司法部：大厂“反向收购式招聘”也要接受反垄断审查"
+    ],
+    "20261220": [
+      "Anthropic 宣布从下一代 Opus 起，拦截与大模型预训练相关的研究请求",
+      "bob：给 AI Agent 用的 3D 建模、打光和渲染工具，只有一个 1.08 MB 的文件",
+      "OpenAI 发起 72 小时挑战赛：用 GPT-6.3 Astra 做一个可玩的世界",
+      "astra-3d-studio：可交给 Agent 用的 3D 工作室",
+      "enargeia-studio：搭配任意 AI Agent 在 Blender 里搭场景、审改动、设计运镜",
+      "mote：在浏览器里用高斯泼溅直接\"画\"出整片程序化世界",
+      "DMF：实时生成 3D 人物对另一人动作的\"反应动作\"",
+      "智元开源 DynaMimic：让人形机器人跟学动作的物理世界模型",
+      "研究：多 Agent 系统也会染上\"官僚主义\"和\"随大流\"",
+      "OpenAI 研究：Codex 替人做的研究决策越来越多，人却跟不上了",
+      "谷歌开源工具：用代码关系图帮编程 Agent 省 token",
+      "前员工宣誓指控：OpenAI 和 Anthropic 为赢得竞争放松安全标准"
     ]
   }
 }
