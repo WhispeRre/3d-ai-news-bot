@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:20:23+08:00",
+  "updated_at": "2026-12-20T12:20:33+08:00",
   "days": {
-    "20261212": [
-      "anomalyco/tear：用确定性模拟抓并发和状态 bug",
-      "erkamyaman/sleepytoken：睡觉时用剩余 AI 额度把想法做成项目",
-      "maobao-ai/banana3-25d-parallax：一张平面图变 60fps 2.5D 视差短片",
-      "itsthecsguy/ratchet：给 CLAUDE.md 和 Skill 做类型检查",
-      "boraiks/circuitplan.com：拍一张电路图，按 3D 步骤插面包板"
-    ],
     "20261213": [
       "dyfcalid/code-any-shape：一张图写出可编辑的三维程序",
       "EL4CTEO/rust-blender-mcp：用 Rust 重写的更快 Blender MCP",
@@ -56,6 +49,13 @@
       "davidondrej/cloudroom：让任意编程 Agent 在云端沙箱里跑",
       "jonathanmuller/NoModem：5 美元 ESP32-S3 变 4G LTE 手机",
       "web-casa/divemakeup：开源跨平台的实时语音桌面导师"
+    ],
+    "20261220": [
+      "Bndrwe/bob：给 AI Agent 用的 3D 建模与渲染引擎",
+      "google/GNM：谷歌开源的高精度参数化 3D 人体模型",
+      "ktataa/patchbay：实时看清你的编程 Agent 在干什么",
+      "vovanphuc/HarmoChrono：本地实时降噪、分离人声与锁定说话人",
+      "atomsprout/vphone-windows：在 Windows 上把完整 iOS 跑成窗口应用"
     ]
   }
 }
