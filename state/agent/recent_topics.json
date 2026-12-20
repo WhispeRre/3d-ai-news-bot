@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-19T08:30:01+08:00",
+  "updated_at": "2026-12-20T08:30:14+08:00",
   "days": {
-    "20261212": [
-      "微软研究员做 Freehand：让模型自己管理上下文",
-      "Meta FAIR 推出 Mini-Frontier-Lab：让 Agent 在真实训练栈上做长程 AI 研究",
-      "首尔大学提出 B-MEM：用 belief state（信念状态）约束 Agent 用技能",
-      "Philipp Schmid：别对 Agent 说\"改好点\"，让它做个并排投票小工具",
-      "LangChain 发布 langchain 1.6.0：原生工具搜索模式",
-      "LangChain 发布 2027 年 Agent 工程现状报告：安全首次超过质量成为头号障碍",
-      "Latent Space 对话 Lovable CTO：拆解 130 亿美元的 vibe coding 引擎",
-      "Anthropic 全量上线 Claude Duet：主动型工作 Agent 取消候补名单"
-    ],
     "20261213": [
       "阿里 Qoder 公开 QoderWake 长期任务架构：先把消息接到正确任务上",
       "快手公开 Vision 设计 Agent 架构：生产与验证分开，再沉淀成 Skill",
@@ -84,6 +74,16 @@
       "OpenAI 测量 AI 研究中的人类监督：研究者能否看清 Codex 替他们做的决定",
       "Scale Labs 发布 PSI Bench：个人助理 Agent 最好成绩也只有约 52%",
       "Databricks 开源 Unity Ontology：争夺企业 Agent 的「上下文层」"
+    ],
+    "20261220": [
+      "研究发现多 Agent 系统也会陷入官僚化与从众",
+      "Hugging Face 发布 smol-swarm：用开源模型训练和评测多 Agent 集群",
+      "Pydantic AI 发布 v2.83.0：护栏判定进入统一遥测链路",
+      "Google 开源工具：用 Spanner 上的代码图谱削减编程 Agent 的 Token 开销",
+      "svgdiagram：1073 个 SVG 图表模板，同时封装成 CLI、MCP 与 Agent Skill",
+      "OpenHands 发布 v1.55.0：Agent 可凭会话密钥驱动 DigitalOcean 会话",
+      "ai-motion-studio：把 38 个视频、3D、CAD、语音工具接给编程 Agent",
+      "InfoQ 梳理医疗与生命科学领域评估 Agentic AI 供应商的 13 项考量"
     ]
   }
 }

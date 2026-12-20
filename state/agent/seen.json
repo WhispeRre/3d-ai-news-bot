@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:30:01+08:00",
+  "updated_at": "2026-12-20T08:30:14+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1889,6 +1889,20 @@
     "https://openai.com/index/human-oversight-of-ai-research": "20261219",
     "https://openai.com/index/how-we-built-intelligent-ui": "20261219",
     "https://github.com/ndragun92/gamedev-craft": "20261219",
-    "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0": "20261219"
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0": "20261219",
+    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": "20261220",
+    "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": "20261220",
+    "https://github.com/Eas00000n/OpenFish": "20261220",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0": "20261220",
+    "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0": "20261220",
+    "https://infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS": "20261220",
+    "https://simonwillison.net/2026/Dec/19/datasette-io": "20261220",
+    "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows": "20261220",
+    "https://github.com/huggingface/smol-swarm": "20261220",
+    "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": "20261220",
+    "https://github.com/gmidave/ai-motion-studio": "20261220",
+    "https://interconnects.ai/p/anthropics-guardrails-against-open": "20261220",
+    "https://github.com/NoizAI/AuraWorld": "20261220",
+    "https://github.com/tonyzedginidze/svgdiagram": "20261220"
   }
 }
