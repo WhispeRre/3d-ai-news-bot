@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:20:33+08:00",
+  "updated_at": "2026-12-21T12:20:29+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -265,6 +265,11 @@
     "https://github.com/vovanphuc/HarmoChrono": "20261220",
     "https://github.com/Bndrwe/bob": "20261220",
     "https://github.com/atomsprout/vphone-windows": "20261220",
-    "https://github.com/google/GNM": "20261220"
+    "https://github.com/google/GNM": "20261220",
+    "https://github.com/jordanful/supergif": "20261221",
+    "https://github.com/stencil-hq/tern": "20261221",
+    "https://github.com/google-research/harness2": "20261221",
+    "https://github.com/zhu-j-faceonlive/Chotu-TTS": "20261221",
+    "https://github.com/3merillon/mote": "20261221"
   }
 }

@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-20T12:20:33+08:00",
+  "updated_at": "2026-12-21T12:20:29+08:00",
   "days": {
-    "20261213": [
-      "dyfcalid/code-any-shape：一张图写出可编辑的三维程序",
-      "EL4CTEO/rust-blender-mcp：用 Rust 重写的更快 Blender MCP",
-      "ACE-Music/ACE-Music-V1-Flash：本地把文字生成整首歌并边写边播",
-      "warpdotdev/open-factory-spec：把软件工厂写成可版本管理的规范",
-      "Ray-lea/Argus：用 Rust 做的现代 Windows 任务管理器"
-    ],
     "20261214": [
       "petergpt/cpp-3d-styles：630种动画风格，Agent用C++拍三维片",
       "heygen-com/hyperframes：用 HTML 渲成可逐帧修改的成片",
@@ -56,6 +49,13 @@
       "ktataa/patchbay：实时看清你的编程 Agent 在干什么",
       "vovanphuc/HarmoChrono：本地实时降噪、分离人声与锁定说话人",
       "atomsprout/vphone-windows：在 Windows 上把完整 iOS 跑成窗口应用"
+    ],
+    "20261221": [
+      "3merillon/mote：用高斯泼溅画出整颗星球的 WebGPU 引擎",
+      "google-research/harness2：让 Agent 外壳自己迭代优化",
+      "zhu-j-faceonlive/Chotu-TTS：只有 1MB 的离线流式语音合成",
+      "stencil-hq/tern：会话不丢、手机也能接管的 Rust 终端",
+      "jordanful/supergif：比 gifski 小三成的 GIF 编码器"
     ]
   }
 }
