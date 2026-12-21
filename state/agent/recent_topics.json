@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:30:14+08:00",
+  "updated_at": "2026-12-21T08:29:53+08:00",
   "days": {
-    "20261213": [
-      "阿里 Qoder 公开 QoderWake 长期任务架构：先把消息接到正确任务上",
-      "快手公开 Vision 设计 Agent 架构：生产与验证分开，再沉淀成 Skill",
-      "Pydantic AI 发布 v2.81.0：工具报错回传模型，延迟加载时保住提示缓存",
-      "腾讯云将拆 CubeSandbox：增量快照交付环境，隔离内做零拷贝观测",
-      "OpenAI 发布 GPT-6.3 Astra：Codex 可进入最长一天的 persistent mode",
-      "Andon Labs 让三家模型各拿 1000 美元开真店，15 家全部亏损",
-      "Jerry Liu 称 Codex 的远程主机能力抬高了换应用的成本"
-    ],
     "20261214": [
       "NVIDIA 用 Nanolize 让 Agent 从零重写膨胀代码库",
       "斯坦福研究者把管理学用到 Agent 团队设计",
@@ -84,6 +75,13 @@
       "OpenHands 发布 v1.55.0：Agent 可凭会话密钥驱动 DigitalOcean 会话",
       "ai-motion-studio：把 38 个视频、3D、CAD、语音工具接给编程 Agent",
       "InfoQ 梳理医疗与生命科学领域评估 Agentic AI 供应商的 13 项考量"
+    ],
+    "20261221": [
+      "OpenSkydive：用 MCP 给任意 AI Agent 接上后台 Computer Use",
+      "e2e：借用你的 Claude Code 或 Codex 登录，经 ACP 跑代理测试步骤",
+      "Anthropic 研究：基于 Claude 的简单 Agent 找逻辑漏洞胜过传统分析工具",
+      "Meta 把 Muse AI 对话中的偏好喂给 Instagram 和 Facebook 广告",
+      "html-canvas：在本地画布对比 HTML 原型，把钉选反馈直接交给编程 Agent"
     ]
   }
 }

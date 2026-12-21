@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:30:14+08:00",
+  "updated_at": "2026-12-21T08:29:53+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -55,6 +55,7 @@
     "20261217": "mcp_advanced",
     "20261218": "a2a",
     "20261219": "agent_skills",
-    "20261220": "multi_agent_patterns"
+    "20261220": "multi_agent_patterns",
+    "20261221": "when_multi_agent"
   }
 }
