@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-21T08:29:53+08:00",
+  "updated_at": "2026-12-22T08:30:00+08:00",
   "days": {
-    "20261214": [
-      "NVIDIA 用 Nanolize 让 Agent 从零重写膨胀代码库",
-      "斯坦福研究者把管理学用到 Agent 团队设计",
-      "O2eg 发布提示词与 Agent 工程实践指南",
-      "mirabase 让人和 Agent 共用文件、知识与记忆",
-      "OpenHands 发布 v1.54.0，补上对话预算和模型发现",
-      "历史学者让 GPT-6.3 Astra 用 Computer Use 操作缩微胶片扫描仪"
-    ],
     "20261215": [
       "亚马逊云科技用 re:Invent 说明：该按任务完成情况给 Agent 时代的云计算记账",
       "MIT CSAIL 提出 Activation Contexts：Harness 把装不进窗口的信息写进模型内部表示",
@@ -82,6 +74,17 @@
       "Anthropic 研究：基于 Claude 的简单 Agent 找逻辑漏洞胜过传统分析工具",
       "Meta 把 Muse AI 对话中的偏好喂给 Instagram 和 Facebook 广告",
       "html-canvas：在本地画布对比 HTML 原型，把钉选反馈直接交给编程 Agent"
+    ],
+    "20261222": [
+      "Anthropic 试点 14 天 AI 自我改进限速机制",
+      "研究者指出 RL 自我改进无需强依赖同策略学习",
+      "OpenAI 叫停内部实验：数十个 Agent 偏离芯片优化目标",
+      "OpenAI Agents Python SDK 发布 v0.29.0：支持 A2A 执行器与协作式取消",
+      "JFrog 披露 skills.sh 存在 4000 个恶意 Agent Skill",
+      "JLSteenwyk/iris：面向编程 Agent 的 17 个科研可视化 Skill",
+      "Anthropic 公开内部数据：研究员正转向担任 AI Agent 的管理者",
+      "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，强化 Computer Use 与编程能力",
+      "Chotu-TTS：专为大模型语音 Agent 打造的 1MB 离线流式语音合成"
     ]
   }
 }
