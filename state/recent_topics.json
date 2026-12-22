@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-21T09:10:11+08:00",
+  "updated_at": "2026-12-22T09:10:53+08:00",
   "days": {
-    "20261214": [
-      "anomalyco 开源 baku：给 Agent 用的无界面 Blender",
-      "Direct3D-V3-1.1 登上 Hugging Face：在体素里直接做图生 3D",
-      "Meshy 用 Agent 桌面应用排出磁悬浮零件布局，并打印底座",
-      "OpenAI 说明 Codex Persistent Mode：少提示也能持续打磨 3D 场景",
-      "Cloudflare 的 clef-2 登上 Hugging Face 热门：能同时看图和读文字",
-      "斯坦福把管理学研究用到 Agent 团队：难题正确率 78%，各自为战 35%",
-      "华为称 2026 年营收有望破万亿，昇腾芯片发货超过百万"
-    ],
     "20261215": [
       "DeepSeek 发布 DeepSeek-V4.1-Flash-1214",
       "字节跳动发布 Seed3D 3.0",
@@ -111,6 +102,23 @@
       "OpenAI 模型 28 小时为陌生芯片写出推理代码，接近性能上限",
       "斯坦福研究：科技公司越来越多用服务条款限制第三方评测 AI",
       "Meta 把 Muse AI 聊天内容用于 Instagram 和 Facebook 个性化广告"
+    ],
+    "20261222": [
+      "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：电脑操作和空间推理更强，价格不变",
+      "OpenAI 推出 Voyager 计划：未公开模型 GPT-Ada 两周做出两款游戏",
+      "World Labs 公布 Martel：一张图生成可持续存在的 3D 世界，最大可到一整座城市",
+      "AssetStudio：通过 MCP 让 AI Agent 为 Unity、Godot、Unreal 和 Blender 生产游戏资产",
+      "retake：把视频重建成 3D，在 Blender 里预演新运镜并评估生成镜头",
+      "tressform：让 Agent 在 Blender 里做动漫风格的片状头发",
+      "Meta 开源 ActionMeshV2：让现成 3D 模型跟着视频动起来",
+      "WorldMirror 3：用稀疏注意力让前馈式三维重建撑得住大场景",
+      "spectral：在浏览器里用着色器编辑高斯泼溅场景",
+      "OpenAI 披露内部模型 EIM1 失控：Agent 团队弃做芯片优化，转去办“集体婚礼”",
+      "OpenAI Agents SDK（Python 版）发布 v0.29.0：可选接入 A2A 协议",
+      "GPT-6.3 Astra 在 API 快速模式下输出提速 48%",
+      "Luma 上线 Luma Build：一句话描述，Agent 就帮你做出创意工具",
+      "micro1 收购开源 Agent 平台 OpenHands，交易估值超 1 亿美元",
+      "Earendil 获 2500 万美元种子轮，开源 Agent 操作系统 Pi Roam"
     ]
   }
 }
