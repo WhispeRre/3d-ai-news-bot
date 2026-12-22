@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-21T12:20:29+08:00",
+  "updated_at": "2026-12-22T12:20:15+08:00",
   "days": {
-    "20261214": [
-      "petergpt/cpp-3d-styles：630种动画风格，Agent用C++拍三维片",
-      "heygen-com/hyperframes：用 HTML 渲成可逐帧修改的成片",
-      "papapitufo/atlas：把代码库画成可层层打开的盒子",
-      "hejingzhouai/geminidock：把本机 Gemini 收成后台编程子代理",
-      "DominikScholz/walzer：几行 JavaScript 写成能进应用的歌"
-    ],
     "20261215": [
       "codepawl/foil：自动把三维网格展成一张 UV",
       "AgentExams/OlympicBench：编程 Agent 在仿真里跑人形奥运",
@@ -56,6 +49,13 @@
       "zhu-j-faceonlive/Chotu-TTS：只有 1MB 的离线流式语音合成",
       "stencil-hq/tern：会话不丢、手机也能接管的 Rust 终端",
       "jordanful/supergif：比 gifski 小三成的 GIF 编码器"
+    ],
+    "20261222": [
+      "voyager-so/physika：给 AI Agent 用的 Blender 物理引擎",
+      "CharlieDreemur/Anyone3D：一张肖像变成可编辑的 Blender 3D 头",
+      "NVIDIA/NOCA：NVIDIA 开源的电脑操作 Agent 与 CLI",
+      "felixpy/tailfin：浏览器里跑的 WebGPU 飞行模拟器",
+      "Hajimi0721owo/HachiMic：给 Agent 配上本地声音的语音工作室"
     ]
   }
 }
