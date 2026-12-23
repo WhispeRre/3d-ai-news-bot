@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:30:00+08:00",
+  "updated_at": "2026-12-23T08:30:03+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1942,6 +1942,25 @@
     "https://x.com/cognition/status/2135084510580785450": "20261222",
     "https://qbitai.com/2026/12/518286.html": "20261222",
     "https://anthropic.com/research/ai-changing-ai-research": "20261222",
-    "https://qbitai.com/2026/12/518294.html": "20261222"
+    "https://qbitai.com/2026/12/518294.html": "20261222",
+    "https://news.ycombinator.com/item?id=51002896": "20261223",
+    "https://pluto.security/blog/ai-ides-zero-click-rce": "20261223",
+    "https://github.com/vharness/veriDSH": "20261223",
+    "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation": "20261223",
+    "https://infoq.cn/article/dKlU4VgMvxAoEaNo0gfF": "20261223",
+    "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0": "20261223",
+    "https://github.com/thom-heinrich/piratecontextprotocol": "20261223",
+    "https://github.com/MiG-NJU/MiniSkydive": "20261223",
+    "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches": "20261223",
+    "https://x.com/omarsar0/status/2135383615899128261": "20261223",
+    "https://github.com/PycKamil/skyfall": "20261223",
+    "https://x.com/omarsar0/status/2135488441454297387": "20261223",
+    "https://github.com/zeeekh35k/skills": "20261223",
+    "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": "20261223",
+    "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide": "20261223",
+    "https://github.com/day50-dev/unrefuse": "20261223",
+    "https://github.com/khang99kl/orca": "20261223",
+    "https://infoq.cn/article/7KuQjT5O5XjlqWUC0cK8": "20261223",
+    "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": "20261223"
   }
 }

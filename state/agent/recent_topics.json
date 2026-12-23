@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-22T08:30:00+08:00",
+  "updated_at": "2026-12-23T08:30:03+08:00",
   "days": {
-    "20261215": [
-      "亚马逊云科技用 re:Invent 说明：该按任务完成情况给 Agent 时代的云计算记账",
-      "MIT CSAIL 提出 Activation Contexts：Harness 把装不进窗口的信息写进模型内部表示",
-      "MemCtrl 发现：Agent 记得越牢，用户越难让它忘掉",
-      "AI Hulud 把窃密程序写进 Agent 一打开仓库就会执行的配置",
-      "DroidPod 用一枚 APK，把备用 Android 变成带 OAuth 的远程 MCP 手机",
-      "OpenSauce 让编程 Agent 把一台机器人的调试经验迁到另一台",
-      "DeepSeek 更新 V4.1-Flash-1214，让 Agent 一次并行调用多个工具",
-      "Simon Willison 给编程 Agent 准备了可自动录演示视频的 YAML 分镜"
-    ],
     "20261216": [
       "淘天复盘 SRE Agent 长程后训练：优质长轨迹也会教坏模型",
       "（跟进）LangChain 复盘：如何把 LangSmith Chat 改造成 persistent agent",
@@ -85,6 +75,17 @@
       "Anthropic 公开内部数据：研究员正转向担任 AI Agent 的管理者",
       "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，强化 Computer Use 与编程能力",
       "Chotu-TTS：专为大模型语音 Agent 打造的 1MB 离线流式语音合成"
+    ],
+    "20261223": [
+      "NVIDIA 发布 Skill2Env：把公开 Agent Skills 自动转成强化学习环境",
+      "MidBrain：模型一边服务一边训练 LoRA，把重复出现的长指令学进权重",
+      "Anthropic 建议开发者从 Agent 治理框架里删掉过时的结构",
+      "Pydantic AI 发布 v2.84.0：运行中途下线的工具会被记录并拒绝调用",
+      "Claude 文档警告：5.5 之后的模型，结构化输出可能永远对不上 schema",
+      "PCP（Pirate Context Protocol）：一个链接就能把 LLM 接到你的系统",
+      "Anthropic 发布 Claude Opus 5.6 提示词指南：管住“过度测试”",
+      "Cursor、Antigravity、Positron 被曝打开文件夹即可零点击远程执行代码",
+      "南京大学 MiG 开源 MiniSkydive：探索全双工实时 Computer Use Agent"
     ]
   }
 }
