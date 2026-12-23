@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:20:15+08:00",
+  "updated_at": "2026-12-23T12:20:28+08:00",
   "days": {
-    "20261215": [
-      "codepawl/foil：自动把三维网格展成一张 UV",
-      "AgentExams/OlympicBench：编程 Agent 在仿真里跑人形奥运",
-      "ch-bas/rocketbox-threejs：115 个绑骨人模改成网页可加载",
-      "Jaksenc/icon-design：给编程 Agent 一套产品图标技能",
-      "Gradiated/grad：用业务数据训练专用小模型"
-    ],
     "20261216": [
       "lovisdotio/cloud-lab：WebGL2 实时体积云渲染器",
       "SakanaAI/SakanaCode：可扩展的开源编程 Agent",
@@ -56,6 +49,13 @@
       "NVIDIA/NOCA：NVIDIA 开源的电脑操作 Agent 与 CLI",
       "felixpy/tailfin：浏览器里跑的 WebGPU 飞行模拟器",
       "Hajimi0721owo/HachiMic：给 Agent 配上本地声音的语音工作室"
+    ],
+    "20261223": [
+      "directed-games/charbaby：本地把参考照片变成绑骨写实 3D 角色",
+      "brijr/gui：用你自己的编程 Agent 点选改界面",
+      "openai/jillclimb：OpenAI 用纯安全 Rust 写的 JS 引擎",
+      "zach0028/oxil：为 Apple Silicon 压榨到底的推理引擎",
+      "whstudio123/ChipCell：一颗 ESP32 做成的 LTE 基站"
     ]
   }
 }

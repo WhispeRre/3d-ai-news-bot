@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:20:15+08:00",
+  "updated_at": "2026-12-23T12:20:28+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -275,6 +275,11 @@
     "https://github.com/NVIDIA/NOCA": "20261222",
     "https://github.com/CharlieDreemur/Anyone3D": "20261222",
     "https://github.com/felixpy/tailfin": "20261222",
-    "https://github.com/voyager-so/physika": "20261222"
+    "https://github.com/voyager-so/physika": "20261222",
+    "https://github.com/directed-games/charbaby": "20261223",
+    "https://github.com/zach0028/oxil": "20261223",
+    "https://github.com/brijr/gui": "20261223",
+    "https://github.com/whstudio123/ChipCell": "20261223",
+    "https://github.com/openai/jillclimb": "20261223"
   }
 }
