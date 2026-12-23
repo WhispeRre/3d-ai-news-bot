@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-22T09:10:53+08:00",
+  "updated_at": "2026-12-23T09:11:06+08:00",
   "days": {
-    "20261215": [
-      "DeepSeek 发布 DeepSeek-V4.1-Flash-1214",
-      "字节跳动发布 Seed3D 3.0",
-      "豆包手机助手下线系统级智能体",
-      "unsplat 让 Agent 把高斯泼溅场景重建进 Blender",
-      "EdiTok 学习在 token 空间里直接改 3D 场景",
-      "阿里通义提出 Qwen-Image-2.1 开源图像生成方案",
-      "MiniMax 上线 M4 Highspeed",
-      "OpenSauce 让编码 Agent 跨机器人复用任务技能",
-      "字节 TRAE 上线 Agent Team",
-      "极客公园跟进 GPT-6.3 Astra 的 3D 建模实测"
-    ],
     "20261216": [
       "OpenAI 上线 Skydive：ChatGPT 可实时语音或文字操控 Mac",
       "腾讯混元发布 Hy3D 3.6 flash：几何约 20 秒，图生几何成本降约 60%",
@@ -119,6 +107,22 @@
       "Luma 上线 Luma Build：一句话描述，Agent 就帮你做出创意工具",
       "micro1 收购开源 Agent 平台 OpenHands，交易估值超 1 亿美元",
       "Earendil 获 2500 万美元种子轮，开源 Agent 操作系统 Pi Roam"
+    ],
+    "20261223": [
+      "腾讯混元 HyWorld 团队发布 Hy World 3：生成高分辨率、大尺度、可编辑的 3D 世界",
+      "月之暗面发布 Kimi K3.2 Flash：跑分追平自家 Pro，但很“费字”",
+      "Anthropic 内部数据：AI Agent 已承担约一半的 AI 研究工作",
+      "PartGround：给“让大模型写代码建 3D”做体检的评测基准",
+      "sculta：专为 AI Agent 打造的 1.2 MB 纯 Rust 3D 建模引擎",
+      "planfilm：把一张户型图变成带家具的 3D 房子和漫游短片",
+      "LLScenes：用 Agent 照着真实扫描“建模”出 2000 个可编辑 3D 场景",
+      "ZDTaichu5.1-4B：面向物理世界理解和长时程具身动作的 4B 多模态模型",
+      "Blender 基金会 2027 年度募资结果：共筹得 27 万欧元",
+      "Claude Opus 5.6 默认开启数据保留",
+      "NVIDIA 推出 Skill2Env：把公开的 Agent Skills 变成强化学习训练场",
+      "JFrog 发现 skills.sh 上约 4000 个恶意 Agent 技能，会植入 Windows 窃密程序",
+      "Meta 推出 Muse Network：你的 AI 助手可以和亲友的 AI 助手直接沟通",
+      "Mistral 成立科研团队 Mistral Discovery：与科学家一起做开放的科研 AI"
     ]
   }
 }
