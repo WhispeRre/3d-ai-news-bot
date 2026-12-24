@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:11:06+08:00",
+  "updated_at": "2026-12-24T09:10:45+08:00",
   "days": {
-    "20261216": [
-      "OpenAI 上线 Skydive：ChatGPT 可实时语音或文字操控 Mac",
-      "腾讯混元发布 Hy3D 3.6 flash：几何约 20 秒，图生几何成本降约 60%",
-      "多校联合发布 Param3DBench：首个面向编程 Agent 的参数化三维资产评测",
-      "BlenderArena：按专业管线标准评测 3D Agent，不只看渲染像不像",
-      "Anyone3D：一张肖像生成可编辑 Blender 三维头，并做成 Agent 技能",
-      "LiDAR-to-CAD：把室内激光点云对齐平面图，输出可编辑 Rhino/Blender 模型",
-      "Dust：用结构化数据让小开源模型也能用代码写出 3D 资产",
-      "阿里发布世界模型 HappyOyster 1.5：支持实时文本控画面，约 1 秒响应",
-      "charbaby：本地无头图生写实 3D 角色，对接 Three.js、Blender 与 Unreal",
-      "谷歌向免费 Gemini Mac 用户开放后台 Computer Use",
-      "OpenAI：2026 企业 AI 用量翻倍以上，头部公司与普通公司的 Agent 差距仍在拉大",
-      "Meshy 对比同款资产：GPT-6.3 Astra+Blender 约 20 分钟/$15，Meshy 7.5 约 2 分钟/$0.60",
-      "群核用机器狗加 3D 高斯泼溅批量生产机器人训练数据",
-      "Perplexity 新一轮融资估值约 350 亿美元，英伟达参投"
-    ],
     "20261217": [
       "苹果开源 FLiTo：一张图 0.2 秒出 3D，MacBook 上也只要 3 秒多",
       "Rodin 推出 Gen-2.5「Max」：精度提升 4 倍，价格不变",
@@ -123,6 +107,22 @@
       "JFrog 发现 skills.sh 上约 4000 个恶意 Agent 技能，会植入 Windows 窃密程序",
       "Meta 推出 Muse Network：你的 AI 助手可以和亲友的 AI 助手直接沟通",
       "Mistral 成立科研团队 Mistral Discovery：与科学家一起做开放的科研 AI"
+    ],
+    "20261224": [
+      "Meshy 上线 ChatGPT 应用：在聊天窗口里生成、绑骨、做动画",
+      "OpenAI 发布「Animating worlds」：更深入预告 AI 辅助制作可编辑动画",
+      "报道称 Claude 5.6 不再保证 JSON 格式输出，输出出错也照样收费",
+      "用户用 Opus 5.6 搭配 Meshy MCP，2 小时只靠一张参考图做出日式场景动画",
+      "taper：专为 AI Agent 设计的参数化实体建模工具",
+      "Simulate, Critique, Refine：让视觉语言模型反复模拟和点评，给 3D 资产估算物理属性",
+      "Taming TRELLIS.2：在线后训练改善开源 3D 生成模型的网格拓扑",
+      "北大 BvhMesh：按包围盒层级、先生成面片的网格生成方法（ICLR 2027）",
+      "iris-360：开源 9B 模型，用文字或照片生成 360° 全景图",
+      "智谱开源 GLM-5.4 权重",
+      "Prime Intellect 实验：同一个模型只换 Agent 框架，得分更高、成本只要三分之一",
+      "OpenAI Agents API 测试版新增三个现成 Agent：CI 排错、代码审查、安全审查",
+      "OpenAI 升级 ChatGPT 和 Codex 的声音生成，可为游戏、视频和 3D 世界配音效",
+      "上海给小微企业发 AI token 补贴：每月最高 5000 元，自动发放"
     ]
   }
 }
