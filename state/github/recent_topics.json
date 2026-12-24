@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:20:28+08:00",
+  "updated_at": "2026-12-24T12:20:30+08:00",
   "days": {
-    "20261216": [
-      "lovisdotio/cloud-lab：WebGL2 实时体积云渲染器",
-      "SakanaAI/SakanaCode：可扩展的开源编程 Agent",
-      "SamG-Coder/ProcThreeTree：浏览器里的程序化树木工作室",
-      "lymvista/DeskDive：16MB 的桌面操控 Agent",
-      "cleett/amda：让 AMD 显卡直接跑 CUDA 程序"
-    ],
     "20261217": [
       "bhqanhuit/unsplat：AI 把 3DGS 重建成可仿真场景",
       "michaelheina/threejs-cinematic-skill-for-agents：图片生成电影感 Three.js 场景",
@@ -56,6 +49,13 @@
       "openai/jillclimb：OpenAI 用纯安全 Rust 写的 JS 引擎",
       "zach0028/oxil：为 Apple Silicon 压榨到底的推理引擎",
       "whstudio123/ChipCell：一颗 ESP32 做成的 LTE 基站"
+    ],
+    "20261224": [
+      "PycKamil/skyfall：纯本地运行的 macOS 电脑操作 Agent",
+      "Leonxlnx/cinetic：让编程 Agent 用代码剪出发布宣传片",
+      "thom-heinrich/piratecontextprotocol：一条链接就把 Agent 接上你的应用",
+      "plattegruber/kitbash-ui：给 Agent 流水线做控制台的等距 3D 组件库",
+      "shellus/phonelink：把备用安卓机变成主力机里的第二部手机"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:20:28+08:00",
+  "updated_at": "2026-12-24T12:20:30+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -280,6 +280,11 @@
     "https://github.com/zach0028/oxil": "20261223",
     "https://github.com/brijr/gui": "20261223",
     "https://github.com/whstudio123/ChipCell": "20261223",
-    "https://github.com/openai/jillclimb": "20261223"
+    "https://github.com/openai/jillclimb": "20261223",
+    "https://github.com/PycKamil/skyfall": "20261224",
+    "https://github.com/plattegruber/kitbash-ui": "20261224",
+    "https://github.com/Leonxlnx/cinetic": "20261224",
+    "https://github.com/thom-heinrich/piratecontextprotocol": "20261224",
+    "https://github.com/shellus/phonelink": "20261224"
   }
 }
