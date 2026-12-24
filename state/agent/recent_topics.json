@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-23T08:30:03+08:00",
+  "updated_at": "2026-12-24T08:29:57+08:00",
   "days": {
-    "20261216": [
-      "淘天复盘 SRE Agent 长程后训练：优质长轨迹也会教坏模型",
-      "（跟进）LangChain 复盘：如何把 LangSmith Chat 改造成 persistent agent",
-      "Facebook Research 提出 ArtRL：策略变强后在线改写任务，给 Agentic RL 补学习信号",
-      "OpenAI 明确：不以全自动递归自我改进为目标，把人类可理解性做成显式目标",
-      "LlamaIndex 创始人发布 BackOfficeBench：长程文书 Agent 全流程通过率仅约 0–10%",
-      "Microsoft Agent Framework 发布 python-1.28.0：Foundry 可独立用，可选 A2A 托管",
-      "巴西数字银行 Nubank 向 AI Agent 开放 MCP Server",
-      "OpenAI 推出 Skydive：Mac 上实时 Computer Use，可比原有能力快逾 10 倍",
-      "Anthropic Institute 公布 Agent 团队扩规模证据：大团队能加速，收益看可并行度",
-      "Meesho 用 Codex SDK 落地 mReview：先广召回再核证据，低风险 PR 可自动通过"
-    ],
     "20261217": [
       "IBM Research 与 MIT 提出 AnchorOpt：在 Harness 决策边界上学习小控制器",
       "LangChain 发布 raven-1：专评 Agent 轨迹的 Trajectory Model",
@@ -86,6 +74,17 @@
       "Anthropic 发布 Claude Opus 5.6 提示词指南：管住“过度测试”",
       "Cursor、Antigravity、Positron 被曝打开文件夹即可零点击远程执行代码",
       "南京大学 MiG 开源 MiniSkydive：探索全双工实时 Computer Use Agent"
+    ],
+    "20261224": [
+      "Microsoft 研究者推出 Boxbox：编程 Agent 可暂停任务、改写运行自己的 Harness",
+      "MemKernel：用 128 KB 定长记忆替代长上下文，DeepSeek 输入 Token 降 98.6%",
+      "METR 发布对 Anthropic Agent 控制与监控系统的独立评估",
+      "LangChain 推出 LangSmith Managed Agents：一键部署接入 Slack 的 AI 队友",
+      "E2B 对比 Firecracker 与 gVisor：AI Agent 沙箱该选哪种隔离",
+      "spark-ace-harness：为 1.7B 端侧小模型定制的 Agent Harness",
+      "Latent Space 对话 OpenAI：Persistent Mode、Skydive 与 Dots 的最佳实践",
+      "（跟进）Anthropic 的 Agent「影子公司」：员工数月未亲手写代码",
+      "InfoQ 探讨 Agent 落地：跑通第 1 次只要 40 分钟，跑对第 100 次靠什么"
     ]
   }
 }
