@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:20:30+08:00",
+  "updated_at": "2026-12-25T12:20:33+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -285,6 +285,11 @@
     "https://github.com/plattegruber/kitbash-ui": "20261224",
     "https://github.com/Leonxlnx/cinetic": "20261224",
     "https://github.com/thom-heinrich/piratecontextprotocol": "20261224",
-    "https://github.com/shellus/phonelink": "20261224"
+    "https://github.com/shellus/phonelink": "20261224",
+    "https://github.com/yetone/alma": "20261225",
+    "https://github.com/taehnkim/webxtract": "20261225",
+    "https://github.com/anomalyco/blood": "20261225",
+    "https://github.com/anomalyco/rune": "20261225",
+    "https://github.com/Cosmo/pectin": "20261225"
   }
 }

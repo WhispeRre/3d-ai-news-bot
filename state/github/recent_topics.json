@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-24T12:20:30+08:00",
+  "updated_at": "2026-12-25T12:20:33+08:00",
   "days": {
-    "20261217": [
-      "bhqanhuit/unsplat：AI 把 3DGS 重建成可仿真场景",
-      "michaelheina/threejs-cinematic-skill-for-agents：图片生成电影感 Three.js 场景",
-      "stefanpenner/git-mq：给编程 Agent 的本地合并队列",
-      "yazinsai/localgpt：手机连家里 LLM 聊天",
-      "gnawbit/tabretake：可重放的 README 演示录制"
-    ],
     "20261218": [
       "azakhary/humanoit：浏览器里的开源 3D 角色捏脸与服装编辑器",
       "TiElixir/blender-anything：手机拍一段视频，Agent 还原真实尺寸 Blender 场景",
@@ -56,6 +49,13 @@
       "thom-heinrich/piratecontextprotocol：一条链接就把 Agent 接上你的应用",
       "plattegruber/kitbash-ui：给 Agent 流水线做控制台的等距 3D 组件库",
       "shellus/phonelink：把备用安卓机变成主力机里的第二部手机"
+    ],
+    "20261225": [
+      "yetone/alma：在桌面和手机上统一管理多个编程 Agent",
+      "anomalyco/rune：Agent 能无头自查的原生 Rust UI 框架",
+      "Cosmo/pectin：在树莓派 5 上直接跑 macOS",
+      "taehnkim/webxtract：99KB 的模型从网页抽正文和元数据",
+      "anomalyco/blood：编译检查极快、方便测试的新系统语言"
     ]
   }
 }
