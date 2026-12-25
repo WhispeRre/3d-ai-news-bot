@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-24T09:10:45+08:00",
+  "updated_at": "2026-12-25T09:11:10+08:00",
   "days": {
-    "20261217": [
-      "苹果开源 FLiTo：一张图 0.2 秒出 3D，MacBook 上也只要 3 秒多",
-      "Rodin 推出 Gen-2.5「Max」：精度提升 4 倍，价格不变",
-      "blender-anything：手机拍一圈，Agent 按真实尺寸把场景还原进 Blender",
-      "OpenVibeModel：教编程 Agent 在 Blender 里做四边面角色模型",
-      "physika：给 AI Agent 用的 Blender 物理引擎",
-      "MATE-CAD：检查 AI 生成的 CAD 装配体“装得对不对”",
-      "Meta 发布 Muse Video 2 和 Muse Image 2",
-      "腾讯 ARC 开源 JiT-World：走到哪里就“长”到哪里的世界模型",
-      "CamTrace：从图生 3D 模型内部直接读出相机角度",
-      "谷歌发布 Gemini Decision 2：输入 0.1 美元/百万 token，输出免费",
-      "亚马逊推出 Ergo：1.1 万亿参数的开放权重 Agent 模型",
-      "谷歌发布 Gemini Live Duplex 1：能同时看、听、说的实时语音模型",
-      "Agent 安全公司 Cyera 融资 10 亿美元，估值 200 亿美元",
-      "美国四个州起诉 OpenAI、Anthropic、谷歌等，要求叫停更强 AI 研发"
-    ],
     "20261218": [
       "Mistral 发布 Mistral 5 Nano 与 Flash 开源权重模型",
       "Unity 推出 Unity Pipeline：打通 CLI 与 AI 资产生成器，让编程 Agent 直接做游戏",
@@ -123,6 +107,23 @@
       "OpenAI Agents API 测试版新增三个现成 Agent：CI 排错、代码审查、安全审查",
       "OpenAI 升级 ChatGPT 和 Codex 的声音生成，可为游戏、视频和 3D 世界配音效",
       "上海给小微企业发 AI token 补贴：每月最高 5000 元，自动发放"
+    ],
+    "20261225": [
+      "Luma 在 Luma Build 上线 Blockout Buddy：对话式的 3D Agent 工作区",
+      "ImagineArt 推出 Blender 插件：在 Blender 里生成图片、材质、3D 模型，并开放 MCP 给任意 AI 调用",
+      "用户反馈：OpenAI Codex 开始拒绝用 MIDI、乐谱或代码创作原创音乐",
+      "precise-3d：让 Agent 按尺寸图纸建角色，并把动作片段无缝拼接",
+      "ComAgent3D：用 Agent 的方式补全残缺的真实扫描点云",
+      "bang-animation-roblox：Agent 一条龙做积木风 3D 儿童短视频",
+      "RISE：一张图重建出“能动手交互”的 3D 场景",
+      "StreamRender-H3：用代码管世界规则，用扩散模型实时渲染画面",
+      "OpenPersonGS：一张照片生成高斯泼溅 3D 数字人，单卡可跑",
+      "腾讯混元开源 Hy4.1-flash 多模态模型",
+      "Mistral 给编程 Agent Vibe 换上新框架，同样模型跑分明显上涨",
+      "NVIDIA 开源 Nemotron Dory2.0 4B：小模型叫板大几倍的对手",
+      "Luma Build 再上 Motion Studio：让 Agent 把静态图“动起来”",
+      "奥特曼呼吁美国设联邦机构监管最强 AI 模型",
+      "Palo Alto Networks 收购 Terra Security，应对 AI 驱动的网络攻击"
     ]
   }
 }
