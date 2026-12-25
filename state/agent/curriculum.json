@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:29:57+08:00",
+  "updated_at": "2026-12-25T08:29:52+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -59,6 +59,7 @@
     "20261221": "when_multi_agent",
     "20261222": "subagents",
     "20261223": "evals_basics",
-    "20261224": "trajectory_eval"
+    "20261224": "trajectory_eval",
+    "20261225": "benchmarks"
   }
 }

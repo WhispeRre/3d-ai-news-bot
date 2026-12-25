@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-24T08:29:57+08:00",
+  "updated_at": "2026-12-25T08:29:52+08:00",
   "days": {
-    "20261217": [
-      "IBM Research 与 MIT 提出 AnchorOpt：在 Harness 决策边界上学习小控制器",
-      "LangChain 发布 raven-1：专评 Agent 轨迹的 Trajectory Model",
-      "研究揭示多 Agent「回声」陷阱：共享事实被重复放大，独特线索被淹没",
-      "Latent Space 对话 Harbor：从 Terminal-Bench 到 Agent 评测标准的任务设计法则",
-      "Google ADK Python 发布 v2.17.0：整 App 可导出为 MCP Server，Live 会话可热更新上下文",
-      "Simon Willison 用 Fly Sprites 2.0 给 Datasette Agent 接上沙箱代码执行",
-      "Pydantic AI 发布 v2.82.0：按步动态能力、显式评分量表与 MCP 权威边界",
-      "Anthropic 与 Arm 推进 Model Hardware Standard：让 Agent 安全操控物理设备与设备群",
-      "OpenAI 将 Codex 桌面端默认审批改为「Approve for me」",
-      "Akshay 复盘 Claude Code 工厂：代码有 worktree 后，工单账本也要能分支"
-    ],
     "20261218": [
       "Hamel Husain 拆解 AI 榜单：怎样快速审计一个 Benchmark，而不是拿它替代产品评测",
       "Microsoft Research 发布 Agensh 1.5：同样 96 个 Agent 小时，16 个 Agent 组队胜过单个 Agent",
@@ -85,6 +73,17 @@
       "Latent Space 对话 OpenAI：Persistent Mode、Skydive 与 Dots 的最佳实践",
       "（跟进）Anthropic 的 Agent「影子公司」：员工数月未亲手写代码",
       "InfoQ 探讨 Agent 落地：跑通第 1 次只要 40 分钟，跑对第 100 次靠什么"
+    ],
+    "20261225": [
+      "Claude Code 作者 Boris Cherny 复盘：他怎样改变了使用自家工具的方式",
+      "Harrison Chase 推荐长文：持久化 Agent 的完整架构",
+      "Latent Space 梳理 OpenAI（EIM-1）、Anthropic、Thinking Machines 怎样监督 Agent",
+      "OpenAI Agents Python SDK 发布 v0.30.0：初始护栏可配置输入格式",
+      "亚马逊云科技给 AI 智能体设硬预算：不再等账单告警",
+      "agentaudit：打开仓库前先扫一遍 Agent 相关风险",
+      "yetone/alma：herdr 的 Agent Harness 与全平台 GUI 客户端",
+      "OpenAI Codex 被曝拒绝通过 MIDI、乐谱和代码创作原创音乐",
+      "北大系团队推出科研 Personal Agent Fili，从追踪论文一路做到实验台"
     ]
   }
 }

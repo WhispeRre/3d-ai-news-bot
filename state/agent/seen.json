@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:29:57+08:00",
+  "updated_at": "2026-12-25T08:29:52+08:00",
   "items": {
     "arxiv:2610.33568": "20261027",
     "https://x.com/cursor_ai/status/2114793714531102901": "20261027",
@@ -1986,6 +1986,31 @@
     "https://latent.space/p/openai-agentic-modes": "20261224",
     "https://infoq.cn/article/Vl5qzju3IdoC4xpRuKpG": "20261224",
     "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "20261224",
-    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "20261224"
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "20261224",
+    "https://github.com/openai/codex/issues/70477": "20261225",
+    "https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music": "20261225",
+    "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": "20261225",
+    "https://github.com/malhotradarya/chatdev": "20261225",
+    "https://qbitai.com/2026/12/519077.html": "20261225",
+    "https://github.com/naled1d07/metagpt": "20261225",
+    "https://github.com/Cli-red/autogen": "20261225",
+    "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses": "20261225",
+    "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0": "20261225",
+    "https://github.com/cachekernel2/openai-agents-sdk": "20261225",
+    "https://github.com/casoukmilert/ponytail": "20261225",
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0": "20261225",
+    "https://github.com/yetone/alma": "20261225",
+    "https://simonwillison.net/2026/Dec/23/datasette-edit": "20261225",
+    "https://github.com/abdelrahmanwesamgad/agentaudit": "20261225",
+    "https://x.com/hwchase17/status/2136196729888559206": "20261225",
+    "https://infoq.cn/article/gVI3R84XyoOflhtsJRkb": "20261225",
+    "https://latent.space/p/ainews-agent-oversight": "20261225",
+    "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": "20261225",
+    "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": "20261225",
+    "https://qbitai.com/2026/12/519301.html": "20261225",
+    "https://qbitai.com/2026/12/519147.html": "20261225",
+    "https://reddit.com/r/codex/s/Tgrc4tzo4a": "20261225",
+    "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015": "20261225",
+    "https://infoq.cn/article/TD1Ja5hxkUspAEWrRLIX": "20261225"
   }
 }
