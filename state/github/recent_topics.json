@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-25T12:20:33+08:00",
+  "updated_at": "2026-12-26T12:20:47+08:00",
   "days": {
-    "20261218": [
-      "azakhary/humanoit：浏览器里的开源 3D 角色捏脸与服装编辑器",
-      "TiElixir/blender-anything：手机拍一段视频，Agent 还原真实尺寸 Blender 场景",
-      "xzx34/PaperDraw：多模型并行画论文图表的 Agent 编排框架",
-      "naklecha/caramel-2：在 MacBook 本地离线运行的拟人语音模型",
-      "ds-kimi/keytremor：靠 MacBook 运动传感器振动猜出你打的字"
-    ],
     "20261219": [
       "anthropics/rattle：Anthropic 的可形式化验证类 Rust 语言",
       "V3sr/chonk.cpp：一张 3090 跑 95B MoE 模型到 108 tok/s",
@@ -56,6 +49,13 @@
       "Cosmo/pectin：在树莓派 5 上直接跑 macOS",
       "taehnkim/webxtract：99KB 的模型从网页抽正文和元数据",
       "anomalyco/blood：编译检查极快、方便测试的新系统语言"
+    ],
+    "20261226": [
+      "aimrdy/dotta-experiments：用 Agent 把真三维物体画成清晰像素画",
+      "anomalyco/bloodshot：用代码完成建模渲染到剪辑混音的电影",
+      "future-agi/future-agi：追踪评测并持续改进 Agent 的开源平台",
+      "context-dot-dev/blood-browser：从零写的无头浏览器，自带 MCP",
+      "fursonek/smooth：Rust 写的 Windows 11 任务栏替代"
     ]
   }
 }
