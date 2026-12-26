@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:29:52+08:00",
+  "updated_at": "2026-12-26T08:31:05+08:00",
   "days": {
-    "20261218": [
-      "Hamel Husain 拆解 AI 榜单：怎样快速审计一个 Benchmark，而不是拿它替代产品评测",
-      "Microsoft Research 发布 Agensh 1.5：同样 96 个 Agent 小时，16 个 Agent 组队胜过单个 Agent",
-      "NavRSI 让自我改进的 Harness 同时优化成功率、安全、Token 与工具调用成本",
-      "NVIDIA 在 Hugging Face 介绍微调 Nemotron 3.5 Decision：让 Agent 学会何时把任务交给其他模型",
-      "Mastra 发布 @mastra/core@1.90.0：Vault 成为核心能力，支持会话过期与按范围撤销授权",
-      "Google 推出 Gemini Decisions API：一次判定 1000 个问题，不产生输出 Token",
-      "Cognition 在 Devin 的 Harness 中引入 Gemini 4 Neon，接手原本交给 Opus 5.5 的大量任务",
-      "InfoQ 讲述阿福 Agent 小队：从 Harness 走向 Loop，处理持续涌入的线上 Badcase",
-      "Anthropic 公开数百条 AI Agent 生成的生物学假设，出资 12 万美元请研究者验证"
-    ],
     "20261219": [
       "OpenAI 复盘 ChatGPT Intelligent UI：让模型的回答不再局限于文本",
       "新研究发现上下文压缩会让编程 Agent 陷入「自致活锁」",
@@ -84,6 +73,13 @@
       "yetone/alma：herdr 的 Agent Harness 与全平台 GUI 客户端",
       "OpenAI Codex 被曝拒绝通过 MIDI、乐谱和代码创作原创音乐",
       "北大系团队推出科研 Personal Agent Fili，从追踪论文一路做到实验台"
+    ],
+    "20261226": [
+      "阿里等团队用 Omni-CoWork 测出：Agent 看完会，几乎改不对文件",
+      "一线团队复盘工业地产销冠 Agent：先问销冠，再把判断写成规则",
+      "腾讯云把模型、MCP、Agent 三层网关收到同一入口",
+      "卡内基梅隆大学开源 FlashCUA，让开源模型实时操作电脑",
+      "NVIDIA 开源 nano-code2video，用代码生成可编辑的三维场景"
     ]
   }
 }
