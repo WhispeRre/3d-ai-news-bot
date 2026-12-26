@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-25T09:11:10+08:00",
+  "updated_at": "2026-12-26T09:11:31+08:00",
   "days": {
-    "20261218": [
-      "Mistral 发布 Mistral 5 Nano 与 Flash 开源权重模型",
-      "Unity 推出 Unity Pipeline：打通 CLI 与 AI 资产生成器，让编程 Agent 直接做游戏",
-      "谷歌开源 GNM v4.0 全套 3D 人头参数化模型",
-      "3DSceneBench：评测编程 Agent 能否搭出真正“能用”的 3D 世界",
-      "makermate/own_everything：本地 AI Agent 一条龙完成 CAD 建模与装配指南",
-      "awesome-roblox-skills：面向 Roblox 开发的 AI Agent 技能合集",
-      "腾讯混元发布 Hy Image 3.5：原生支持透明通道 PNG 与系列图生成",
-      "Blender 开发者博客介绍 Story Tools：探索 2D/3D 混合分镜工作流",
-      "Perceptually Uniform Sliders：免训练给文本编辑 3D 资产加上“均匀滑块”",
-      "Arm 与 Anthropic 扩展 MHS 标准，让 AI Agent 统一控制机器人与工业硬件",
-      "Meta 开放 Muse Realtime Voice API：语音对话与 Agent 推理后端分工协作",
-      "NVIDIA 发布 Nemotron 3.5 Decision 微调指南：优化多模型 Agent 协作切换",
-      "Physical Intelligence 发布新一代机器人模型 π1，连续任务时长跃升至近 7 分钟",
-      "AI 硬件公司 Pocket 销量达 60 万台、年化营收 2 亿美元，将推办公自动化 Agent",
-      "Anthropic 推出 Claude Conjectures：公开数百条 AI Agent 生成的生物学假说"
-    ],
     "20261219": [
       "谷歌发布 Gemini Helium：价格不变，智能大幅提升，主打 Agent 并行干活",
       "OpenAI 发布 GPT-Live-1.2：语音模型能边看实时视频边听边说",
@@ -124,6 +107,21 @@
       "Luma Build 再上 Motion Studio：让 Agent 把静态图“动起来”",
       "奥特曼呼吁美国设联邦机构监管最强 AI 模型",
       "Palo Alto Networks 收购 Terra Security，应对 AI 驱动的网络攻击"
+    ],
+    "20261226": [
+      "NVIDIA 开源 nano-code2video：用代码在 Blender 里搭出可编辑的 3D 场景",
+      "卡内基梅隆大学开源 FlashCUA：让开源模型实时操作电脑",
+      "OpenAI 发起「12 Days of Astra」：节日期间用 Astra 做 3D 作品",
+      "afterlight-engineering 发布 open-maker：本地用文字生成可打印的 CAD",
+      "Rare-Works 发布 game-assets：让 Agent 查找并放入免费游戏美术",
+      "nagara214 开源 video-editing-as-coding：把剪视频当成写 3D 场景程序",
+      "From Parts to Sim：从部件出发，生成能直接拿去仿真的 3D 资产",
+      "World2Code：重新讨论视频扩散在「代码世界模型」里该做什么",
+      "WorldGPT：先用 3D 场景程序规定几何和运镜，再生成视频",
+      "Google DeepMind 推出 MultiVerse：顶尖 Agent 做日常任务仍会漏掉近三成",
+      "范式智能开源 Phai-E1：4B 端侧规划模型，官方称无网也能做机器人规划",
+      "腾讯云发布新版 AI 网关：把模型、MCP 和 Agent 三类入口合成一个",
+      "荷兰法院裁定 Meta 立即停止销售 AI 智能眼镜"
     ]
   }
 }
