@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:20:47+08:00",
+  "updated_at": "2026-12-27T12:21:12+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -295,6 +295,11 @@
     "https://github.com/aimrdy/dotta-experiments": "20261226",
     "https://github.com/context-dot-dev/blood-browser": "20261226",
     "https://github.com/future-agi/future-agi": "20261226",
-    "https://github.com/fursonek/smooth": "20261226"
+    "https://github.com/fursonek/smooth": "20261226",
+    "https://github.com/gmidave/ai-motion-studio": "20261227",
+    "https://github.com/thesysdev/openui": "20261227",
+    "https://github.com/LocalMaxxer/LocalMaxxer": "20261227",
+    "https://github.com/kalil0321/reverse-api-engineer": "20261227",
+    "https://github.com/rysana-os/ftlc": "20261227"
   }
 }
