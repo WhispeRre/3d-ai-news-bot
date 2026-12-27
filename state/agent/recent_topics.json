@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-26T08:31:05+08:00",
+  "updated_at": "2026-12-27T08:31:07+08:00",
   "days": {
-    "20261219": [
-      "OpenAI 复盘 ChatGPT Intelligent UI：让模型的回答不再局限于文本",
-      "新研究发现上下文压缩会让编程 Agent 陷入「自致活锁」",
-      "Cambridge 与 Google 在同等算力下比较单 Agent 与多 Agent",
-      "capy 报告：简单堆 Agent 集群反而会拖累强模型",
-      "MCP Python SDK 发布 v2.4.0：内置 OAuth 客户端，Server 可附带发布 Skills",
-      "Microsoft Agent Framework 发布 python-1.29.0：自主循环可设 Token、成本和时间预算",
-      "Mastra 发布 @mastra/core@1.91.0：用无障碍树操作 Linux 桌面",
-      "OpenAI 测量 AI 研究中的人类监督：研究者能否看清 Codex 替他们做的决定",
-      "Scale Labs 发布 PSI Bench：个人助理 Agent 最好成绩也只有约 52%",
-      "Databricks 开源 Unity Ontology：争夺企业 Agent 的「上下文层」"
-    ],
     "20261220": [
       "研究发现多 Agent 系统也会陷入官僚化与从众",
       "Hugging Face 发布 smol-swarm：用开源模型训练和评测多 Agent 集群",
@@ -80,6 +68,14 @@
       "腾讯云把模型、MCP、Agent 三层网关收到同一入口",
       "卡内基梅隆大学开源 FlashCUA，让开源模型实时操作电脑",
       "NVIDIA 开源 nano-code2video，用代码生成可编辑的三维场景"
+    ],
+    "20261227": [
+      "快手复盘电商导购 Agent：用 Harness Loop 持续进化",
+      "Google 用 ADK 和 MCP 搭建数据中心供应链 AI 平台",
+      "编程 Agent 实测：只给 bash 也能改文件",
+      "Goodfire 用激活探针追查模型是否在盘算作弊",
+      "研究者用 ProgramBench Pro 测 Agent 能否独立重做完整应用",
+      "Mistral 更新编程 Agent Vibe 后，同一模型分数明显上升"
     ]
   }
 }

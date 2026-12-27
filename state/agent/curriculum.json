@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:31:05+08:00",
+  "updated_at": "2026-12-27T08:31:07+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -61,6 +61,7 @@
     "20261223": "evals_basics",
     "20261224": "trajectory_eval",
     "20261225": "benchmarks",
-    "20261226": "llm_judge"
+    "20261226": "llm_judge",
+    "20261227": "guardrails_hitl"
   }
 }
