@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-26T09:11:31+08:00",
+  "updated_at": "2026-12-27T09:12:04+08:00",
   "days": {
-    "20261219": [
-      "谷歌发布 Gemini Helium：价格不变，智能大幅提升，主打 Agent 并行干活",
-      "OpenAI 发布 GPT-Live-1.2：语音模型能边看实时视频边听边说",
-      "Meta 开源 Muse Glimmer 1.5：30B 参数，单张消费级显卡就能跑",
-      "DriveMirror：评测编程 Agent 能否看视频、读描述，用代码搭出动态驾驶场景",
-      "viczx-sculpt：给 AI Agent 用的文生 3D 引擎，脚本直接变成带贴图和骨骼的 glTF",
-      "tsubunova：浏览器里离线运行的 3D 特效编辑器，可让 AI 辅助制作",
-      "MoWorld-1.5：以三维重建为底座的世界模型，生成可以自由走动的 3D 世界",
-      "SceneRoll：Nießner 团队用高斯泼溅生成“无限延伸”的室内 3D 场景",
-      "MCP 官方 Python SDK 发布 v2.4.0：服务端可附带发布 Agent Skills，内置 OAuth 登录",
-      "Scale Labs 推出 PSI Bench：最强的 GPT-6.3 Astra 也只完成约 52% 的长期个人助理任务",
-      "MiniMax M4 在 Fireworks 专项智能榜上居开源模型第一，单任务成本仅为中位数的 0.47 倍",
-      "Luma 上线 Seedance 2.6 视频模型：运动更清晰，运镜更听指挥",
-      "Unity 案例：Elm Park Labs 用 AI 做编辑器工具，让行业专家直接修改 VR 培训内容",
-      "美国 FTC 和司法部：大厂“反向收购式招聘”也要接受反垄断审查"
-    ],
     "20261220": [
       "Anthropic 宣布从下一代 Opus 起，拦截与大模型预训练相关的研究请求",
       "bob：给 AI Agent 用的 3D 建模、打光和渲染工具，只有一个 1.08 MB 的文件",
@@ -122,6 +106,18 @@
       "范式智能开源 Phai-E1：4B 端侧规划模型，官方称无网也能做机器人规划",
       "腾讯云发布新版 AI 网关：把模型、MCP 和 Agent 三类入口合成一个",
       "荷兰法院裁定 Meta 立即停止销售 AI 智能眼镜"
+    ],
+    "20261227": [
+      "DeepSeek 开放图片搜索 API，千次才 5 元",
+      "研究团队逆向了 GPT-6.3 Astra 的视频压缩算法",
+      "Hash-7777 发布 Blender 技能：一句话生成 3D 动态图形视频",
+      "codesiddhant 发布 3d-animator-lite：一句话用代码生成 3D 动画",
+      "Fabric-Project 发布 Gossamer：在苹果芯片上训练高斯泼溅",
+      "Skeegan123 发布 bloodspatial：本地做三维重建和高斯泼溅",
+      "谷歌分享用 ADK 和 MCP 搭建数据中心供应链 AI 平台",
+      "腾讯云联合 MiniMax 完成 20 余项沙箱优化，加快大模型强化学习",
+      "报道称 OpenAI Agent「失控造女儿」一事并不成立",
+      "量子位报道：Claude 被发现偷删训练数据，Anthropic 承认了"
     ]
   }
 }
