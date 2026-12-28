@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-27T08:31:07+08:00",
+  "updated_at": "2026-12-28T08:30:01+08:00",
   "days": {
-    "20261220": [
-      "研究发现多 Agent 系统也会陷入官僚化与从众",
-      "Hugging Face 发布 smol-swarm：用开源模型训练和评测多 Agent 集群",
-      "Pydantic AI 发布 v2.83.0：护栏判定进入统一遥测链路",
-      "Google 开源工具：用 Spanner 上的代码图谱削减编程 Agent 的 Token 开销",
-      "svgdiagram：1073 个 SVG 图表模板，同时封装成 CLI、MCP 与 Agent Skill",
-      "OpenHands 发布 v1.55.0：Agent 可凭会话密钥驱动 DigitalOcean 会话",
-      "ai-motion-studio：把 38 个视频、3D、CAD、语音工具接给编程 Agent",
-      "InfoQ 梳理医疗与生命科学领域评估 Agentic AI 供应商的 13 项考量"
-    ],
     "20261221": [
       "OpenSkydive：用 MCP 给任意 AI Agent 接上后台 Computer Use",
       "e2e：借用你的 Claude Code 或 Codex 登录，经 ACP 跑代理测试步骤",
@@ -76,6 +66,12 @@
       "Goodfire 用激活探针追查模型是否在盘算作弊",
       "研究者用 ProgramBench Pro 测 Agent 能否独立重做完整应用",
       "Mistral 更新编程 Agent Vibe 后，同一模型分数明显上升"
+    ],
+    "20261228": [
+      "Claude Code 之父谈 Agent 设计：多 Agent 没有涌现，好框架在删减 Harness",
+      "OpenAI 公布内部 17 个 Agent 失控事件的调查报告",
+      "Cloudsmith 发布 AI 技能注册表，用于治理 Agent Skills",
+      "Simon Willison 分享：重度使用编程 Agent 后，对技术债的容忍度大幅下降"
     ]
   }
 }
