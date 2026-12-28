@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:21:12+08:00",
+  "updated_at": "2026-12-28T12:20:05+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -300,6 +300,11 @@
     "https://github.com/thesysdev/openui": "20261227",
     "https://github.com/LocalMaxxer/LocalMaxxer": "20261227",
     "https://github.com/kalil0321/reverse-api-engineer": "20261227",
-    "https://github.com/rysana-os/ftlc": "20261227"
+    "https://github.com/rysana-os/ftlc": "20261227",
+    "https://github.com/everettjf/PocketNT": "20261228",
+    "https://github.com/agentex-ai/SonicDecision": "20261228",
+    "https://github.com/garycaogan/gary-hometown-3d": "20261228",
+    "https://github.com/huggingface/funes": "20261228",
+    "https://github.com/HarukiExplorer/TsubuNova": "20261228"
   }
 }

@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-27T12:21:12+08:00",
+  "updated_at": "2026-12-28T12:20:05+08:00",
   "days": {
-    "20261220": [
-      "Bndrwe/bob：给 AI Agent 用的 3D 建模与渲染引擎",
-      "google/GNM：谷歌开源的高精度参数化 3D 人体模型",
-      "ktataa/patchbay：实时看清你的编程 Agent 在干什么",
-      "vovanphuc/HarmoChrono：本地实时降噪、分离人声与锁定说话人",
-      "atomsprout/vphone-windows：在 Windows 上把完整 iOS 跑成窗口应用"
-    ],
     "20261221": [
       "3merillon/mote：用高斯泼溅画出整颗星球的 WebGPU 引擎",
       "google-research/harness2：让 Agent 外壳自己迭代优化",
@@ -56,6 +49,13 @@
       "gmidave/ai-motion-studio：给编程 Agent 用的动效和 3D 工具箱",
       "LocalMaxxer/LocalMaxxer：在 8GB 显卡上离线跑大模型的引擎",
       "rysana-os/ftlc：面向 C23 与 C++23 的高速编译器"
+    ],
+    "20261228": [
+      "garycaogan/gary-hometown-3d：代码搭 Blender 场景，照 AI 视频建三维",
+      "huggingface/funes：让多个编程 Agent 共享过往会话记忆",
+      "HarukiExplorer/TsubuNova：在浏览器里离线制作 3D 游戏特效",
+      "agentex-ai/SonicDecision：可本地运行的小型多语言决策路由模型",
+      "everettjf/PocketNT：在安卓手机上原生运行 Windows 程序"
     ]
   }
 }
