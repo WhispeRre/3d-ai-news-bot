@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-28T12:20:05+08:00",
+  "updated_at": "2026-12-29T00:39:59+08:00",
   "days": {
-    "20261221": [
-      "3merillon/mote：用高斯泼溅画出整颗星球的 WebGPU 引擎",
-      "google-research/harness2：让 Agent 外壳自己迭代优化",
-      "zhu-j-faceonlive/Chotu-TTS：只有 1MB 的离线流式语音合成",
-      "stencil-hq/tern：会话不丢、手机也能接管的 Rust 终端",
-      "jordanful/supergif：比 gifski 小三成的 GIF 编码器"
-    ],
     "20261222": [
       "voyager-so/physika：给 AI Agent 用的 Blender 物理引擎",
       "CharlieDreemur/Anyone3D：一张肖像变成可编辑的 Blender 3D 头",
@@ -56,6 +49,13 @@
       "HarukiExplorer/TsubuNova：在浏览器里离线制作 3D 游戏特效",
       "agentex-ai/SonicDecision：可本地运行的小型多语言决策路由模型",
       "everettjf/PocketNT：在安卓手机上原生运行 Windows 程序"
+    ],
+    "20261229": [
+      "EddizEge/nobody：浏览器里实时画出可交互的数字人",
+      "AgentlyLabs/OpenFactory：把已付费编程助手编成软件工厂",
+      "zhinea/tinydroid：用兼容层直接运行安卓应用程序",
+      "devzeroo/PacketTriage：打开抓包文件就用白话指出故障",
+      "Companion-Inc/feynman：开源的文献调研与论文复现助手"
     ]
   }
 }

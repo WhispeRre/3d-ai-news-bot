@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:20:05+08:00",
+  "updated_at": "2026-12-29T00:39:59+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -305,6 +305,11 @@
     "https://github.com/agentex-ai/SonicDecision": "20261228",
     "https://github.com/garycaogan/gary-hometown-3d": "20261228",
     "https://github.com/huggingface/funes": "20261228",
-    "https://github.com/HarukiExplorer/TsubuNova": "20261228"
+    "https://github.com/HarukiExplorer/TsubuNova": "20261228",
+    "https://github.com/AgentlyLabs/OpenFactory": "20261229",
+    "https://github.com/devzeroo/PacketTriage": "20261229",
+    "https://github.com/EddizEge/nobody": "20261229",
+    "https://github.com/Companion-Inc/feynman": "20261229",
+    "https://github.com/zhinea/tinydroid": "20261229"
   }
 }
