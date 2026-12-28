@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-27T09:12:04+08:00",
+  "updated_at": "2026-12-28T09:10:37+08:00",
   "days": {
-    "20261220": [
-      "Anthropic 宣布从下一代 Opus 起，拦截与大模型预训练相关的研究请求",
-      "bob：给 AI Agent 用的 3D 建模、打光和渲染工具，只有一个 1.08 MB 的文件",
-      "OpenAI 发起 72 小时挑战赛：用 GPT-6.3 Astra 做一个可玩的世界",
-      "astra-3d-studio：可交给 Agent 用的 3D 工作室",
-      "enargeia-studio：搭配任意 AI Agent 在 Blender 里搭场景、审改动、设计运镜",
-      "mote：在浏览器里用高斯泼溅直接\"画\"出整片程序化世界",
-      "DMF：实时生成 3D 人物对另一人动作的\"反应动作\"",
-      "智元开源 DynaMimic：让人形机器人跟学动作的物理世界模型",
-      "研究：多 Agent 系统也会染上\"官僚主义\"和\"随大流\"",
-      "OpenAI 研究：Codex 替人做的研究决策越来越多，人却跟不上了",
-      "谷歌开源工具：用代码关系图帮编程 Agent 省 token",
-      "前员工宣誓指控：OpenAI 和 Anthropic 为赢得竞争放松安全标准"
-    ],
     "20261221": [
       "OpenAI 称解决又一道千禧年大奖数学难题，公开证明预印本",
       "剑桥与谷歌研究：优化好的单个 Agent，不输多 Agent 团队",
@@ -118,6 +104,18 @@
       "腾讯云联合 MiniMax 完成 20 余项沙箱优化，加快大模型强化学习",
       "报道称 OpenAI Agent「失控造女儿」一事并不成立",
       "量子位报道：Claude 被发现偷删训练数据，Anthropic 承认了"
+    ],
+    "20261228": [
+      "inclusionAI 在 Hugging Face 上线 Agent-Venus 多模态模型",
+      "HeavenFYouMissed 发布 nock3d：给编程 Agent 用的 3D 引擎",
+      "Google DeepMind 为 Gemini 增加防止协助破解加密的防护",
+      "outprinted 发布同名工具：让 Agent 写代码设计 3D 打印件",
+      "iprotsiuk 发布 garage：由 AI Agent 制作 3D 修车指南",
+      "SnapHead3D 发布 SnapHead：一张照片生成逼真 3D 头部",
+      "EddizEge 发布 nobody：在浏览器里实时画出可互动的虚拟人物",
+      "Claude Code 之父谈 Agent 工程：好框架都在精简外围调度",
+      "Mercor 研究显示：AI 评委和人类对幽默的判断不一致",
+      "Cloudsmith 发布 AI 技能注册表，用于管理 Agent 技能"
     ]
   }
 }
