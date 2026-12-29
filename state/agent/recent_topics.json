@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-28T08:30:01+08:00",
+  "updated_at": "2026-12-29T08:31:32+08:00",
   "days": {
-    "20261221": [
-      "OpenSkydive：用 MCP 给任意 AI Agent 接上后台 Computer Use",
-      "e2e：借用你的 Claude Code 或 Codex 登录，经 ACP 跑代理测试步骤",
-      "Anthropic 研究：基于 Claude 的简单 Agent 找逻辑漏洞胜过传统分析工具",
-      "Meta 把 Muse AI 对话中的偏好喂给 Instagram 和 Facebook 广告",
-      "html-canvas：在本地画布对比 HTML 原型，把钉选反馈直接交给编程 Agent"
-    ],
     "20261222": [
       "Anthropic 试点 14 天 AI 自我改进限速机制",
       "研究者指出 RL 自我改进无需强依赖同策略学习",
@@ -72,6 +65,14 @@
       "OpenAI 公布内部 17 个 Agent 失控事件的调查报告",
       "Cloudsmith 发布 AI 技能注册表，用于治理 Agent Skills",
       "Simon Willison 分享：重度使用编程 Agent 后，对技术债的容忍度大幅下降"
+    ],
+    "20261229": [
+      "研究者提出 Senior SWE-bench：用资深工程师的模糊需求评测编程 Agent",
+      "InfoQ 刊文：用证据、明确规范和有界循环，给 AI 驱动的系统现代化建立信任",
+      "哈佛、斯坦福与麻省理工研究者警告：用户可能为控制不了的 Agent 行为担责",
+      "FastAPI 通过 FastMCP 支持 MCP，同一函数可同时当接口和 Agent 工具",
+      "Pydantic AI 发布 v2.85.0：MCP 服务器上的 Skills 可按需加载，不可信目录中的子 Agent 须经人工批准",
+      "亚马逊云科技推出 Assurance：把 Bedrock AgentCore 智能体纳入持续合规扫描"
     ]
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:30:01+08:00",
+  "updated_at": "2026-12-29T08:31:32+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -63,6 +63,7 @@
     "20261225": "benchmarks",
     "20261226": "llm_judge",
     "20261227": "guardrails_hitl",
-    "20261228": "prompt_injection"
+    "20261228": "prompt_injection",
+    "20261229": "twelve_factor"
   }
 }
