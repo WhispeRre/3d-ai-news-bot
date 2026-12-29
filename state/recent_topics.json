@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:10:37+08:00",
+  "updated_at": "2026-12-29T09:12:18+08:00",
   "days": {
-    "20261221": [
-      "OpenAI 称解决又一道千禧年大奖数学难题，公开证明预印本",
-      "剑桥与谷歌研究：优化好的单个 Agent，不输多 Agent 团队",
-      "报道称贷款方收紧 OpenAI 融资：五年期贷款不好借了",
-      "cgPilot：给 Codex 和 Claude Code 用的 Blender 技能，美术自己导戏",
-      "qm-video-baimo：本地生成白模雕塑风人物视频的流水线，也能当 Agent 技能用",
-      "社区为 MiniMax H3 视频模型推出 4 倍时间超分插件，修复快速动作拖影",
-      "OpenAI 模型 28 小时为陌生芯片写出推理代码，接近性能上限",
-      "斯坦福研究：科技公司越来越多用服务条款限制第三方评测 AI",
-      "Meta 把 Muse AI 聊天内容用于 Instagram 和 Facebook 个性化广告"
-    ],
     "20261222": [
       "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：电脑操作和空间推理更强，价格不变",
       "OpenAI 推出 Voyager 计划：未公开模型 GPT-Ada 两周做出两款游戏",
@@ -116,6 +105,20 @@
       "Claude Code 之父谈 Agent 工程：好框架都在精简外围调度",
       "Mercor 研究显示：AI 评委和人类对幽默的判断不一致",
       "Cloudsmith 发布 AI 技能注册表，用于管理 Agent 技能"
+    ],
+    "20261229": [
+      "Sand AI 放出 MAGI-2：一次生成带声音的视频",
+      "eedali 发布 Rust3D：三维工作室的每一步都能交给 Agent",
+      "Anthropic 关闭 Claude 桌面端的隐藏设备核验",
+      "fournarin 发布 claymation：让编程 Agent 用代码做黏土风短片",
+      "Haoming9527 发布 Realistic：让 Agent 看渲染图打磨写实 3D 场景",
+      "OpenGame 放出角色库：2375 个绑好骨骼的 3D 角色可供 Agent 调用",
+      "GameAsset.dev 开源 GameAsset-Tex-4B：本地给三维网格贴 2K 纹理",
+      "Blender 官方发布 2026 年度回顾",
+      "Latent Space 回顾 2026：视频模型已能生成可走进去逛的世界",
+      "MiniMax 公开 AI 管家 Bunny 的底层架构",
+      "阶跃星辰发布 Step Code Desktop：面向要跑数小时的编程任务",
+      "FastAPI 开始支持 MCP，接口函数也能给 Agent 当工具"
     ]
   }
 }
