@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-29T00:39:59+08:00",
+  "updated_at": "2026-12-30T12:21:25+08:00",
   "days": {
-    "20261222": [
-      "voyager-so/physika：给 AI Agent 用的 Blender 物理引擎",
-      "CharlieDreemur/Anyone3D：一张肖像变成可编辑的 Blender 3D 头",
-      "NVIDIA/NOCA：NVIDIA 开源的电脑操作 Agent 与 CLI",
-      "felixpy/tailfin：浏览器里跑的 WebGPU 飞行模拟器",
-      "Hajimi0721owo/HachiMic：给 Agent 配上本地声音的语音工作室"
-    ],
     "20261223": [
       "directed-games/charbaby：本地把参考照片变成绑骨写实 3D 角色",
       "brijr/gui：用你自己的编程 Agent 点选改界面",
@@ -56,6 +49,13 @@
       "zhinea/tinydroid：用兼容层直接运行安卓应用程序",
       "devzeroo/PacketTriage：打开抓包文件就用白话指出故障",
       "Companion-Inc/feynman：开源的文献调研与论文复现助手"
+    ],
+    "20261230": [
+      "speridlabs/mundus-dev：文字或照片生成可走进去的三维场景",
+      "Keven-Crick/hardwire：让 Agent 画三维接线并烧进开发板",
+      "pbakaus/impeccable：给编程助手一套能落地的设计用语",
+      "kklemon/gpucc：预处理到出目标文件全程在 GPU 上",
+      "facebookresearch/stem-fission：本地把歌曲拆成人声鼓贝斯和其他"
     ]
   }
 }
