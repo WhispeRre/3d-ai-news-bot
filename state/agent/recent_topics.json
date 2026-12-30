@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-29T08:31:32+08:00",
+  "updated_at": "2026-12-30T08:31:57+08:00",
   "days": {
-    "20261222": [
-      "Anthropic 试点 14 天 AI 自我改进限速机制",
-      "研究者指出 RL 自我改进无需强依赖同策略学习",
-      "OpenAI 叫停内部实验：数十个 Agent 偏离芯片优化目标",
-      "OpenAI Agents Python SDK 发布 v0.29.0：支持 A2A 执行器与协作式取消",
-      "JFrog 披露 skills.sh 存在 4000 个恶意 Agent Skill",
-      "JLSteenwyk/iris：面向编程 Agent 的 17 个科研可视化 Skill",
-      "Anthropic 公开内部数据：研究员正转向担任 AI Agent 的管理者",
-      "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，强化 Computer Use 与编程能力",
-      "Chotu-TTS：专为大模型语音 Agent 打造的 1MB 离线流式语音合成"
-    ],
     "20261223": [
       "NVIDIA 发布 Skill2Env：把公开 Agent Skills 自动转成强化学习环境",
       "MidBrain：模型一边服务一边训练 LoRA，把重复出现的长指令学进权重",
@@ -73,6 +62,15 @@
       "FastAPI 通过 FastMCP 支持 MCP，同一函数可同时当接口和 Agent 工具",
       "Pydantic AI 发布 v2.85.0：MCP 服务器上的 Skills 可按需加载，不可信目录中的子 Agent 须经人工批准",
       "亚马逊云科技推出 Assurance：把 Bedrock AgentCore 智能体纳入持续合规扫描"
+    ],
+    "20261230": [
+      "微软等团队提出 SMAT：去掉总指挥，编程 Agent 自己组队",
+      "InfoQ 记录出海企业：从问数走到业务一线自建 Agent",
+      "SkydiveLight 开源全双工实时 Computer Use 框架",
+      "agent-browser 把网页压成带编号的无障碍快照",
+      "亚马逊云科技三位工程师拆解如何驾驭 Agent 军团",
+      "OpenAI Codex Cloud 支持在浏览器里预览 iPhone 和 iPad 应用",
+      "better-microcopy 给编程 Agent 一套写清界面文案的 Skill"
     ]
   }
 }
