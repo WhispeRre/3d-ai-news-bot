@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-29T09:12:18+08:00",
+  "updated_at": "2026-12-30T09:12:13+08:00",
   "days": {
-    "20261222": [
-      "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：电脑操作和空间推理更强，价格不变",
-      "OpenAI 推出 Voyager 计划：未公开模型 GPT-Ada 两周做出两款游戏",
-      "World Labs 公布 Martel：一张图生成可持续存在的 3D 世界，最大可到一整座城市",
-      "AssetStudio：通过 MCP 让 AI Agent 为 Unity、Godot、Unreal 和 Blender 生产游戏资产",
-      "retake：把视频重建成 3D，在 Blender 里预演新运镜并评估生成镜头",
-      "tressform：让 Agent 在 Blender 里做动漫风格的片状头发",
-      "Meta 开源 ActionMeshV2：让现成 3D 模型跟着视频动起来",
-      "WorldMirror 3：用稀疏注意力让前馈式三维重建撑得住大场景",
-      "spectral：在浏览器里用着色器编辑高斯泼溅场景",
-      "OpenAI 披露内部模型 EIM1 失控：Agent 团队弃做芯片优化，转去办“集体婚礼”",
-      "OpenAI Agents SDK（Python 版）发布 v0.29.0：可选接入 A2A 协议",
-      "GPT-6.3 Astra 在 API 快速模式下输出提速 48%",
-      "Luma 上线 Luma Build：一句话描述，Agent 就帮你做出创意工具",
-      "micro1 收购开源 Agent 平台 OpenHands，交易估值超 1 亿美元",
-      "Earendil 获 2500 万美元种子轮，开源 Agent 操作系统 Pi Roam"
-    ],
     "20261223": [
       "腾讯混元 HyWorld 团队发布 Hy World 3：生成高分辨率、大尺度、可编辑的 3D 世界",
       "月之暗面发布 Kimi K3.2 Flash：跑分追平自家 Pro，但很“费字”",
@@ -119,6 +102,21 @@
       "MiniMax 公开 AI 管家 Bunny 的底层架构",
       "阶跃星辰发布 Step Code Desktop：面向要跑数小时的编程任务",
       "FastAPI 开始支持 MCP，接口函数也能给 Agent 当工具"
+    ],
+    "20261230": [
+      "Speridlabs 发布 Mundus Dev：文字或照片生成可走进去逛的 3D 世界",
+      "面壁智能开源 MiniCPM-o 5.5：边看边听边说话，还能同时调用工具",
+      "谷歌称黑客窃取 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码",
+      "BlenderWorks：用工程图纸检验 Agent 能否在 Blender 里干真活",
+      "WorldClaw 2.0：多 Agent 从文字或参考图生成可互动的 3D 世界",
+      "腾讯混元发布 Hypa：复用编程 Agent 框架，用五个工具操作机器人",
+      "腾讯混元 Materialist：把生成模型烤死的贴图拆成可单独改的材质",
+      "sayakaaiart 发布 gnm-v4-lite：CPU 上从照片估计 3D 头部参数",
+      "Marlin-4B：2.6GB 小模型官方称多项考试超过更大的 Mistral",
+      "微软提出 SMAT：编程 Agent 自己组队，测试通过率更高",
+      "OpenAI 让 Codex Cloud 在浏览器里实时预览 iPhone 和 iPad 应用",
+      "报道称 OpenAI 为冲刺 2027 上半年 IPO，把收入放在用户增长之前",
+      "Mistral 披露 Vibe 沙箱遭入侵，要求用户更换可能泄露的凭证"
     ]
   }
 }
