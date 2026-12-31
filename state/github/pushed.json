@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:21:25+08:00",
+  "updated_at": "2026-12-31T12:21:28+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -315,6 +315,11 @@
     "https://github.com/pbakaus/impeccable": "20261230",
     "https://github.com/speridlabs/mundus-dev": "20261230",
     "https://github.com/kklemon/gpucc": "20261230",
-    "https://github.com/Keven-Crick/hardwire": "20261230"
+    "https://github.com/Keven-Crick/hardwire": "20261230",
+    "https://github.com/AmaLS367/AmaFloat": "20261231",
+    "https://github.com/anomalyco/bleed": "20261231",
+    "https://github.com/Fabric-Project/Gossamer": "20261231",
+    "https://github.com/Meenic/firing-order": "20261231",
+    "https://github.com/gokayfem/conceptual-smooth-rigging": "20261231"
   }
 }
