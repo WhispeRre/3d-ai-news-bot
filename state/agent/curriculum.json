@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:31:57+08:00",
+  "updated_at": "2026-12-31T08:32:47+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -65,6 +65,7 @@
     "20261227": "guardrails_hitl",
     "20261228": "prompt_injection",
     "20261229": "twelve_factor",
-    "20261230": "long_running"
+    "20261230": "long_running",
+    "20261231": "observability"
   }
 }
