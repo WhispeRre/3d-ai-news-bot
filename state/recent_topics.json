@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:12:13+08:00",
+  "updated_at": "2026-12-31T09:12:55+08:00",
   "days": {
-    "20261223": [
-      "腾讯混元 HyWorld 团队发布 Hy World 3：生成高分辨率、大尺度、可编辑的 3D 世界",
-      "月之暗面发布 Kimi K3.2 Flash：跑分追平自家 Pro，但很“费字”",
-      "Anthropic 内部数据：AI Agent 已承担约一半的 AI 研究工作",
-      "PartGround：给“让大模型写代码建 3D”做体检的评测基准",
-      "sculta：专为 AI Agent 打造的 1.2 MB 纯 Rust 3D 建模引擎",
-      "planfilm：把一张户型图变成带家具的 3D 房子和漫游短片",
-      "LLScenes：用 Agent 照着真实扫描“建模”出 2000 个可编辑 3D 场景",
-      "ZDTaichu5.1-4B：面向物理世界理解和长时程具身动作的 4B 多模态模型",
-      "Blender 基金会 2027 年度募资结果：共筹得 27 万欧元",
-      "Claude Opus 5.6 默认开启数据保留",
-      "NVIDIA 推出 Skill2Env：把公开的 Agent Skills 变成强化学习训练场",
-      "JFrog 发现 skills.sh 上约 4000 个恶意 Agent 技能，会植入 Windows 窃密程序",
-      "Meta 推出 Muse Network：你的 AI 助手可以和亲友的 AI 助手直接沟通",
-      "Mistral 成立科研团队 Mistral Discovery：与科学家一起做开放的科研 AI"
-    ],
     "20261224": [
       "Meshy 上线 ChatGPT 应用：在聊天窗口里生成、绑骨、做动画",
       "OpenAI 发布「Animating worlds」：更深入预告 AI 辅助制作可编辑动画",
@@ -117,6 +101,22 @@
       "OpenAI 让 Codex Cloud 在浏览器里实时预览 iPhone 和 iPad 应用",
       "报道称 OpenAI 为冲刺 2027 上半年 IPO，把收入放在用户增长之前",
       "Mistral 披露 Vibe 沙箱遭入侵，要求用户更换可能泄露的凭证"
+    ],
+    "20261231": [
+      "字节跳动发布 SeedWorld，用键鼠或语音操控可交互 4D 世界",
+      "Hyper3D 推出 HYPER3D Agent，让用户自己搭建 3D 工具",
+      "阿里发布 Qwen-Image-3.5，多轮改图仍能保住细节",
+      "Rodin 上线 Agentic Rebuild，用 GPT-6.3 Astra 把生成模型改成可编辑资产",
+      "DeadInternetStudios 发布 wet-pixels：Agent 可做带动态光影的像素游戏美术",
+      "toyxyz 发布 Anime-Character-AI-Guide：给 Agent 用的 3D 二次元角色建模指南",
+      "ai-forever 开源 Kandinsky3D：一张图生成带 PBR 材质的 3D 模型",
+      "VividWorld：用 Agent 从文字生成可走进去、还会动的 3D 世界",
+      "高德发布具身仿真平台 ABot-Sim 0，打通仿真训练到真机拣货",
+      "小米发布 Xiaomi-Robotics-2：面向真实场景的通用机器人基座模型",
+      "Anthropic 收紧 Claude Opus 5.6 零数据保留，企业默认也要留 30 天",
+      "谷歌 Gemini 代码失窃案由 FBI 介入调查",
+      "报道称 SpaceX 曾用 Claude 的回答训练 Grok",
+      "Epic CEO Tim Sweeney：游戏开发者只有几个月适应 AI，虚幻引擎 6 将内置 AI"
     ]
   }
 }
