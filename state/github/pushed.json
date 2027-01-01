@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:21:28+08:00",
+  "updated_at": "2027-01-01T12:20:56+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -320,6 +320,11 @@
     "https://github.com/anomalyco/bleed": "20261231",
     "https://github.com/Fabric-Project/Gossamer": "20261231",
     "https://github.com/Meenic/firing-order": "20261231",
-    "https://github.com/gokayfem/conceptual-smooth-rigging": "20261231"
+    "https://github.com/gokayfem/conceptual-smooth-rigging": "20261231",
+    "https://github.com/ZDisket/Tambora": "20270101",
+    "https://github.com/pingdotgg/t3os": "20270101",
+    "https://github.com/sunmodza/picgrep": "20270101",
+    "https://github.com/rgrluo/anytts-zh": "20270101",
+    "https://github.com/f/face-3d-skill": "20270101"
   }
 }
