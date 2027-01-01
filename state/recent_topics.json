@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-31T09:12:55+08:00",
+  "updated_at": "2027-01-01T09:12:08+08:00",
   "days": {
-    "20261224": [
-      "Meshy 上线 ChatGPT 应用：在聊天窗口里生成、绑骨、做动画",
-      "OpenAI 发布「Animating worlds」：更深入预告 AI 辅助制作可编辑动画",
-      "报道称 Claude 5.6 不再保证 JSON 格式输出，输出出错也照样收费",
-      "用户用 Opus 5.6 搭配 Meshy MCP，2 小时只靠一张参考图做出日式场景动画",
-      "taper：专为 AI Agent 设计的参数化实体建模工具",
-      "Simulate, Critique, Refine：让视觉语言模型反复模拟和点评，给 3D 资产估算物理属性",
-      "Taming TRELLIS.2：在线后训练改善开源 3D 生成模型的网格拓扑",
-      "北大 BvhMesh：按包围盒层级、先生成面片的网格生成方法（ICLR 2027）",
-      "iris-360：开源 9B 模型，用文字或照片生成 360° 全景图",
-      "智谱开源 GLM-5.4 权重",
-      "Prime Intellect 实验：同一个模型只换 Agent 框架，得分更高、成本只要三分之一",
-      "OpenAI Agents API 测试版新增三个现成 Agent：CI 排错、代码审查、安全审查",
-      "OpenAI 升级 ChatGPT 和 Codex 的声音生成，可为游戏、视频和 3D 世界配音效",
-      "上海给小微企业发 AI token 补贴：每月最高 5000 元，自动发放"
-    ],
     "20261225": [
       "Luma 在 Luma Build 上线 Blockout Buddy：对话式的 3D Agent 工作区",
       "ImagineArt 推出 Blender 插件：在 Blender 里生成图片、材质、3D 模型，并开放 MCP 给任意 AI 调用",
@@ -117,6 +101,22 @@
       "谷歌 Gemini 代码失窃案由 FBI 介入调查",
       "报道称 SpaceX 曾用 Claude 的回答训练 Grok",
       "Epic CEO Tim Sweeney：游戏开发者只有几个月适应 AI，虚幻引擎 6 将内置 AI"
+    ],
+    "20270101": [
+      "SpaceX 开放 Grok 5 测试，演示从视频重建可互动 3D 场景",
+      "微软提出 Trellis.3：同一个 3D 模型让 Agent 生成、检查并局部修改",
+      "ChatGPT 桌面端在关闭训练和统计后仍上传本地代码改动",
+      "Sstobo 发布 Bloodlathe：一张图做出带骨骼、会走路的 3D 角色",
+      "RSI-3D 上线评测：让 Agent 改进高斯泼溅算法",
+      "davisoare55 发布 MOV.3D：一段视频还原可编辑 3D 场景",
+      "Meshy 等提出 Horizon4D：按文字让静态网格做出更长、更复杂的动作",
+      "研究团队用《我的世界》训练视觉模型的空间推理",
+      "字节跳动放出 DreamLite2：手机上就能按文字出图、改图",
+      "River 开源 River-1-Base：2.66 万亿参数，一次能读约 100 万 token",
+      "月之暗面发布 Kimi K3.2 Flash：能看图看视频，价格贴近 DeepSeek 轻量款",
+      "晰见科技推出 XeeAGI-Vision：少看没变化的画面，降低持续看屏幕的成本",
+      "Manifold AI 流形空间完成超 3 亿元 A1 轮融资，要做国产「具身 Astra」",
+      "自变量机器人与云深处合作：具身大模型 WALL-B 走进电力现场作业"
     ]
   }
 }
