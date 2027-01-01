@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-31T08:32:47+08:00",
+  "updated_at": "2027-01-01T08:31:28+08:00",
   "days": {
-    "20261224": [
-      "Microsoft 研究者推出 Boxbox：编程 Agent 可暂停任务、改写运行自己的 Harness",
-      "MemKernel：用 128 KB 定长记忆替代长上下文，DeepSeek 输入 Token 降 98.6%",
-      "METR 发布对 Anthropic Agent 控制与监控系统的独立评估",
-      "LangChain 推出 LangSmith Managed Agents：一键部署接入 Slack 的 AI 队友",
-      "E2B 对比 Firecracker 与 gVisor：AI Agent 沙箱该选哪种隔离",
-      "spark-ace-harness：为 1.7B 端侧小模型定制的 Agent Harness",
-      "Latent Space 对话 OpenAI：Persistent Mode、Skydive 与 Dots 的最佳实践",
-      "（跟进）Anthropic 的 Agent「影子公司」：员工数月未亲手写代码",
-      "InfoQ 探讨 Agent 落地：跑通第 1 次只要 40 分钟，跑对第 100 次靠什么"
-    ],
     "20261225": [
       "Claude Code 作者 Boris Cherny 复盘：他怎样改变了使用自家工具的方式",
       "Harrison Chase 推荐长文：持久化 Agent 的完整架构",
@@ -70,6 +59,12 @@
       "GitHub 的 Copilot Fusion 按每一轮任务编排模型和推理强度",
       "韩国发布应急指引，公务人员可以挂断 AI Agent 来电",
       "Claude Live Status 给 Claude Code 一块实时进度侧栏"
+    ],
+    "20270101": [
+      "JP Caparas 复测：让编程 Agent 按历史 Bug 补检查，自评分数对不上验收",
+      "翁家翌让编程 Agent 在仿真里试错，写出可脱离模型运行的转笔程序",
+      "NHTanvir 整理托管远程 MCP 服务器清单",
+      "InfoQ 跟进拆解：Anthropic 把大量代码交给智能体，离自己改出下一代模型仍隔着验证关"
     ]
   }
 }

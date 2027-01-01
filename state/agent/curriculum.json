@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:32:47+08:00",
+  "updated_at": "2027-01-01T08:31:28+08:00",
   "history": {
     "20261027": "agent_vs_workflow",
     "20261028": "react",
@@ -66,6 +66,7 @@
     "20261228": "prompt_injection",
     "20261229": "twelve_factor",
     "20261230": "long_running",
-    "20261231": "observability"
+    "20261231": "observability",
+    "20270101": "cost_latency"
   }
 }
