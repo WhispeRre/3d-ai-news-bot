@@ -1,23 +1,6 @@
 {
-  "updated_at": "2027-01-01T09:12:08+08:00",
+  "updated_at": "2027-01-02T09:12:12+08:00",
   "days": {
-    "20261225": [
-      "Luma 在 Luma Build 上线 Blockout Buddy：对话式的 3D Agent 工作区",
-      "ImagineArt 推出 Blender 插件：在 Blender 里生成图片、材质、3D 模型，并开放 MCP 给任意 AI 调用",
-      "用户反馈：OpenAI Codex 开始拒绝用 MIDI、乐谱或代码创作原创音乐",
-      "precise-3d：让 Agent 按尺寸图纸建角色，并把动作片段无缝拼接",
-      "ComAgent3D：用 Agent 的方式补全残缺的真实扫描点云",
-      "bang-animation-roblox：Agent 一条龙做积木风 3D 儿童短视频",
-      "RISE：一张图重建出“能动手交互”的 3D 场景",
-      "StreamRender-H3：用代码管世界规则，用扩散模型实时渲染画面",
-      "OpenPersonGS：一张照片生成高斯泼溅 3D 数字人，单卡可跑",
-      "腾讯混元开源 Hy4.1-flash 多模态模型",
-      "Mistral 给编程 Agent Vibe 换上新框架，同样模型跑分明显上涨",
-      "NVIDIA 开源 Nemotron Dory2.0 4B：小模型叫板大几倍的对手",
-      "Luma Build 再上 Motion Studio：让 Agent 把静态图“动起来”",
-      "奥特曼呼吁美国设联邦机构监管最强 AI 模型",
-      "Palo Alto Networks 收购 Terra Security，应对 AI 驱动的网络攻击"
-    ],
     "20261226": [
       "NVIDIA 开源 nano-code2video：用代码在 Blender 里搭出可编辑的 3D 场景",
       "卡内基梅隆大学开源 FlashCUA：让开源模型实时操作电脑",
@@ -117,6 +100,18 @@
       "晰见科技推出 XeeAGI-Vision：少看没变化的画面，降低持续看屏幕的成本",
       "Manifold AI 流形空间完成超 3 亿元 A1 轮融资，要做国产「具身 Astra」",
       "自变量机器人与云深处合作：具身大模型 WALL-B 走进电力现场作业"
+    ],
+    "20270102": [
+      "hyp3rclaw 发布 crayon-humans：浏览器里做 3D 角色，并交给 Agent 调用",
+      "研究团队提出 WorldRW：用在线 3D 高斯场景记住生成中的世界",
+      "Anthropic 承认误将 Claude 对话标题和位置数据发给 Sift",
+      "研究团队提出 MatDuet：让 Agent 写出可编辑的 Blender 材质程序",
+      "izlabs 发布 tvckit：用照片在 Blender 里做 3D 产品广告",
+      "qbaolai 发布 Argoptes：让 Agent 看图估尺寸并对比 CAD 改版",
+      "研究团队讨论 3D 生成后训练：同时覆盖文生 3D 和图生 3D",
+      "腾讯 ARC 放出 WorldBind：公开持久世界生成的官方代码",
+      "OpenAI 关闭桌面端误传本地代码改动的功能",
+      "River 披露 River-1 训练成本：四人小组、硬件花费低于 800 万美元"
     ]
   }
 }
