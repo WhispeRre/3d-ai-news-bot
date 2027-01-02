@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:20:56+08:00",
+  "updated_at": "2027-01-02T12:20:47+08:00",
   "items": {
     "https://github.com/nightly-labs/openbot": "20261029",
     "https://github.com/JetBrains/thinkrail": "20261029",
@@ -325,6 +325,11 @@
     "https://github.com/pingdotgg/t3os": "20270101",
     "https://github.com/sunmodza/picgrep": "20270101",
     "https://github.com/rgrluo/anytts-zh": "20270101",
-    "https://github.com/f/face-3d-skill": "20270101"
+    "https://github.com/f/face-3d-skill": "20270101",
+    "https://github.com/Accio-org/SkyCUA": "20270102",
+    "https://github.com/thumanggors/cancut": "20270102",
+    "https://github.com/lusor-ai/phone-cli": "20270102",
+    "https://github.com/Zefan-Cai/LastKV": "20270102",
+    "https://github.com/OpenBMB/MiniCPM-o": "20270102"
   }
 }

@@ -1,13 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:20:56+08:00",
+  "updated_at": "2027-01-02T12:20:47+08:00",
   "days": {
-    "20261225": [
-      "yetone/alma：在桌面和手机上统一管理多个编程 Agent",
-      "anomalyco/rune：Agent 能无头自查的原生 Rust UI 框架",
-      "Cosmo/pectin：在树莓派 5 上直接跑 macOS",
-      "taehnkim/webxtract：99KB 的模型从网页抽正文和元数据",
-      "anomalyco/blood：编译检查极快、方便测试的新系统语言"
-    ],
     "20261226": [
       "aimrdy/dotta-experiments：用 Agent 把真三维物体画成清晰像素画",
       "anomalyco/bloodshot：用代码完成建模渲染到剪辑混音的电影",
@@ -56,6 +49,13 @@
       "f/face-3d-skill：用手机视频重建会动的写实三维头",
       "pingdotgg/t3os：专给 Agent 刷到闲置电脑上的无头系统",
       "rgrluo/anytts-zh：三百多 KB 就能跑的中文语音合成"
+    ],
+    "20270102": [
+      "Accio-org/SkyCUA：实时操作电脑、网页和手机的 Agent",
+      "Zefan-Cai/LastKV：把三维新视角的多层缓存压成一层",
+      "OpenBMB/MiniCPM-o：边看边听边说还能调用工具的模型",
+      "lusor-ai/phone-cli：让编程助手用命令行操控真实手机",
+      "thumanggors/cancut：带本地剪辑助手的开源视频编辑器"
     ]
   }
 }
