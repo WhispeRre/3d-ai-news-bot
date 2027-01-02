@@ -1,17 +1,6 @@
 {
-  "updated_at": "2027-01-01T08:31:28+08:00",
+  "updated_at": "2027-01-02T08:32:07+08:00",
   "days": {
-    "20261225": [
-      "Claude Code 作者 Boris Cherny 复盘：他怎样改变了使用自家工具的方式",
-      "Harrison Chase 推荐长文：持久化 Agent 的完整架构",
-      "Latent Space 梳理 OpenAI（EIM-1）、Anthropic、Thinking Machines 怎样监督 Agent",
-      "OpenAI Agents Python SDK 发布 v0.30.0：初始护栏可配置输入格式",
-      "亚马逊云科技给 AI 智能体设硬预算：不再等账单告警",
-      "agentaudit：打开仓库前先扫一遍 Agent 相关风险",
-      "yetone/alma：herdr 的 Agent Harness 与全平台 GUI 客户端",
-      "OpenAI Codex 被曝拒绝通过 MIDI、乐谱和代码创作原创音乐",
-      "北大系团队推出科研 Personal Agent Fili，从追踪论文一路做到实验台"
-    ],
     "20261226": [
       "阿里等团队用 Omni-CoWork 测出：Agent 看完会，几乎改不对文件",
       "一线团队复盘工业地产销冠 Agent：先问销冠，再把判断写成规则",
@@ -65,6 +54,14 @@
       "翁家翌让编程 Agent 在仿真里试错，写出可脱离模型运行的转笔程序",
       "NHTanvir 整理托管远程 MCP 服务器清单",
       "InfoQ 跟进拆解：Anthropic 把大量代码交给智能体，离自己改出下一代模型仍隔着验证关"
+    ],
+    "20270102": [
+      "亚马逊云科技给 Strands Evals 加上治理框架自动调优",
+      "龙蜥把 Agent 当成操作系统必须长期承载的工作负载",
+      "Tiiny 开源 4B 编程 Agent，用 Loop RL 把训练流水线一并公开",
+      "agy-bili 给编程 Agent 做了一套只读的 B 站 MCP 服务器",
+      "OpenAI 桌面应用在关闭分析后仍把本地代码差异发到服务器",
+      "Crayon Humans 给浏览器里的三维角色编辑器补上 Agent 脚本接口"
     ]
   }
 }
